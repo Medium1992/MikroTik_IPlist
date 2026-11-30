@@ -1,5 +1,9 @@
 :global AddressList
 /ip firewall address-list
+:if ([:len [find where list=$AddressList and address=52.92.153.242]] = 0) do={ add list=$AddressList comment=notion.so address=52.92.153.242 }
+:if ([:len [find where list=$AddressList and address=52.92.153.250]] = 0) do={ add list=$AddressList comment=notion.so address=52.92.153.250 }
+:if ([:len [find where list=$AddressList and address=52.92.153.26]] = 0) do={ add list=$AddressList comment=notion.so address=52.92.153.26 }
+:if ([:len [find where list=$AddressList and address=52.92.153.34]] = 0) do={ add list=$AddressList comment=notion.so address=52.92.153.34 }
 :if ([:len [find where list=$AddressList and address=52.92.153.42]] = 0) do={ add list=$AddressList comment=notion.so address=52.92.153.42 }
 :if ([:len [find where list=$AddressList and address=52.92.153.50]] = 0) do={ add list=$AddressList comment=notion.so address=52.92.153.50 }
 :if ([:len [find where list=$AddressList and address=52.92.153.58]] = 0) do={ add list=$AddressList comment=notion.so address=52.92.153.58 }
@@ -176,7 +180,3 @@
 :if ([:len [find where list=$AddressList and address=52.92.163.98]] = 0) do={ add list=$AddressList comment=notion.so address=52.92.163.98 }
 :if ([:len [find where list=$AddressList and address=52.92.164.10]] = 0) do={ add list=$AddressList comment=notion.so address=52.92.164.10 }
 :if ([:len [find where list=$AddressList and address=52.92.164.106]] = 0) do={ add list=$AddressList comment=notion.so address=52.92.164.106 }
-:if ([:len [find where list=$AddressList and address=52.92.164.114]] = 0) do={ add list=$AddressList comment=notion.so address=52.92.164.114 }
-:if ([:len [find where list=$AddressList and address=52.92.164.122]] = 0) do={ add list=$AddressList comment=notion.so address=52.92.164.122 }
-:if ([:len [find where list=$AddressList and address=52.92.164.130]] = 0) do={ add list=$AddressList comment=notion.so address=52.92.164.130 }
-:if ([:len [find where list=$AddressList and address=52.92.164.138]] = 0) do={ add list=$AddressList comment=notion.so address=52.92.164.138 }

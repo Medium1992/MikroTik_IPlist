@@ -1,9 +1,5 @@
 :global AddressList
 /ip firewall address-list
-:if ([:len [find where list=$AddressList and address=75.83.76.128/26]] = 0) do={ add list=$AddressList comment=AS20001 address=75.83.76.128/26 }
-:if ([:len [find where list=$AddressList and address=75.83.76.192/27]] = 0) do={ add list=$AddressList comment=AS20001 address=75.83.76.192/27 }
-:if ([:len [find where list=$AddressList and address=75.83.76.224/28]] = 0) do={ add list=$AddressList comment=AS20001 address=75.83.76.224/28 }
-:if ([:len [find where list=$AddressList and address=75.83.76.240/32]] = 0) do={ add list=$AddressList comment=AS20001 address=75.83.76.240/32 }
 :if ([:len [find where list=$AddressList and address=75.83.76.242/31]] = 0) do={ add list=$AddressList comment=AS20001 address=75.83.76.242/31 }
 :if ([:len [find where list=$AddressList and address=75.83.76.244/30]] = 0) do={ add list=$AddressList comment=AS20001 address=75.83.76.244/30 }
 :if ([:len [find where list=$AddressList and address=75.83.76.248/29]] = 0) do={ add list=$AddressList comment=AS20001 address=75.83.76.248/29 }
@@ -180,3 +176,7 @@
 :if ([:len [find where list=$AddressList and address=75.84.92.68/30]] = 0) do={ add list=$AddressList comment=AS20001 address=75.84.92.68/30 }
 :if ([:len [find where list=$AddressList and address=75.84.92.72/29]] = 0) do={ add list=$AddressList comment=AS20001 address=75.84.92.72/29 }
 :if ([:len [find where list=$AddressList and address=75.84.92.80/28]] = 0) do={ add list=$AddressList comment=AS20001 address=75.84.92.80/28 }
+:if ([:len [find where list=$AddressList and address=75.84.92.96/27]] = 0) do={ add list=$AddressList comment=AS20001 address=75.84.92.96/27 }
+:if ([:len [find where list=$AddressList and address=75.84.93.0/24]] = 0) do={ add list=$AddressList comment=AS20001 address=75.84.93.0/24 }
+:if ([:len [find where list=$AddressList and address=75.84.94.0/23]] = 0) do={ add list=$AddressList comment=AS20001 address=75.84.94.0/23 }
+:if ([:len [find where list=$AddressList and address=75.84.96.0/20]] = 0) do={ add list=$AddressList comment=AS20001 address=75.84.96.0/20 }

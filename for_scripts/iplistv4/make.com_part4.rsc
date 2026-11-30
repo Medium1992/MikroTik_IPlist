@@ -1,5 +1,9 @@
 :global AddressList
 /ip firewall address-list
+:if ([:len [find where list=$AddressList and address=13.33.153.25]] = 0) do={ add list=$AddressList comment=make.com address=13.33.153.25 }
+:if ([:len [find where list=$AddressList and address=13.33.153.72]] = 0) do={ add list=$AddressList comment=make.com address=13.33.153.72 }
+:if ([:len [find where list=$AddressList and address=13.33.153.92]] = 0) do={ add list=$AddressList comment=make.com address=13.33.153.92 }
+:if ([:len [find where list=$AddressList and address=13.33.235.104]] = 0) do={ add list=$AddressList comment=make.com address=13.33.235.104 }
 :if ([:len [find where list=$AddressList and address=13.33.235.109]] = 0) do={ add list=$AddressList comment=make.com address=13.33.235.109 }
 :if ([:len [find where list=$AddressList and address=13.33.235.121]] = 0) do={ add list=$AddressList comment=make.com address=13.33.235.121 }
 :if ([:len [find where list=$AddressList and address=13.33.235.128]] = 0) do={ add list=$AddressList comment=make.com address=13.33.235.128 }
@@ -176,7 +180,3 @@
 :if ([:len [find where list=$AddressList and address=18.161.6.117]] = 0) do={ add list=$AddressList comment=make.com address=18.161.6.117 }
 :if ([:len [find where list=$AddressList and address=18.161.6.122]] = 0) do={ add list=$AddressList comment=make.com address=18.161.6.122 }
 :if ([:len [find where list=$AddressList and address=18.161.6.13]] = 0) do={ add list=$AddressList comment=make.com address=18.161.6.13 }
-:if ([:len [find where list=$AddressList and address=18.161.6.25]] = 0) do={ add list=$AddressList comment=make.com address=18.161.6.25 }
-:if ([:len [find where list=$AddressList and address=18.161.6.26]] = 0) do={ add list=$AddressList comment=make.com address=18.161.6.26 }
-:if ([:len [find where list=$AddressList and address=18.161.6.34]] = 0) do={ add list=$AddressList comment=make.com address=18.161.6.34 }
-:if ([:len [find where list=$AddressList and address=18.161.6.60]] = 0) do={ add list=$AddressList comment=make.com address=18.161.6.60 }

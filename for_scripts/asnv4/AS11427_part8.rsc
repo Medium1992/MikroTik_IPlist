@@ -1,16 +1,5 @@
 :global AddressList
 /ip firewall address-list
-:if ([:len [find where list=$AddressList and address=65.26.32.0/20]] = 0) do={ add list=$AddressList comment=AS11427 address=65.26.32.0/20 }
-:if ([:len [find where list=$AddressList and address=65.26.48.0/21]] = 0) do={ add list=$AddressList comment=AS11427 address=65.26.48.0/21 }
-:if ([:len [find where list=$AddressList and address=65.26.72.0/21]] = 0) do={ add list=$AddressList comment=AS11427 address=65.26.72.0/21 }
-:if ([:len [find where list=$AddressList and address=65.26.80.0/20]] = 0) do={ add list=$AddressList comment=AS11427 address=65.26.80.0/20 }
-:if ([:len [find where list=$AddressList and address=65.26.96.0/19]] = 0) do={ add list=$AddressList comment=AS11427 address=65.26.96.0/19 }
-:if ([:len [find where list=$AddressList and address=65.28.0.0/21]] = 0) do={ add list=$AddressList comment=AS11427 address=65.28.0.0/21 }
-:if ([:len [find where list=$AddressList and address=65.28.10.0/23]] = 0) do={ add list=$AddressList comment=AS11427 address=65.28.10.0/23 }
-:if ([:len [find where list=$AddressList and address=65.28.12.0/22]] = 0) do={ add list=$AddressList comment=AS11427 address=65.28.12.0/22 }
-:if ([:len [find where list=$AddressList and address=65.28.16.0/21]] = 0) do={ add list=$AddressList comment=AS11427 address=65.28.16.0/21 }
-:if ([:len [find where list=$AddressList and address=65.28.24.0/22]] = 0) do={ add list=$AddressList comment=AS11427 address=65.28.24.0/22 }
-:if ([:len [find where list=$AddressList and address=65.28.28.0/24]] = 0) do={ add list=$AddressList comment=AS11427 address=65.28.28.0/24 }
 :if ([:len [find where list=$AddressList and address=65.28.29.0/30]] = 0) do={ add list=$AddressList comment=AS11427 address=65.28.29.0/30 }
 :if ([:len [find where list=$AddressList and address=65.28.29.128/25]] = 0) do={ add list=$AddressList comment=AS11427 address=65.28.29.128/25 }
 :if ([:len [find where list=$AddressList and address=65.28.29.16/28]] = 0) do={ add list=$AddressList comment=AS11427 address=65.28.29.16/28 }
@@ -180,3 +169,14 @@
 :if ([:len [find where list=$AddressList and address=66.69.104.0/24]] = 0) do={ add list=$AddressList comment=AS11427 address=66.69.104.0/24 }
 :if ([:len [find where list=$AddressList and address=66.69.105.0/25]] = 0) do={ add list=$AddressList comment=AS11427 address=66.69.105.0/25 }
 :if ([:len [find where list=$AddressList and address=66.69.105.128/27]] = 0) do={ add list=$AddressList comment=AS11427 address=66.69.105.128/27 }
+:if ([:len [find where list=$AddressList and address=66.69.105.160/28]] = 0) do={ add list=$AddressList comment=AS11427 address=66.69.105.160/28 }
+:if ([:len [find where list=$AddressList and address=66.69.105.176/29]] = 0) do={ add list=$AddressList comment=AS11427 address=66.69.105.176/29 }
+:if ([:len [find where list=$AddressList and address=66.69.105.185/32]] = 0) do={ add list=$AddressList comment=AS11427 address=66.69.105.185/32 }
+:if ([:len [find where list=$AddressList and address=66.69.105.186/31]] = 0) do={ add list=$AddressList comment=AS11427 address=66.69.105.186/31 }
+:if ([:len [find where list=$AddressList and address=66.69.105.188/30]] = 0) do={ add list=$AddressList comment=AS11427 address=66.69.105.188/30 }
+:if ([:len [find where list=$AddressList and address=66.69.105.192/26]] = 0) do={ add list=$AddressList comment=AS11427 address=66.69.105.192/26 }
+:if ([:len [find where list=$AddressList and address=66.69.106.0/23]] = 0) do={ add list=$AddressList comment=AS11427 address=66.69.106.0/23 }
+:if ([:len [find where list=$AddressList and address=66.69.108.0/24]] = 0) do={ add list=$AddressList comment=AS11427 address=66.69.108.0/24 }
+:if ([:len [find where list=$AddressList and address=66.69.109.0/29]] = 0) do={ add list=$AddressList comment=AS11427 address=66.69.109.0/29 }
+:if ([:len [find where list=$AddressList and address=66.69.109.10/31]] = 0) do={ add list=$AddressList comment=AS11427 address=66.69.109.10/31 }
+:if ([:len [find where list=$AddressList and address=66.69.109.12/30]] = 0) do={ add list=$AddressList comment=AS11427 address=66.69.109.12/30 }

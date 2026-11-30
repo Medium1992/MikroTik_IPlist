@@ -2,6 +2,7 @@
 :global RouteTab
 :global GateWay
 /ip route
+:if ([:len [/ip/route/find dst-address=172.64.153.61 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=172.64.153.61 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=chatgpt.com }
 :if ([:len [/ip/route/find dst-address=172.64.154.211 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=172.64.154.211 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=chatgpt.com }
 :if ([:len [/ip/route/find dst-address=172.64.155.209 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=172.64.155.209 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=chatgpt.com }
 :if ([:len [/ip/route/find dst-address=172.64.155.214 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=172.64.155.214 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=chatgpt.com }
@@ -101,4 +102,3 @@
 :if ([:len [/ip/route/find dst-address=20.135.6.7 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=20.135.6.7 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=chatgpt.com }
 :if ([:len [/ip/route/find dst-address=20.184.175.0 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=20.184.175.0 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=chatgpt.com }
 :if ([:len [/ip/route/find dst-address=20.184.175.1 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=20.184.175.1 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=chatgpt.com }
-:if ([:len [/ip/route/find dst-address=20.184.175.10 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=20.184.175.10 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=chatgpt.com }

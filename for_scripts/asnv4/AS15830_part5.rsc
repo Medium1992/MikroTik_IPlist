@@ -1,5 +1,8 @@
 :global AddressList
 /ip firewall address-list
+:if ([:len [find where list=$AddressList and address=57.250.40.0/24]] = 0) do={ add list=$AddressList comment=AS15830 address=57.250.40.0/24 }
+:if ([:len [find where list=$AddressList and address=57.250.42.0/23]] = 0) do={ add list=$AddressList comment=AS15830 address=57.250.42.0/23 }
+:if ([:len [find where list=$AddressList and address=57.250.48.0/24]] = 0) do={ add list=$AddressList comment=AS15830 address=57.250.48.0/24 }
 :if ([:len [find where list=$AddressList and address=57.250.56.0/24]] = 0) do={ add list=$AddressList comment=AS15830 address=57.250.56.0/24 }
 :if ([:len [find where list=$AddressList and address=57.250.59.0/24]] = 0) do={ add list=$AddressList comment=AS15830 address=57.250.59.0/24 }
 :if ([:len [find where list=$AddressList and address=62.164.198.0/24]] = 0) do={ add list=$AddressList comment=AS15830 address=62.164.198.0/24 }
@@ -66,7 +69,7 @@
 :if ([:len [find where list=$AddressList and address=86.109.2.0/23]] = 0) do={ add list=$AddressList comment=AS15830 address=86.109.2.0/23 }
 :if ([:len [find where list=$AddressList and address=86.109.4.0/23]] = 0) do={ add list=$AddressList comment=AS15830 address=86.109.4.0/23 }
 :if ([:len [find where list=$AddressList and address=86.109.7.0/24]] = 0) do={ add list=$AddressList comment=AS15830 address=86.109.7.0/24 }
-:if ([:len [find where list=$AddressList and address=86.109.8.0/23]] = 0) do={ add list=$AddressList comment=AS15830 address=86.109.8.0/23 }
+:if ([:len [find where list=$AddressList and address=86.109.8.0/24]] = 0) do={ add list=$AddressList comment=AS15830 address=86.109.8.0/24 }
 :if ([:len [find where list=$AddressList and address=87.108.0.0/16]] = 0) do={ add list=$AddressList comment=AS15830 address=87.108.0.0/16 }
 :if ([:len [find where list=$AddressList and address=87.199.127.0/24]] = 0) do={ add list=$AddressList comment=AS15830 address=87.199.127.0/24 }
 :if ([:len [find where list=$AddressList and address=87.237.184.0/21]] = 0) do={ add list=$AddressList comment=AS15830 address=87.237.184.0/21 }

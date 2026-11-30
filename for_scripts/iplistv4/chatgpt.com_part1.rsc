@@ -156,6 +156,7 @@
 :if ([:len [find where list=$AddressList and address=13.32.110.17]] = 0) do={ add list=$AddressList comment=chatgpt.com address=13.32.110.17 }
 :if ([:len [find where list=$AddressList and address=13.32.110.35]] = 0) do={ add list=$AddressList comment=chatgpt.com address=13.32.110.35 }
 :if ([:len [find where list=$AddressList and address=13.32.110.69]] = 0) do={ add list=$AddressList comment=chatgpt.com address=13.32.110.69 }
+:if ([:len [find where list=$AddressList and address=13.32.20.44]] = 0) do={ add list=$AddressList comment=chatgpt.com address=13.32.20.44 }
 :if ([:len [find where list=$AddressList and address=13.32.46.190]] = 0) do={ add list=$AddressList comment=chatgpt.com address=13.32.46.190 }
 :if ([:len [find where list=$AddressList and address=13.32.99.102]] = 0) do={ add list=$AddressList comment=chatgpt.com address=13.32.99.102 }
 :if ([:len [find where list=$AddressList and address=13.32.99.15]] = 0) do={ add list=$AddressList comment=chatgpt.com address=13.32.99.15 }
@@ -179,4 +180,3 @@
 :if ([:len [find where list=$AddressList and address=13.69.239.72]] = 0) do={ add list=$AddressList comment=chatgpt.com address=13.69.239.72 }
 :if ([:len [find where list=$AddressList and address=13.69.239.73]] = 0) do={ add list=$AddressList comment=chatgpt.com address=13.69.239.73 }
 :if ([:len [find where list=$AddressList and address=13.69.239.74]] = 0) do={ add list=$AddressList comment=chatgpt.com address=13.69.239.74 }
-:if ([:len [find where list=$AddressList and address=13.69.239.77]] = 0) do={ add list=$AddressList comment=chatgpt.com address=13.69.239.77 }

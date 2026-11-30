@@ -85,6 +85,8 @@
 :if ([:len [find where list=$AddressList and address=210.140.139.136]] = 0) do={ add list=$AddressList comment=pixiv.net address=210.140.139.136 }
 :if ([:len [find where list=$AddressList and address=210.140.139.137]] = 0) do={ add list=$AddressList comment=pixiv.net address=210.140.139.137 }
 :if ([:len [find where list=$AddressList and address=210.140.139.138]] = 0) do={ add list=$AddressList comment=pixiv.net address=210.140.139.138 }
+:if ([:len [find where list=$AddressList and address=210.140.139.149]] = 0) do={ add list=$AddressList comment=pixiv.net address=210.140.139.149 }
+:if ([:len [find where list=$AddressList and address=210.140.139.150]] = 0) do={ add list=$AddressList comment=pixiv.net address=210.140.139.150 }
 :if ([:len [find where list=$AddressList and address=210.140.139.151]] = 0) do={ add list=$AddressList comment=pixiv.net address=210.140.139.151 }
 :if ([:len [find where list=$AddressList and address=210.140.139.152]] = 0) do={ add list=$AddressList comment=pixiv.net address=210.140.139.152 }
 :if ([:len [find where list=$AddressList and address=210.140.139.154]] = 0) do={ add list=$AddressList comment=pixiv.net address=210.140.139.154 }
@@ -178,5 +180,3 @@
 :if ([:len [find where list=$AddressList and address=3.164.68.71]] = 0) do={ add list=$AddressList comment=pixiv.net address=3.164.68.71 }
 :if ([:len [find where list=$AddressList and address=3.165.190.123]] = 0) do={ add list=$AddressList comment=pixiv.net address=3.165.190.123 }
 :if ([:len [find where list=$AddressList and address=3.165.190.67]] = 0) do={ add list=$AddressList comment=pixiv.net address=3.165.190.67 }
-:if ([:len [find where list=$AddressList and address=3.165.190.71]] = 0) do={ add list=$AddressList comment=pixiv.net address=3.165.190.71 }
-:if ([:len [find where list=$AddressList and address=3.165.190.94]] = 0) do={ add list=$AddressList comment=pixiv.net address=3.165.190.94 }

@@ -23,7 +23,6 @@
 :if ([:len [find where list=$AddressList and address=103.212.68.0/22]] = 0) do={ add list=$AddressList comment=AS55720 address=103.212.68.0/22 }
 :if ([:len [find where list=$AddressList and address=103.228.52.0/22]] = 0) do={ add list=$AddressList comment=AS55720 address=103.228.52.0/22 }
 :if ([:len [find where list=$AddressList and address=103.229.64.0/22]] = 0) do={ add list=$AddressList comment=AS55720 address=103.229.64.0/22 }
-:if ([:len [find where list=$AddressList and address=103.23.46.0/23]] = 0) do={ add list=$AddressList comment=AS55720 address=103.23.46.0/23 }
 :if ([:len [find where list=$AddressList and address=103.230.144.0/23]] = 0) do={ add list=$AddressList comment=AS55720 address=103.230.144.0/23 }
 :if ([:len [find where list=$AddressList and address=103.230.147.0/24]] = 0) do={ add list=$AddressList comment=AS55720 address=103.230.147.0/24 }
 :if ([:len [find where list=$AddressList and address=103.232.136.0/22]] = 0) do={ add list=$AddressList comment=AS55720 address=103.232.136.0/22 }
@@ -55,7 +54,6 @@
 :if ([:len [find where list=$AddressList and address=119.160.232.0/22]] = 0) do={ add list=$AddressList comment=AS55720 address=119.160.232.0/22 }
 :if ([:len [find where list=$AddressList and address=123.253.32.0/22]] = 0) do={ add list=$AddressList comment=AS55720 address=123.253.32.0/22 }
 :if ([:len [find where list=$AddressList and address=139.5.177.0/24]] = 0) do={ add list=$AddressList comment=AS55720 address=139.5.177.0/24 }
-:if ([:len [find where list=$AddressList and address=14.192.67.0/24]] = 0) do={ add list=$AddressList comment=AS55720 address=14.192.67.0/24 }
 :if ([:len [find where list=$AddressList and address=14.192.68.0/23]] = 0) do={ add list=$AddressList comment=AS55720 address=14.192.68.0/23 }
 :if ([:len [find where list=$AddressList and address=141.11.17.0/24]] = 0) do={ add list=$AddressList comment=AS55720 address=141.11.17.0/24 }
 :if ([:len [find where list=$AddressList and address=143.20.166.0/24]] = 0) do={ add list=$AddressList comment=AS55720 address=143.20.166.0/24 }

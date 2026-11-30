@@ -1,5 +1,7 @@
 :global AddressList
 /ip firewall address-list
+:if ([:len [find where list=$AddressList and address=18.172.242.106]] = 0) do={ add list=$AddressList comment=themoviedb.org address=18.172.242.106 }
+:if ([:len [find where list=$AddressList and address=18.172.242.107]] = 0) do={ add list=$AddressList comment=themoviedb.org address=18.172.242.107 }
 :if ([:len [find where list=$AddressList and address=18.172.242.108]] = 0) do={ add list=$AddressList comment=themoviedb.org address=18.172.242.108 }
 :if ([:len [find where list=$AddressList and address=18.172.242.109]] = 0) do={ add list=$AddressList comment=themoviedb.org address=18.172.242.109 }
 :if ([:len [find where list=$AddressList and address=18.172.242.110]] = 0) do={ add list=$AddressList comment=themoviedb.org address=18.172.242.110 }
@@ -178,5 +180,3 @@
 :if ([:len [find where list=$AddressList and address=18.239.69.14]] = 0) do={ add list=$AddressList comment=themoviedb.org address=18.239.69.14 }
 :if ([:len [find where list=$AddressList and address=18.239.69.16]] = 0) do={ add list=$AddressList comment=themoviedb.org address=18.239.69.16 }
 :if ([:len [find where list=$AddressList and address=18.239.69.20]] = 0) do={ add list=$AddressList comment=themoviedb.org address=18.239.69.20 }
-:if ([:len [find where list=$AddressList and address=18.239.69.34]] = 0) do={ add list=$AddressList comment=themoviedb.org address=18.239.69.34 }
-:if ([:len [find where list=$AddressList and address=18.239.69.4]] = 0) do={ add list=$AddressList comment=themoviedb.org address=18.239.69.4 }

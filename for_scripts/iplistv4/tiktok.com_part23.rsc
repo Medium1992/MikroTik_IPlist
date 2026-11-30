@@ -1,5 +1,9 @@
 :global AddressList
 /ip firewall address-list
+:if ([:len [find where list=$AddressList and address=109.61.80.148]] = 0) do={ add list=$AddressList comment=tiktok.com address=109.61.80.148 }
+:if ([:len [find where list=$AddressList and address=109.61.80.149]] = 0) do={ add list=$AddressList comment=tiktok.com address=109.61.80.149 }
+:if ([:len [find where list=$AddressList and address=109.61.80.150]] = 0) do={ add list=$AddressList comment=tiktok.com address=109.61.80.150 }
+:if ([:len [find where list=$AddressList and address=109.61.80.152]] = 0) do={ add list=$AddressList comment=tiktok.com address=109.61.80.152 }
 :if ([:len [find where list=$AddressList and address=109.61.80.153]] = 0) do={ add list=$AddressList comment=tiktok.com address=109.61.80.153 }
 :if ([:len [find where list=$AddressList and address=109.61.80.154]] = 0) do={ add list=$AddressList comment=tiktok.com address=109.61.80.154 }
 :if ([:len [find where list=$AddressList and address=109.61.80.155]] = 0) do={ add list=$AddressList comment=tiktok.com address=109.61.80.155 }
@@ -176,7 +180,3 @@
 :if ([:len [find where list=$AddressList and address=111.48.162.161]] = 0) do={ add list=$AddressList comment=tiktok.com address=111.48.162.161 }
 :if ([:len [find where list=$AddressList and address=111.48.200.132]] = 0) do={ add list=$AddressList comment=tiktok.com address=111.48.200.132 }
 :if ([:len [find where list=$AddressList and address=111.48.64.103]] = 0) do={ add list=$AddressList comment=tiktok.com address=111.48.64.103 }
-:if ([:len [find where list=$AddressList and address=111.48.64.112]] = 0) do={ add list=$AddressList comment=tiktok.com address=111.48.64.112 }
-:if ([:len [find where list=$AddressList and address=111.48.75.104]] = 0) do={ add list=$AddressList comment=tiktok.com address=111.48.75.104 }
-:if ([:len [find where list=$AddressList and address=111.48.75.106]] = 0) do={ add list=$AddressList comment=tiktok.com address=111.48.75.106 }
-:if ([:len [find where list=$AddressList and address=111.48.75.112]] = 0) do={ add list=$AddressList comment=tiktok.com address=111.48.75.112 }

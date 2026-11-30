@@ -25,6 +25,7 @@
 :if ([:len [find where list=$AddressList and address=44.207.217.113/32]] = 0) do={ add list=$AddressList comment=strava.com address=44.207.217.113/32 }
 :if ([:len [find where list=$AddressList and address=44.208.129.57/32]] = 0) do={ add list=$AddressList comment=strava.com address=44.208.129.57/32 }
 :if ([:len [find where list=$AddressList and address=44.208.150.60/32]] = 0) do={ add list=$AddressList comment=strava.com address=44.208.150.60/32 }
+:if ([:len [find where list=$AddressList and address=44.208.247.183/32]] = 0) do={ add list=$AddressList comment=strava.com address=44.208.247.183/32 }
 :if ([:len [find where list=$AddressList and address=44.209.108.22/32]] = 0) do={ add list=$AddressList comment=strava.com address=44.209.108.22/32 }
 :if ([:len [find where list=$AddressList and address=44.210.189.47/32]] = 0) do={ add list=$AddressList comment=strava.com address=44.210.189.47/32 }
 :if ([:len [find where list=$AddressList and address=44.210.214.89/32]] = 0) do={ add list=$AddressList comment=strava.com address=44.210.214.89/32 }

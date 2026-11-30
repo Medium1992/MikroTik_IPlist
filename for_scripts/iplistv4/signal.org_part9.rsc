@@ -1,5 +1,18 @@
 :global AddressList
 /ip firewall address-list
+:if ([:len [find where list=$AddressList and address=52.205.85.117]] = 0) do={ add list=$AddressList comment=signal.org address=52.205.85.117 }
+:if ([:len [find where list=$AddressList and address=52.206.142.72]] = 0) do={ add list=$AddressList comment=signal.org address=52.206.142.72 }
+:if ([:len [find where list=$AddressList and address=52.21.174.105]] = 0) do={ add list=$AddressList comment=signal.org address=52.21.174.105 }
+:if ([:len [find where list=$AddressList and address=52.21.20.143]] = 0) do={ add list=$AddressList comment=signal.org address=52.21.20.143 }
+:if ([:len [find where list=$AddressList and address=52.21.226.157]] = 0) do={ add list=$AddressList comment=signal.org address=52.21.226.157 }
+:if ([:len [find where list=$AddressList and address=52.21.33.2]] = 0) do={ add list=$AddressList comment=signal.org address=52.21.33.2 }
+:if ([:len [find where list=$AddressList and address=52.22.101.181]] = 0) do={ add list=$AddressList comment=signal.org address=52.22.101.181 }
+:if ([:len [find where list=$AddressList and address=52.22.241.55]] = 0) do={ add list=$AddressList comment=signal.org address=52.22.241.55 }
+:if ([:len [find where list=$AddressList and address=52.22.69.59]] = 0) do={ add list=$AddressList comment=signal.org address=52.22.69.59 }
+:if ([:len [find where list=$AddressList and address=52.22.85.43]] = 0) do={ add list=$AddressList comment=signal.org address=52.22.85.43 }
+:if ([:len [find where list=$AddressList and address=52.222.130.109]] = 0) do={ add list=$AddressList comment=signal.org address=52.222.130.109 }
+:if ([:len [find where list=$AddressList and address=52.222.130.121]] = 0) do={ add list=$AddressList comment=signal.org address=52.222.130.121 }
+:if ([:len [find where list=$AddressList and address=52.222.130.45]] = 0) do={ add list=$AddressList comment=signal.org address=52.222.130.45 }
 :if ([:len [find where list=$AddressList and address=52.222.130.51]] = 0) do={ add list=$AddressList comment=signal.org address=52.222.130.51 }
 :if ([:len [find where list=$AddressList and address=52.222.191.26]] = 0) do={ add list=$AddressList comment=signal.org address=52.222.191.26 }
 :if ([:len [find where list=$AddressList and address=52.222.191.30]] = 0) do={ add list=$AddressList comment=signal.org address=52.222.191.30 }
@@ -76,6 +89,10 @@
 :if ([:len [find where list=$AddressList and address=52.84.106.80]] = 0) do={ add list=$AddressList comment=signal.org address=52.84.106.80 }
 :if ([:len [find where list=$AddressList and address=52.84.106.90]] = 0) do={ add list=$AddressList comment=signal.org address=52.84.106.90 }
 :if ([:len [find where list=$AddressList and address=52.84.106.94]] = 0) do={ add list=$AddressList comment=signal.org address=52.84.106.94 }
+:if ([:len [find where list=$AddressList and address=52.84.50.25]] = 0) do={ add list=$AddressList comment=signal.org address=52.84.50.25 }
+:if ([:len [find where list=$AddressList and address=52.84.50.26]] = 0) do={ add list=$AddressList comment=signal.org address=52.84.50.26 }
+:if ([:len [find where list=$AddressList and address=52.84.50.57]] = 0) do={ add list=$AddressList comment=signal.org address=52.84.50.57 }
+:if ([:len [find where list=$AddressList and address=52.84.50.65]] = 0) do={ add list=$AddressList comment=signal.org address=52.84.50.65 }
 :if ([:len [find where list=$AddressList and address=52.84.66.111]] = 0) do={ add list=$AddressList comment=signal.org address=52.84.66.111 }
 :if ([:len [find where list=$AddressList and address=52.84.66.125]] = 0) do={ add list=$AddressList comment=signal.org address=52.84.66.125 }
 :if ([:len [find where list=$AddressList and address=52.84.66.25]] = 0) do={ add list=$AddressList comment=signal.org address=52.84.66.25 }
@@ -163,20 +180,3 @@
 :if ([:len [find where list=$AddressList and address=54.205.92.116]] = 0) do={ add list=$AddressList comment=signal.org address=54.205.92.116 }
 :if ([:len [find where list=$AddressList and address=54.208.101.11]] = 0) do={ add list=$AddressList comment=signal.org address=54.208.101.11 }
 :if ([:len [find where list=$AddressList and address=54.208.117.220]] = 0) do={ add list=$AddressList comment=signal.org address=54.208.117.220 }
-:if ([:len [find where list=$AddressList and address=54.208.177.173]] = 0) do={ add list=$AddressList comment=signal.org address=54.208.177.173 }
-:if ([:len [find where list=$AddressList and address=54.208.177.6]] = 0) do={ add list=$AddressList comment=signal.org address=54.208.177.6 }
-:if ([:len [find where list=$AddressList and address=54.208.188.156]] = 0) do={ add list=$AddressList comment=signal.org address=54.208.188.156 }
-:if ([:len [find where list=$AddressList and address=54.208.8.73]] = 0) do={ add list=$AddressList comment=signal.org address=54.208.8.73 }
-:if ([:len [find where list=$AddressList and address=54.209.173.123]] = 0) do={ add list=$AddressList comment=signal.org address=54.209.173.123 }
-:if ([:len [find where list=$AddressList and address=54.209.199.58]] = 0) do={ add list=$AddressList comment=signal.org address=54.209.199.58 }
-:if ([:len [find where list=$AddressList and address=54.209.26.142]] = 0) do={ add list=$AddressList comment=signal.org address=54.209.26.142 }
-:if ([:len [find where list=$AddressList and address=54.210.149.3]] = 0) do={ add list=$AddressList comment=signal.org address=54.210.149.3 }
-:if ([:len [find where list=$AddressList and address=54.210.164.255]] = 0) do={ add list=$AddressList comment=signal.org address=54.210.164.255 }
-:if ([:len [find where list=$AddressList and address=54.210.179.89]] = 0) do={ add list=$AddressList comment=signal.org address=54.210.179.89 }
-:if ([:len [find where list=$AddressList and address=54.210.218.194]] = 0) do={ add list=$AddressList comment=signal.org address=54.210.218.194 }
-:if ([:len [find where list=$AddressList and address=54.210.4.217]] = 0) do={ add list=$AddressList comment=signal.org address=54.210.4.217 }
-:if ([:len [find where list=$AddressList and address=54.210.70.202]] = 0) do={ add list=$AddressList comment=signal.org address=54.210.70.202 }
-:if ([:len [find where list=$AddressList and address=54.211.117.58]] = 0) do={ add list=$AddressList comment=signal.org address=54.211.117.58 }
-:if ([:len [find where list=$AddressList and address=54.211.16.232]] = 0) do={ add list=$AddressList comment=signal.org address=54.211.16.232 }
-:if ([:len [find where list=$AddressList and address=54.211.74.107]] = 0) do={ add list=$AddressList comment=signal.org address=54.211.74.107 }
-:if ([:len [find where list=$AddressList and address=54.221.234.122]] = 0) do={ add list=$AddressList comment=signal.org address=54.221.234.122 }

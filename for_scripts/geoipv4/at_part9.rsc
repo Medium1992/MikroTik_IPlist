@@ -1,7 +1,6 @@
 :global AddressList
 /ip firewall address-list
-:if ([:len [find where list=$AddressList and address=185.55.24.0/22]] = 0) do={ add list=$AddressList comment=at address=185.55.24.0/22 }
-:if ([:len [find where list=$AddressList and address=185.56.124.0/22]] = 0) do={ add list=$AddressList comment=at address=185.56.124.0/22 }
+:if ([:len [find where list=$AddressList and address=185.56.126.0/23]] = 0) do={ add list=$AddressList comment=at address=185.56.126.0/23 }
 :if ([:len [find where list=$AddressList and address=185.57.176.0/22]] = 0) do={ add list=$AddressList comment=at address=185.57.176.0/22 }
 :if ([:len [find where list=$AddressList and address=185.57.184.0/22]] = 0) do={ add list=$AddressList comment=at address=185.57.184.0/22 }
 :if ([:len [find where list=$AddressList and address=185.57.48.0/22]] = 0) do={ add list=$AddressList comment=at address=185.57.48.0/22 }
@@ -103,6 +102,8 @@
 :if ([:len [find where list=$AddressList and address=188.116.18.0/23]] = 0) do={ add list=$AddressList comment=at address=188.116.18.0/23 }
 :if ([:len [find where list=$AddressList and address=188.116.48.0/23]] = 0) do={ add list=$AddressList comment=at address=188.116.48.0/23 }
 :if ([:len [find where list=$AddressList and address=188.117.200.0/22]] = 0) do={ add list=$AddressList comment=at address=188.117.200.0/22 }
+:if ([:len [find where list=$AddressList and address=188.117.208.0/22]] = 0) do={ add list=$AddressList comment=at address=188.117.208.0/22 }
+:if ([:len [find where list=$AddressList and address=188.117.220.0/22]] = 0) do={ add list=$AddressList comment=at address=188.117.220.0/22 }
 :if ([:len [find where list=$AddressList and address=188.117.244.0/22]] = 0) do={ add list=$AddressList comment=at address=188.117.244.0/22 }
 :if ([:len [find where list=$AddressList and address=188.117.252.0/22]] = 0) do={ add list=$AddressList comment=at address=188.117.252.0/22 }
 :if ([:len [find where list=$AddressList and address=188.118.192.0/18]] = 0) do={ add list=$AddressList comment=at address=188.118.192.0/18 }
@@ -118,7 +119,8 @@
 :if ([:len [find where list=$AddressList and address=188.172.204.0/22]] = 0) do={ add list=$AddressList comment=at address=188.172.204.0/22 }
 :if ([:len [find where list=$AddressList and address=188.172.210.0/24]] = 0) do={ add list=$AddressList comment=at address=188.172.210.0/24 }
 :if ([:len [find where list=$AddressList and address=188.172.220.0/24]] = 0) do={ add list=$AddressList comment=at address=188.172.220.0/24 }
-:if ([:len [find where list=$AddressList and address=188.172.228.0/23]] = 0) do={ add list=$AddressList comment=at address=188.172.228.0/23 }
+:if ([:len [find where list=$AddressList and address=188.172.228.0/22]] = 0) do={ add list=$AddressList comment=at address=188.172.228.0/22 }
+:if ([:len [find where list=$AddressList and address=188.172.234.0/24]] = 0) do={ add list=$AddressList comment=at address=188.172.234.0/24 }
 :if ([:len [find where list=$AddressList and address=188.172.236.0/22]] = 0) do={ add list=$AddressList comment=at address=188.172.236.0/22 }
 :if ([:len [find where list=$AddressList and address=188.172.240.0/22]] = 0) do={ add list=$AddressList comment=at address=188.172.240.0/22 }
 :if ([:len [find where list=$AddressList and address=188.172.246.0/24]] = 0) do={ add list=$AddressList comment=at address=188.172.246.0/24 }
@@ -178,5 +180,3 @@
 :if ([:len [find where list=$AddressList and address=192.160.232.0/24]] = 0) do={ add list=$AddressList comment=at address=192.160.232.0/24 }
 :if ([:len [find where list=$AddressList and address=192.160.67.0/24]] = 0) do={ add list=$AddressList comment=at address=192.160.67.0/24 }
 :if ([:len [find where list=$AddressList and address=192.164.0.0/16]] = 0) do={ add list=$AddressList comment=at address=192.164.0.0/16 }
-:if ([:len [find where list=$AddressList and address=192.165.48.0/24]] = 0) do={ add list=$AddressList comment=at address=192.165.48.0/24 }
-:if ([:len [find where list=$AddressList and address=192.166.240.0/22]] = 0) do={ add list=$AddressList comment=at address=192.166.240.0/22 }

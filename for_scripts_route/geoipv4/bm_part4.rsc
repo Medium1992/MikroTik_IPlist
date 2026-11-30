@@ -2,7 +2,6 @@
 :global RouteTab
 :global GateWay
 /ip route
-:if ([:len [/ip/route/find dst-address=69.17.214.56/29 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=69.17.214.56/29 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=bm }
 :if ([:len [/ip/route/find dst-address=69.17.214.64/29 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=69.17.214.64/29 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=bm }
 :if ([:len [/ip/route/find dst-address=69.17.214.88/29 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=69.17.214.88/29 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=bm }
 :if ([:len [/ip/route/find dst-address=69.17.214.96/29 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=69.17.214.96/29 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=bm }
@@ -51,4 +50,5 @@
 :if ([:len [/ip/route/find dst-address=74.0.39.0/24 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=74.0.39.0/24 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=bm }
 :if ([:len [/ip/route/find dst-address=74.114.240.0/22 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=74.114.240.0/22 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=bm }
 :if ([:len [/ip/route/find dst-address=76.8.32.0/20 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=76.8.32.0/20 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=bm }
+:if ([:len [/ip/route/find dst-address=90.96.186.133/32 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=90.96.186.133/32 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=bm }
 :if ([:len [/ip/route/find dst-address=95.142.127.0/24 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=95.142.127.0/24 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=bm }

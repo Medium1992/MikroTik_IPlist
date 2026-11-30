@@ -2,6 +2,7 @@
 :global RouteTab
 :global GateWay
 /ip route
+:if ([:len [/ip/route/find dst-address=104.77.47.169 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=104.77.47.169 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=krymr.com }
 :if ([:len [/ip/route/find dst-address=104.80.247.111 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=104.80.247.111 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=krymr.com }
 :if ([:len [/ip/route/find dst-address=104.80.248.12 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=104.80.248.12 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=krymr.com }
 :if ([:len [/ip/route/find dst-address=104.80.248.13 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=104.80.248.13 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=krymr.com }
@@ -101,4 +102,3 @@
 :if ([:len [/ip/route/find dst-address=108.139.154.57 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=108.139.154.57 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=krymr.com }
 :if ([:len [/ip/route/find dst-address=108.139.154.80 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=108.139.154.80 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=krymr.com }
 :if ([:len [/ip/route/find dst-address=108.139.154.97 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=108.139.154.97 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=krymr.com }
-:if ([:len [/ip/route/find dst-address=108.139.229.107 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=108.139.229.107 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=krymr.com }

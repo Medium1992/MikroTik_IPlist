@@ -16,6 +16,7 @@
 :if ([:len [find where list=$AddressList and address=103.141.224.0/23]] = 0) do={ add list=$AddressList comment=AS2914 address=103.141.224.0/23 }
 :if ([:len [find where list=$AddressList and address=103.15.33.0/24]] = 0) do={ add list=$AddressList comment=AS2914 address=103.15.33.0/24 }
 :if ([:len [find where list=$AddressList and address=103.16.36.0/23]] = 0) do={ add list=$AddressList comment=AS2914 address=103.16.36.0/23 }
+:if ([:len [find where list=$AddressList and address=103.161.138.0/24]] = 0) do={ add list=$AddressList comment=AS2914 address=103.161.138.0/24 }
 :if ([:len [find where list=$AddressList and address=103.197.208.0/22]] = 0) do={ add list=$AddressList comment=AS2914 address=103.197.208.0/22 }
 :if ([:len [find where list=$AddressList and address=103.224.252.0/24]] = 0) do={ add list=$AddressList comment=AS2914 address=103.224.252.0/24 }
 :if ([:len [find where list=$AddressList and address=103.224.254.0/24]] = 0) do={ add list=$AddressList comment=AS2914 address=103.224.254.0/24 }
@@ -77,7 +78,6 @@
 :if ([:len [find where list=$AddressList and address=108.59.255.0/24]] = 0) do={ add list=$AddressList comment=AS2914 address=108.59.255.0/24 }
 :if ([:len [find where list=$AddressList and address=109.234.220.0/23]] = 0) do={ add list=$AddressList comment=AS2914 address=109.234.220.0/23 }
 :if ([:len [find where list=$AddressList and address=109.66.26.0/23]] = 0) do={ add list=$AddressList comment=AS2914 address=109.66.26.0/23 }
-:if ([:len [find where list=$AddressList and address=109.66.81.0/24]] = 0) do={ add list=$AddressList comment=AS2914 address=109.66.81.0/24 }
 :if ([:len [find where list=$AddressList and address=111.68.128.0/17]] = 0) do={ add list=$AddressList comment=AS2914 address=111.68.128.0/17 }
 :if ([:len [find where list=$AddressList and address=112.73.100.0/22]] = 0) do={ add list=$AddressList comment=AS2914 address=112.73.100.0/22 }
 :if ([:len [find where list=$AddressList and address=112.73.104.0/24]] = 0) do={ add list=$AddressList comment=AS2914 address=112.73.104.0/24 }

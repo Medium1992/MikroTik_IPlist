@@ -1,5 +1,16 @@
 :global AddressList
 /ip firewall address-list
+:if ([:len [find where list=$AddressList and address=44.198.194.98]] = 0) do={ add list=$AddressList comment=quora.com address=44.198.194.98 }
+:if ([:len [find where list=$AddressList and address=44.198.20.141]] = 0) do={ add list=$AddressList comment=quora.com address=44.198.20.141 }
+:if ([:len [find where list=$AddressList and address=44.198.217.61]] = 0) do={ add list=$AddressList comment=quora.com address=44.198.217.61 }
+:if ([:len [find where list=$AddressList and address=44.198.242.233]] = 0) do={ add list=$AddressList comment=quora.com address=44.198.242.233 }
+:if ([:len [find where list=$AddressList and address=44.198.67.160]] = 0) do={ add list=$AddressList comment=quora.com address=44.198.67.160 }
+:if ([:len [find where list=$AddressList and address=44.199.32.128]] = 0) do={ add list=$AddressList comment=quora.com address=44.199.32.128 }
+:if ([:len [find where list=$AddressList and address=44.199.7.213]] = 0) do={ add list=$AddressList comment=quora.com address=44.199.7.213 }
+:if ([:len [find where list=$AddressList and address=44.205.126.156]] = 0) do={ add list=$AddressList comment=quora.com address=44.205.126.156 }
+:if ([:len [find where list=$AddressList and address=44.205.130.86]] = 0) do={ add list=$AddressList comment=quora.com address=44.205.130.86 }
+:if ([:len [find where list=$AddressList and address=44.205.211.220]] = 0) do={ add list=$AddressList comment=quora.com address=44.205.211.220 }
+:if ([:len [find where list=$AddressList and address=44.205.85.196]] = 0) do={ add list=$AddressList comment=quora.com address=44.205.85.196 }
 :if ([:len [find where list=$AddressList and address=44.206.128.70]] = 0) do={ add list=$AddressList comment=quora.com address=44.206.128.70 }
 :if ([:len [find where list=$AddressList and address=44.206.146.83]] = 0) do={ add list=$AddressList comment=quora.com address=44.206.146.83 }
 :if ([:len [find where list=$AddressList and address=44.206.172.91]] = 0) do={ add list=$AddressList comment=quora.com address=44.206.172.91 }
@@ -169,14 +180,3 @@
 :if ([:len [find where list=$AddressList and address=52.205.230.123]] = 0) do={ add list=$AddressList comment=quora.com address=52.205.230.123 }
 :if ([:len [find where list=$AddressList and address=52.205.5.76]] = 0) do={ add list=$AddressList comment=quora.com address=52.205.5.76 }
 :if ([:len [find where list=$AddressList and address=52.205.50.57]] = 0) do={ add list=$AddressList comment=quora.com address=52.205.50.57 }
-:if ([:len [find where list=$AddressList and address=52.206.1.187]] = 0) do={ add list=$AddressList comment=quora.com address=52.206.1.187 }
-:if ([:len [find where list=$AddressList and address=52.206.134.108]] = 0) do={ add list=$AddressList comment=quora.com address=52.206.134.108 }
-:if ([:len [find where list=$AddressList and address=52.206.14.164]] = 0) do={ add list=$AddressList comment=quora.com address=52.206.14.164 }
-:if ([:len [find where list=$AddressList and address=52.206.177.20]] = 0) do={ add list=$AddressList comment=quora.com address=52.206.177.20 }
-:if ([:len [find where list=$AddressList and address=52.206.226.171]] = 0) do={ add list=$AddressList comment=quora.com address=52.206.226.171 }
-:if ([:len [find where list=$AddressList and address=52.206.77.120]] = 0) do={ add list=$AddressList comment=quora.com address=52.206.77.120 }
-:if ([:len [find where list=$AddressList and address=52.207.101.117]] = 0) do={ add list=$AddressList comment=quora.com address=52.207.101.117 }
-:if ([:len [find where list=$AddressList and address=52.207.116.199]] = 0) do={ add list=$AddressList comment=quora.com address=52.207.116.199 }
-:if ([:len [find where list=$AddressList and address=52.207.120.202]] = 0) do={ add list=$AddressList comment=quora.com address=52.207.120.202 }
-:if ([:len [find where list=$AddressList and address=52.207.123.211]] = 0) do={ add list=$AddressList comment=quora.com address=52.207.123.211 }
-:if ([:len [find where list=$AddressList and address=52.207.129.244]] = 0) do={ add list=$AddressList comment=quora.com address=52.207.129.244 }

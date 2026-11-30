@@ -29,7 +29,6 @@
 :if ([:len [find where list=$AddressList and address=2.59.62.0/23]] = 0) do={ add list=$AddressList comment=AS56655 address=2.59.62.0/23 }
 :if ([:len [find where list=$AddressList and address=200.102.80.0/24]] = 0) do={ add list=$AddressList comment=AS56655 address=200.102.80.0/24 }
 :if ([:len [find where list=$AddressList and address=200.141.185.0/24]] = 0) do={ add list=$AddressList comment=AS56655 address=200.141.185.0/24 }
-:if ([:len [find where list=$AddressList and address=200.141.190.0/23]] = 0) do={ add list=$AddressList comment=AS56655 address=200.141.190.0/23 }
 :if ([:len [find where list=$AddressList and address=201.24.224.0/21]] = 0) do={ add list=$AddressList comment=AS56655 address=201.24.224.0/21 }
 :if ([:len [find where list=$AddressList and address=202.50.55.0/24]] = 0) do={ add list=$AddressList comment=AS56655 address=202.50.55.0/24 }
 :if ([:len [find where list=$AddressList and address=23.88.240.0/22]] = 0) do={ add list=$AddressList comment=AS56655 address=23.88.240.0/22 }
@@ -38,6 +37,7 @@
 :if ([:len [find where list=$AddressList and address=23.95.98.0/24]] = 0) do={ add list=$AddressList comment=AS56655 address=23.95.98.0/24 }
 :if ([:len [find where list=$AddressList and address=37.230.48.0/24]] = 0) do={ add list=$AddressList comment=AS56655 address=37.230.48.0/24 }
 :if ([:len [find where list=$AddressList and address=37.230.63.0/24]] = 0) do={ add list=$AddressList comment=AS56655 address=37.230.63.0/24 }
+:if ([:len [find where list=$AddressList and address=40.183.160.0/22]] = 0) do={ add list=$AddressList comment=AS56655 address=40.183.160.0/22 }
 :if ([:len [find where list=$AddressList and address=45.149.60.0/24]] = 0) do={ add list=$AddressList comment=AS56655 address=45.149.60.0/24 }
 :if ([:len [find where list=$AddressList and address=45.88.200.0/23]] = 0) do={ add list=$AddressList comment=AS56655 address=45.88.200.0/23 }
 :if ([:len [find where list=$AddressList and address=45.88.202.0/24]] = 0) do={ add list=$AddressList comment=AS56655 address=45.88.202.0/24 }

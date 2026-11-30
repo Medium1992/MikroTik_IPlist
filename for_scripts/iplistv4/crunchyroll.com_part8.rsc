@@ -1,5 +1,9 @@
 :global AddressList
 /ip firewall address-list
+:if ([:len [find where list=$AddressList and address=52.85.5.60]] = 0) do={ add list=$AddressList comment=crunchyroll.com address=52.85.5.60 }
+:if ([:len [find where list=$AddressList and address=52.85.5.70]] = 0) do={ add list=$AddressList comment=crunchyroll.com address=52.85.5.70 }
+:if ([:len [find where list=$AddressList and address=52.85.5.83]] = 0) do={ add list=$AddressList comment=crunchyroll.com address=52.85.5.83 }
+:if ([:len [find where list=$AddressList and address=52.85.5.87]] = 0) do={ add list=$AddressList comment=crunchyroll.com address=52.85.5.87 }
 :if ([:len [find where list=$AddressList and address=54.192.100.10]] = 0) do={ add list=$AddressList comment=crunchyroll.com address=54.192.100.10 }
 :if ([:len [find where list=$AddressList and address=54.192.100.2]] = 0) do={ add list=$AddressList comment=crunchyroll.com address=54.192.100.2 }
 :if ([:len [find where list=$AddressList and address=54.192.100.56]] = 0) do={ add list=$AddressList comment=crunchyroll.com address=54.192.100.56 }

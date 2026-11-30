@@ -121,6 +121,10 @@
 :if ([:len [find where list=$AddressList and address=13.32.27.5]] = 0) do={ add list=$AddressList comment=linktr.ee address=13.32.27.5 }
 :if ([:len [find where list=$AddressList and address=13.32.27.72]] = 0) do={ add list=$AddressList comment=linktr.ee address=13.32.27.72 }
 :if ([:len [find where list=$AddressList and address=13.32.27.98]] = 0) do={ add list=$AddressList comment=linktr.ee address=13.32.27.98 }
+:if ([:len [find where list=$AddressList and address=13.32.28.114]] = 0) do={ add list=$AddressList comment=linktr.ee address=13.32.28.114 }
+:if ([:len [find where list=$AddressList and address=13.32.28.117]] = 0) do={ add list=$AddressList comment=linktr.ee address=13.32.28.117 }
+:if ([:len [find where list=$AddressList and address=13.32.28.42]] = 0) do={ add list=$AddressList comment=linktr.ee address=13.32.28.42 }
+:if ([:len [find where list=$AddressList and address=13.32.28.94]] = 0) do={ add list=$AddressList comment=linktr.ee address=13.32.28.94 }
 :if ([:len [find where list=$AddressList and address=13.33.109.45]] = 0) do={ add list=$AddressList comment=linktr.ee address=13.33.109.45 }
 :if ([:len [find where list=$AddressList and address=13.33.109.50]] = 0) do={ add list=$AddressList comment=linktr.ee address=13.33.109.50 }
 :if ([:len [find where list=$AddressList and address=13.33.109.65]] = 0) do={ add list=$AddressList comment=linktr.ee address=13.33.109.65 }
@@ -176,7 +180,3 @@
 :if ([:len [find where list=$AddressList and address=13.35.36.103]] = 0) do={ add list=$AddressList comment=linktr.ee address=13.35.36.103 }
 :if ([:len [find where list=$AddressList and address=13.35.36.126]] = 0) do={ add list=$AddressList comment=linktr.ee address=13.35.36.126 }
 :if ([:len [find where list=$AddressList and address=13.35.36.69]] = 0) do={ add list=$AddressList comment=linktr.ee address=13.35.36.69 }
-:if ([:len [find where list=$AddressList and address=13.35.36.87]] = 0) do={ add list=$AddressList comment=linktr.ee address=13.35.36.87 }
-:if ([:len [find where list=$AddressList and address=13.35.58.30]] = 0) do={ add list=$AddressList comment=linktr.ee address=13.35.58.30 }
-:if ([:len [find where list=$AddressList and address=13.35.58.56]] = 0) do={ add list=$AddressList comment=linktr.ee address=13.35.58.56 }
-:if ([:len [find where list=$AddressList and address=13.35.58.60]] = 0) do={ add list=$AddressList comment=linktr.ee address=13.35.58.60 }

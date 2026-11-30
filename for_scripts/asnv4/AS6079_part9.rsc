@@ -1,6 +1,5 @@
 :global AddressList
 /ip firewall address-list
-:if ([:len [find where list=$AddressList and address=69.54.248.0/22]] = 0) do={ add list=$AddressList comment=AS6079 address=69.54.248.0/22 }
 :if ([:len [find where list=$AddressList and address=69.57.32.0/20]] = 0) do={ add list=$AddressList comment=AS6079 address=69.57.32.0/20 }
 :if ([:len [find where list=$AddressList and address=69.77.0.0/20]] = 0) do={ add list=$AddressList comment=AS6079 address=69.77.0.0/20 }
 :if ([:len [find where list=$AddressList and address=69.77.17.0/24]] = 0) do={ add list=$AddressList comment=AS6079 address=69.77.17.0/24 }
@@ -151,7 +150,8 @@
 :if ([:len [find where list=$AddressList and address=81.172.58.0/23]] = 0) do={ add list=$AddressList comment=AS6079 address=81.172.58.0/23 }
 :if ([:len [find where list=$AddressList and address=81.22.131.0/24]] = 0) do={ add list=$AddressList comment=AS6079 address=81.22.131.0/24 }
 :if ([:len [find where list=$AddressList and address=82.21.104.0/22]] = 0) do={ add list=$AddressList comment=AS6079 address=82.21.104.0/22 }
-:if ([:len [find where list=$AddressList and address=82.22.128.0/21]] = 0) do={ add list=$AddressList comment=AS6079 address=82.22.128.0/21 }
+:if ([:len [find where list=$AddressList and address=82.22.128.0/24]] = 0) do={ add list=$AddressList comment=AS6079 address=82.22.128.0/24 }
+:if ([:len [find where list=$AddressList and address=82.22.134.0/23]] = 0) do={ add list=$AddressList comment=AS6079 address=82.22.134.0/23 }
 :if ([:len [find where list=$AddressList and address=82.22.136.0/22]] = 0) do={ add list=$AddressList comment=AS6079 address=82.22.136.0/22 }
 :if ([:len [find where list=$AddressList and address=82.22.148.0/22]] = 0) do={ add list=$AddressList comment=AS6079 address=82.22.148.0/22 }
 :if ([:len [find where list=$AddressList and address=82.22.152.0/22]] = 0) do={ add list=$AddressList comment=AS6079 address=82.22.152.0/22 }
@@ -161,7 +161,9 @@
 :if ([:len [find where list=$AddressList and address=82.25.0.0/22]] = 0) do={ add list=$AddressList comment=AS6079 address=82.25.0.0/22 }
 :if ([:len [find where list=$AddressList and address=82.27.136.0/21]] = 0) do={ add list=$AddressList comment=AS6079 address=82.27.136.0/21 }
 :if ([:len [find where list=$AddressList and address=82.27.144.0/20]] = 0) do={ add list=$AddressList comment=AS6079 address=82.27.144.0/20 }
-:if ([:len [find where list=$AddressList and address=82.27.168.0/21]] = 0) do={ add list=$AddressList comment=AS6079 address=82.27.168.0/21 }
+:if ([:len [find where list=$AddressList and address=82.27.168.0/22]] = 0) do={ add list=$AddressList comment=AS6079 address=82.27.168.0/22 }
+:if ([:len [find where list=$AddressList and address=82.27.172.0/24]] = 0) do={ add list=$AddressList comment=AS6079 address=82.27.172.0/24 }
+:if ([:len [find where list=$AddressList and address=82.27.174.0/24]] = 0) do={ add list=$AddressList comment=AS6079 address=82.27.174.0/24 }
 :if ([:len [find where list=$AddressList and address=82.27.24.0/21]] = 0) do={ add list=$AddressList comment=AS6079 address=82.27.24.0/21 }
 :if ([:len [find where list=$AddressList and address=82.27.48.0/20]] = 0) do={ add list=$AddressList comment=AS6079 address=82.27.48.0/20 }
 :if ([:len [find where list=$AddressList and address=82.29.144.0/22]] = 0) do={ add list=$AddressList comment=AS6079 address=82.29.144.0/22 }
@@ -178,5 +180,3 @@
 :if ([:len [find where list=$AddressList and address=82.39.151.0/24]] = 0) do={ add list=$AddressList comment=AS6079 address=82.39.151.0/24 }
 :if ([:len [find where list=$AddressList and address=82.39.234.0/23]] = 0) do={ add list=$AddressList comment=AS6079 address=82.39.234.0/23 }
 :if ([:len [find where list=$AddressList and address=82.39.236.0/23]] = 0) do={ add list=$AddressList comment=AS6079 address=82.39.236.0/23 }
-:if ([:len [find where list=$AddressList and address=82.39.238.0/24]] = 0) do={ add list=$AddressList comment=AS6079 address=82.39.238.0/24 }
-:if ([:len [find where list=$AddressList and address=82.39.252.0/24]] = 0) do={ add list=$AddressList comment=AS6079 address=82.39.252.0/24 }

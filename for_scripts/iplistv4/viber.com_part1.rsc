@@ -55,6 +55,7 @@
 :if ([:len [find where list=$AddressList and address=100.26.103.196]] = 0) do={ add list=$AddressList comment=viber.com address=100.26.103.196 }
 :if ([:len [find where list=$AddressList and address=100.26.113.9]] = 0) do={ add list=$AddressList comment=viber.com address=100.26.113.9 }
 :if ([:len [find where list=$AddressList and address=100.26.116.97]] = 0) do={ add list=$AddressList comment=viber.com address=100.26.116.97 }
+:if ([:len [find where list=$AddressList and address=100.26.125.235]] = 0) do={ add list=$AddressList comment=viber.com address=100.26.125.235 }
 :if ([:len [find where list=$AddressList and address=100.26.127.137]] = 0) do={ add list=$AddressList comment=viber.com address=100.26.127.137 }
 :if ([:len [find where list=$AddressList and address=100.26.132.31]] = 0) do={ add list=$AddressList comment=viber.com address=100.26.132.31 }
 :if ([:len [find where list=$AddressList and address=100.26.160.154]] = 0) do={ add list=$AddressList comment=viber.com address=100.26.160.154 }
@@ -179,4 +180,3 @@
 :if ([:len [find where list=$AddressList and address=100.49.108.251]] = 0) do={ add list=$AddressList comment=viber.com address=100.49.108.251 }
 :if ([:len [find where list=$AddressList and address=100.49.121.138]] = 0) do={ add list=$AddressList comment=viber.com address=100.49.121.138 }
 :if ([:len [find where list=$AddressList and address=100.49.124.119]] = 0) do={ add list=$AddressList comment=viber.com address=100.49.124.119 }
-:if ([:len [find where list=$AddressList and address=100.49.135.25]] = 0) do={ add list=$AddressList comment=viber.com address=100.49.135.25 }

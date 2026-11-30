@@ -2,6 +2,28 @@
 :global RouteTab
 :global GateWay
 /ip route
+:if ([:len [/ip/route/find dst-address=95.101.27.43 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=95.101.27.43 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=itch.io }
+:if ([:len [/ip/route/find dst-address=95.101.27.51 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=95.101.27.51 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=itch.io }
+:if ([:len [/ip/route/find dst-address=95.101.27.7 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=95.101.27.7 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=itch.io }
+:if ([:len [/ip/route/find dst-address=95.101.35.105 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=95.101.35.105 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=itch.io }
+:if ([:len [/ip/route/find dst-address=95.101.35.11 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=95.101.35.11 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=itch.io }
+:if ([:len [/ip/route/find dst-address=95.101.35.112 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=95.101.35.112 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=itch.io }
+:if ([:len [/ip/route/find dst-address=95.101.35.17 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=95.101.35.17 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=itch.io }
+:if ([:len [/ip/route/find dst-address=95.101.35.18 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=95.101.35.18 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=itch.io }
+:if ([:len [/ip/route/find dst-address=95.101.35.19 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=95.101.35.19 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=itch.io }
+:if ([:len [/ip/route/find dst-address=95.101.35.66 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=95.101.35.66 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=itch.io }
+:if ([:len [/ip/route/find dst-address=95.101.35.74 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=95.101.35.74 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=itch.io }
+:if ([:len [/ip/route/find dst-address=95.101.35.83 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=95.101.35.83 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=itch.io }
+:if ([:len [/ip/route/find dst-address=95.101.35.91 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=95.101.35.91 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=itch.io }
+:if ([:len [/ip/route/find dst-address=95.101.35.96 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=95.101.35.96 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=itch.io }
+:if ([:len [/ip/route/find dst-address=95.101.35.99 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=95.101.35.99 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=itch.io }
+:if ([:len [/ip/route/find dst-address=95.101.54.104 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=95.101.54.104 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=itch.io }
+:if ([:len [/ip/route/find dst-address=95.101.54.114 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=95.101.54.114 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=itch.io }
+:if ([:len [/ip/route/find dst-address=95.101.54.128 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=95.101.54.128 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=itch.io }
+:if ([:len [/ip/route/find dst-address=95.101.54.129 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=95.101.54.129 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=itch.io }
+:if ([:len [/ip/route/find dst-address=95.101.54.136 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=95.101.54.136 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=itch.io }
+:if ([:len [/ip/route/find dst-address=95.101.54.210 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=95.101.54.210 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=itch.io }
+:if ([:len [/ip/route/find dst-address=95.101.54.211 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=95.101.54.211 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=itch.io }
 :if ([:len [/ip/route/find dst-address=95.101.54.217 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=95.101.54.217 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=itch.io }
 :if ([:len [/ip/route/find dst-address=95.101.54.218 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=95.101.54.218 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=itch.io }
 :if ([:len [/ip/route/find dst-address=95.101.54.227 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=95.101.54.227 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=itch.io }
@@ -80,14 +102,3 @@
 :if ([:len [/ip/route/find dst-address=96.16.53.162 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=96.16.53.162 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=itch.io }
 :if ([:len [/ip/route/find dst-address=96.16.53.164 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=96.16.53.164 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=itch.io }
 :if ([:len [/ip/route/find dst-address=96.17.164.144 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=96.17.164.144 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=itch.io }
-:if ([:len [/ip/route/find dst-address=96.17.164.146 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=96.17.164.146 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=itch.io }
-:if ([:len [/ip/route/find dst-address=96.17.178.143 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=96.17.178.143 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=itch.io }
-:if ([:len [/ip/route/find dst-address=96.17.178.163 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=96.17.178.163 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=itch.io }
-:if ([:len [/ip/route/find dst-address=96.17.178.189 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=96.17.178.189 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=itch.io }
-:if ([:len [/ip/route/find dst-address=96.17.178.191 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=96.17.178.191 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=itch.io }
-:if ([:len [/ip/route/find dst-address=96.17.206.14 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=96.17.206.14 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=itch.io }
-:if ([:len [/ip/route/find dst-address=96.17.206.26 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=96.17.206.26 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=itch.io }
-:if ([:len [/ip/route/find dst-address=96.17.206.33 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=96.17.206.33 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=itch.io }
-:if ([:len [/ip/route/find dst-address=96.17.206.9 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=96.17.206.9 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=itch.io }
-:if ([:len [/ip/route/find dst-address=96.17.207.136 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=96.17.207.136 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=itch.io }
-:if ([:len [/ip/route/find dst-address=96.17.207.139 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=96.17.207.139 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=itch.io }

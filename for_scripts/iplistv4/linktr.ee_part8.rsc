@@ -1,5 +1,9 @@
 :global AddressList
 /ip firewall address-list
+:if ([:len [find where list=$AddressList and address=52.85.223.6]] = 0) do={ add list=$AddressList comment=linktr.ee address=52.85.223.6 }
+:if ([:len [find where list=$AddressList and address=52.85.223.68]] = 0) do={ add list=$AddressList comment=linktr.ee address=52.85.223.68 }
+:if ([:len [find where list=$AddressList and address=52.85.223.8]] = 0) do={ add list=$AddressList comment=linktr.ee address=52.85.223.8 }
+:if ([:len [find where list=$AddressList and address=52.85.47.105]] = 0) do={ add list=$AddressList comment=linktr.ee address=52.85.47.105 }
 :if ([:len [find where list=$AddressList and address=52.85.47.11]] = 0) do={ add list=$AddressList comment=linktr.ee address=52.85.47.11 }
 :if ([:len [find where list=$AddressList and address=52.85.47.55]] = 0) do={ add list=$AddressList comment=linktr.ee address=52.85.47.55 }
 :if ([:len [find where list=$AddressList and address=52.85.47.88]] = 0) do={ add list=$AddressList comment=linktr.ee address=52.85.47.88 }
@@ -176,7 +180,3 @@
 :if ([:len [find where list=$AddressList and address=99.86.159.88]] = 0) do={ add list=$AddressList comment=linktr.ee address=99.86.159.88 }
 :if ([:len [find where list=$AddressList and address=99.86.159.94]] = 0) do={ add list=$AddressList comment=linktr.ee address=99.86.159.94 }
 :if ([:len [find where list=$AddressList and address=99.86.171.126]] = 0) do={ add list=$AddressList comment=linktr.ee address=99.86.171.126 }
-:if ([:len [find where list=$AddressList and address=99.86.171.18]] = 0) do={ add list=$AddressList comment=linktr.ee address=99.86.171.18 }
-:if ([:len [find where list=$AddressList and address=99.86.171.33]] = 0) do={ add list=$AddressList comment=linktr.ee address=99.86.171.33 }
-:if ([:len [find where list=$AddressList and address=99.86.171.96]] = 0) do={ add list=$AddressList comment=linktr.ee address=99.86.171.96 }
-:if ([:len [find where list=$AddressList and address=99.86.229.111]] = 0) do={ add list=$AddressList comment=linktr.ee address=99.86.229.111 }

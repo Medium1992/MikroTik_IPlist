@@ -1,5 +1,16 @@
 :global AddressList
 /ip firewall address-list
+:if ([:len [find where list=$AddressList and address=47.45.96.0/19]] = 0) do={ add list=$AddressList comment=AS22516 address=47.45.96.0/19 }
+:if ([:len [find where list=$AddressList and address=47.47.64.0/18]] = 0) do={ add list=$AddressList comment=AS22516 address=47.47.64.0/18 }
+:if ([:len [find where list=$AddressList and address=47.6.128.0/30]] = 0) do={ add list=$AddressList comment=AS22516 address=47.6.128.0/30 }
+:if ([:len [find where list=$AddressList and address=47.6.128.128/25]] = 0) do={ add list=$AddressList comment=AS22516 address=47.6.128.128/25 }
+:if ([:len [find where list=$AddressList and address=47.6.128.16/28]] = 0) do={ add list=$AddressList comment=AS22516 address=47.6.128.16/28 }
+:if ([:len [find where list=$AddressList and address=47.6.128.32/27]] = 0) do={ add list=$AddressList comment=AS22516 address=47.6.128.32/27 }
+:if ([:len [find where list=$AddressList and address=47.6.128.4/31]] = 0) do={ add list=$AddressList comment=AS22516 address=47.6.128.4/31 }
+:if ([:len [find where list=$AddressList and address=47.6.128.64/26]] = 0) do={ add list=$AddressList comment=AS22516 address=47.6.128.64/26 }
+:if ([:len [find where list=$AddressList and address=47.6.128.7/32]] = 0) do={ add list=$AddressList comment=AS22516 address=47.6.128.7/32 }
+:if ([:len [find where list=$AddressList and address=47.6.128.8/29]] = 0) do={ add list=$AddressList comment=AS22516 address=47.6.128.8/29 }
+:if ([:len [find where list=$AddressList and address=47.6.129.0/24]] = 0) do={ add list=$AddressList comment=AS22516 address=47.6.129.0/24 }
 :if ([:len [find where list=$AddressList and address=47.6.130.0/23]] = 0) do={ add list=$AddressList comment=AS22516 address=47.6.130.0/23 }
 :if ([:len [find where list=$AddressList and address=47.6.132.0/22]] = 0) do={ add list=$AddressList comment=AS22516 address=47.6.132.0/22 }
 :if ([:len [find where list=$AddressList and address=47.6.136.0/21]] = 0) do={ add list=$AddressList comment=AS22516 address=47.6.136.0/21 }
@@ -169,14 +180,3 @@
 :if ([:len [find where list=$AddressList and address=66.215.48.0/23]] = 0) do={ add list=$AddressList comment=AS22516 address=66.215.48.0/23 }
 :if ([:len [find where list=$AddressList and address=66.215.50.0/25]] = 0) do={ add list=$AddressList comment=AS22516 address=66.215.50.0/25 }
 :if ([:len [find where list=$AddressList and address=66.215.50.128/26]] = 0) do={ add list=$AddressList comment=AS22516 address=66.215.50.128/26 }
-:if ([:len [find where list=$AddressList and address=66.215.50.192/27]] = 0) do={ add list=$AddressList comment=AS22516 address=66.215.50.192/27 }
-:if ([:len [find where list=$AddressList and address=66.215.50.224/28]] = 0) do={ add list=$AddressList comment=AS22516 address=66.215.50.224/28 }
-:if ([:len [find where list=$AddressList and address=66.215.50.240/30]] = 0) do={ add list=$AddressList comment=AS22516 address=66.215.50.240/30 }
-:if ([:len [find where list=$AddressList and address=66.215.50.244/31]] = 0) do={ add list=$AddressList comment=AS22516 address=66.215.50.244/31 }
-:if ([:len [find where list=$AddressList and address=66.215.50.247/32]] = 0) do={ add list=$AddressList comment=AS22516 address=66.215.50.247/32 }
-:if ([:len [find where list=$AddressList and address=66.215.50.248/29]] = 0) do={ add list=$AddressList comment=AS22516 address=66.215.50.248/29 }
-:if ([:len [find where list=$AddressList and address=66.215.51.0/24]] = 0) do={ add list=$AddressList comment=AS22516 address=66.215.51.0/24 }
-:if ([:len [find where list=$AddressList and address=66.215.52.0/22]] = 0) do={ add list=$AddressList comment=AS22516 address=66.215.52.0/22 }
-:if ([:len [find where list=$AddressList and address=66.215.56.0/21]] = 0) do={ add list=$AddressList comment=AS22516 address=66.215.56.0/21 }
-:if ([:len [find where list=$AddressList and address=67.53.96.0/20]] = 0) do={ add list=$AddressList comment=AS22516 address=67.53.96.0/20 }
-:if ([:len [find where list=$AddressList and address=68.113.48.0/24]] = 0) do={ add list=$AddressList comment=AS22516 address=68.113.48.0/24 }

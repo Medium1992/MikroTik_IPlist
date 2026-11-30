@@ -1,5 +1,9 @@
 :global AddressList
 /ip firewall address-list
+:if ([:len [find where list=$AddressList and address=18.165.72.113]] = 0) do={ add list=$AddressList comment=linktr.ee address=18.165.72.113 }
+:if ([:len [find where list=$AddressList and address=18.165.72.114]] = 0) do={ add list=$AddressList comment=linktr.ee address=18.165.72.114 }
+:if ([:len [find where list=$AddressList and address=18.165.72.13]] = 0) do={ add list=$AddressList comment=linktr.ee address=18.165.72.13 }
+:if ([:len [find where list=$AddressList and address=18.165.72.14]] = 0) do={ add list=$AddressList comment=linktr.ee address=18.165.72.14 }
 :if ([:len [find where list=$AddressList and address=18.165.72.21]] = 0) do={ add list=$AddressList comment=linktr.ee address=18.165.72.21 }
 :if ([:len [find where list=$AddressList and address=18.165.72.26]] = 0) do={ add list=$AddressList comment=linktr.ee address=18.165.72.26 }
 :if ([:len [find where list=$AddressList and address=18.165.72.27]] = 0) do={ add list=$AddressList comment=linktr.ee address=18.165.72.27 }
@@ -176,7 +180,3 @@
 :if ([:len [find where list=$AddressList and address=18.239.83.97]] = 0) do={ add list=$AddressList comment=linktr.ee address=18.239.83.97 }
 :if ([:len [find where list=$AddressList and address=18.239.94.17]] = 0) do={ add list=$AddressList comment=linktr.ee address=18.239.94.17 }
 :if ([:len [find where list=$AddressList and address=18.239.94.21]] = 0) do={ add list=$AddressList comment=linktr.ee address=18.239.94.21 }
-:if ([:len [find where list=$AddressList and address=18.239.94.37]] = 0) do={ add list=$AddressList comment=linktr.ee address=18.239.94.37 }
-:if ([:len [find where list=$AddressList and address=18.239.94.55]] = 0) do={ add list=$AddressList comment=linktr.ee address=18.239.94.55 }
-:if ([:len [find where list=$AddressList and address=18.244.102.28]] = 0) do={ add list=$AddressList comment=linktr.ee address=18.244.102.28 }
-:if ([:len [find where list=$AddressList and address=18.244.102.34]] = 0) do={ add list=$AddressList comment=linktr.ee address=18.244.102.34 }

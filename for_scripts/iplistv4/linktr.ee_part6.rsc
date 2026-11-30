@@ -1,5 +1,9 @@
 :global AddressList
 /ip firewall address-list
+:if ([:len [find where list=$AddressList and address=3.160.188.107]] = 0) do={ add list=$AddressList comment=linktr.ee address=3.160.188.107 }
+:if ([:len [find where list=$AddressList and address=3.160.188.43]] = 0) do={ add list=$AddressList comment=linktr.ee address=3.160.188.43 }
+:if ([:len [find where list=$AddressList and address=3.160.188.48]] = 0) do={ add list=$AddressList comment=linktr.ee address=3.160.188.48 }
+:if ([:len [find where list=$AddressList and address=3.160.188.55]] = 0) do={ add list=$AddressList comment=linktr.ee address=3.160.188.55 }
 :if ([:len [find where list=$AddressList and address=3.160.212.100]] = 0) do={ add list=$AddressList comment=linktr.ee address=3.160.212.100 }
 :if ([:len [find where list=$AddressList and address=3.160.212.17]] = 0) do={ add list=$AddressList comment=linktr.ee address=3.160.212.17 }
 :if ([:len [find where list=$AddressList and address=3.160.212.27]] = 0) do={ add list=$AddressList comment=linktr.ee address=3.160.212.27 }
@@ -176,7 +180,3 @@
 :if ([:len [find where list=$AddressList and address=3.165.206.77]] = 0) do={ add list=$AddressList comment=linktr.ee address=3.165.206.77 }
 :if ([:len [find where list=$AddressList and address=3.165.206.85]] = 0) do={ add list=$AddressList comment=linktr.ee address=3.165.206.85 }
 :if ([:len [find where list=$AddressList and address=3.165.206.92]] = 0) do={ add list=$AddressList comment=linktr.ee address=3.165.206.92 }
-:if ([:len [find where list=$AddressList and address=3.165.232.102]] = 0) do={ add list=$AddressList comment=linktr.ee address=3.165.232.102 }
-:if ([:len [find where list=$AddressList and address=3.165.232.106]] = 0) do={ add list=$AddressList comment=linktr.ee address=3.165.232.106 }
-:if ([:len [find where list=$AddressList and address=3.165.232.110]] = 0) do={ add list=$AddressList comment=linktr.ee address=3.165.232.110 }
-:if ([:len [find where list=$AddressList and address=3.165.232.21]] = 0) do={ add list=$AddressList comment=linktr.ee address=3.165.232.21 }

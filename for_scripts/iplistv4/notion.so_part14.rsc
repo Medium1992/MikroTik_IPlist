@@ -1,5 +1,9 @@
 :global AddressList
 /ip firewall address-list
+:if ([:len [find where list=$AddressList and address=3.5.87.173]] = 0) do={ add list=$AddressList comment=notion.so address=3.5.87.173 }
+:if ([:len [find where list=$AddressList and address=3.5.87.174]] = 0) do={ add list=$AddressList comment=notion.so address=3.5.87.174 }
+:if ([:len [find where list=$AddressList and address=3.5.87.175]] = 0) do={ add list=$AddressList comment=notion.so address=3.5.87.175 }
+:if ([:len [find where list=$AddressList and address=3.5.87.176]] = 0) do={ add list=$AddressList comment=notion.so address=3.5.87.176 }
 :if ([:len [find where list=$AddressList and address=3.5.87.18]] = 0) do={ add list=$AddressList comment=notion.so address=3.5.87.18 }
 :if ([:len [find where list=$AddressList and address=3.5.87.19]] = 0) do={ add list=$AddressList comment=notion.so address=3.5.87.19 }
 :if ([:len [find where list=$AddressList and address=3.5.87.191]] = 0) do={ add list=$AddressList comment=notion.so address=3.5.87.191 }
@@ -176,7 +180,3 @@
 :if ([:len [find where list=$AddressList and address=52.218.137.25]] = 0) do={ add list=$AddressList comment=notion.so address=52.218.137.25 }
 :if ([:len [find where list=$AddressList and address=52.218.137.33]] = 0) do={ add list=$AddressList comment=notion.so address=52.218.137.33 }
 :if ([:len [find where list=$AddressList and address=52.218.137.41]] = 0) do={ add list=$AddressList comment=notion.so address=52.218.137.41 }
-:if ([:len [find where list=$AddressList and address=52.218.137.49]] = 0) do={ add list=$AddressList comment=notion.so address=52.218.137.49 }
-:if ([:len [find where list=$AddressList and address=52.218.137.57]] = 0) do={ add list=$AddressList comment=notion.so address=52.218.137.57 }
-:if ([:len [find where list=$AddressList and address=52.218.137.65]] = 0) do={ add list=$AddressList comment=notion.so address=52.218.137.65 }
-:if ([:len [find where list=$AddressList and address=52.218.137.73]] = 0) do={ add list=$AddressList comment=notion.so address=52.218.137.73 }

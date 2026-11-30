@@ -109,6 +109,10 @@
 :if ([:len [find where list=$AddressList and address=13.32.220.31]] = 0) do={ add list=$AddressList comment=crunchyroll.com address=13.32.220.31 }
 :if ([:len [find where list=$AddressList and address=13.32.220.42]] = 0) do={ add list=$AddressList comment=crunchyroll.com address=13.32.220.42 }
 :if ([:len [find where list=$AddressList and address=13.32.220.80]] = 0) do={ add list=$AddressList comment=crunchyroll.com address=13.32.220.80 }
+:if ([:len [find where list=$AddressList and address=13.32.28.45]] = 0) do={ add list=$AddressList comment=crunchyroll.com address=13.32.28.45 }
+:if ([:len [find where list=$AddressList and address=13.32.28.57]] = 0) do={ add list=$AddressList comment=crunchyroll.com address=13.32.28.57 }
+:if ([:len [find where list=$AddressList and address=13.32.28.58]] = 0) do={ add list=$AddressList comment=crunchyroll.com address=13.32.28.58 }
+:if ([:len [find where list=$AddressList and address=13.32.28.96]] = 0) do={ add list=$AddressList comment=crunchyroll.com address=13.32.28.96 }
 :if ([:len [find where list=$AddressList and address=13.32.99.116]] = 0) do={ add list=$AddressList comment=crunchyroll.com address=13.32.99.116 }
 :if ([:len [find where list=$AddressList and address=13.32.99.17]] = 0) do={ add list=$AddressList comment=crunchyroll.com address=13.32.99.17 }
 :if ([:len [find where list=$AddressList and address=13.32.99.45]] = 0) do={ add list=$AddressList comment=crunchyroll.com address=13.32.99.45 }
@@ -176,7 +180,3 @@
 :if ([:len [find where list=$AddressList and address=18.154.161.74]] = 0) do={ add list=$AddressList comment=crunchyroll.com address=18.154.161.74 }
 :if ([:len [find where list=$AddressList and address=18.154.161.8]] = 0) do={ add list=$AddressList comment=crunchyroll.com address=18.154.161.8 }
 :if ([:len [find where list=$AddressList and address=18.154.161.97]] = 0) do={ add list=$AddressList comment=crunchyroll.com address=18.154.161.97 }
-:if ([:len [find where list=$AddressList and address=18.154.22.105]] = 0) do={ add list=$AddressList comment=crunchyroll.com address=18.154.22.105 }
-:if ([:len [find where list=$AddressList and address=18.154.22.38]] = 0) do={ add list=$AddressList comment=crunchyroll.com address=18.154.22.38 }
-:if ([:len [find where list=$AddressList and address=18.154.22.6]] = 0) do={ add list=$AddressList comment=crunchyroll.com address=18.154.22.6 }
-:if ([:len [find where list=$AddressList and address=18.154.22.96]] = 0) do={ add list=$AddressList comment=crunchyroll.com address=18.154.22.96 }

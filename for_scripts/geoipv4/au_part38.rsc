@@ -1,7 +1,5 @@
 :global AddressList
 /ip firewall address-list
-:if ([:len [find where list=$AddressList and address=20.191.192.0/18]] = 0) do={ add list=$AddressList comment=au address=20.191.192.0/18 }
-:if ([:len [find where list=$AddressList and address=20.193.0.0/17]] = 0) do={ add list=$AddressList comment=au address=20.193.0.0/17 }
 :if ([:len [find where list=$AddressList and address=20.20.54.128/26]] = 0) do={ add list=$AddressList comment=au address=20.20.54.128/26 }
 :if ([:len [find where list=$AddressList and address=20.20.57.128/28]] = 0) do={ add list=$AddressList comment=au address=20.20.57.128/28 }
 :if ([:len [find where list=$AddressList and address=20.201.176.0/23]] = 0) do={ add list=$AddressList comment=au address=20.201.176.0/23 }
@@ -145,7 +143,10 @@
 :if ([:len [find where list=$AddressList and address=202.130.200.0/23]] = 0) do={ add list=$AddressList comment=au address=202.130.200.0/23 }
 :if ([:len [find where list=$AddressList and address=202.130.202.0/24]] = 0) do={ add list=$AddressList comment=au address=202.130.202.0/24 }
 :if ([:len [find where list=$AddressList and address=202.130.204.0/22]] = 0) do={ add list=$AddressList comment=au address=202.130.204.0/22 }
-:if ([:len [find where list=$AddressList and address=202.130.208.0/20]] = 0) do={ add list=$AddressList comment=au address=202.130.208.0/20 }
+:if ([:len [find where list=$AddressList and address=202.130.208.0/21]] = 0) do={ add list=$AddressList comment=au address=202.130.208.0/21 }
+:if ([:len [find where list=$AddressList and address=202.130.216.0/24]] = 0) do={ add list=$AddressList comment=au address=202.130.216.0/24 }
+:if ([:len [find where list=$AddressList and address=202.130.218.0/23]] = 0) do={ add list=$AddressList comment=au address=202.130.218.0/23 }
+:if ([:len [find where list=$AddressList and address=202.130.220.0/22]] = 0) do={ add list=$AddressList comment=au address=202.130.220.0/22 }
 :if ([:len [find where list=$AddressList and address=202.130.32.0/22]] = 0) do={ add list=$AddressList comment=au address=202.130.32.0/22 }
 :if ([:len [find where list=$AddressList and address=202.130.44.0/22]] = 0) do={ add list=$AddressList comment=au address=202.130.44.0/22 }
 :if ([:len [find where list=$AddressList and address=202.130.48.0/22]] = 0) do={ add list=$AddressList comment=au address=202.130.48.0/22 }
@@ -159,7 +160,7 @@
 :if ([:len [find where list=$AddressList and address=202.134.232.0/22]] = 0) do={ add list=$AddressList comment=au address=202.134.232.0/22 }
 :if ([:len [find where list=$AddressList and address=202.134.237.0/24]] = 0) do={ add list=$AddressList comment=au address=202.134.237.0/24 }
 :if ([:len [find where list=$AddressList and address=202.134.238.0/23]] = 0) do={ add list=$AddressList comment=au address=202.134.238.0/23 }
-:if ([:len [find where list=$AddressList and address=202.134.240.0/23]] = 0) do={ add list=$AddressList comment=au address=202.134.240.0/23 }
+:if ([:len [find where list=$AddressList and address=202.134.240.0/24]] = 0) do={ add list=$AddressList comment=au address=202.134.240.0/24 }
 :if ([:len [find where list=$AddressList and address=202.134.243.0/24]] = 0) do={ add list=$AddressList comment=au address=202.134.243.0/24 }
 :if ([:len [find where list=$AddressList and address=202.134.244.0/22]] = 0) do={ add list=$AddressList comment=au address=202.134.244.0/22 }
 :if ([:len [find where list=$AddressList and address=202.134.248.0/21]] = 0) do={ add list=$AddressList comment=au address=202.134.248.0/21 }
@@ -179,4 +180,3 @@
 :if ([:len [find where list=$AddressList and address=202.135.97.0/24]] = 0) do={ add list=$AddressList comment=au address=202.135.97.0/24 }
 :if ([:len [find where list=$AddressList and address=202.136.252.0/23]] = 0) do={ add list=$AddressList comment=au address=202.136.252.0/23 }
 :if ([:len [find where list=$AddressList and address=202.136.254.0/24]] = 0) do={ add list=$AddressList comment=au address=202.136.254.0/24 }
-:if ([:len [find where list=$AddressList and address=202.136.32.0/20]] = 0) do={ add list=$AddressList comment=au address=202.136.32.0/20 }

@@ -1,5 +1,9 @@
 :global AddressList
 /ip firewall address-list
+:if ([:len [find where list=$AddressList and address=13.224.214.122]] = 0) do={ add list=$AddressList comment=naukri.com address=13.224.214.122 }
+:if ([:len [find where list=$AddressList and address=13.224.214.74]] = 0) do={ add list=$AddressList comment=naukri.com address=13.224.214.74 }
+:if ([:len [find where list=$AddressList and address=13.224.214.79]] = 0) do={ add list=$AddressList comment=naukri.com address=13.224.214.79 }
+:if ([:len [find where list=$AddressList and address=13.224.222.61]] = 0) do={ add list=$AddressList comment=naukri.com address=13.224.222.61 }
 :if ([:len [find where list=$AddressList and address=13.224.222.75]] = 0) do={ add list=$AddressList comment=naukri.com address=13.224.222.75 }
 :if ([:len [find where list=$AddressList and address=13.224.222.78]] = 0) do={ add list=$AddressList comment=naukri.com address=13.224.222.78 }
 :if ([:len [find where list=$AddressList and address=13.224.222.90]] = 0) do={ add list=$AddressList comment=naukri.com address=13.224.222.90 }
@@ -176,7 +180,3 @@
 :if ([:len [find where list=$AddressList and address=13.227.146.58]] = 0) do={ add list=$AddressList comment=naukri.com address=13.227.146.58 }
 :if ([:len [find where list=$AddressList and address=13.227.146.59]] = 0) do={ add list=$AddressList comment=naukri.com address=13.227.146.59 }
 :if ([:len [find where list=$AddressList and address=13.227.146.7]] = 0) do={ add list=$AddressList comment=naukri.com address=13.227.146.7 }
-:if ([:len [find where list=$AddressList and address=13.227.146.70]] = 0) do={ add list=$AddressList comment=naukri.com address=13.227.146.70 }
-:if ([:len [find where list=$AddressList and address=13.227.146.78]] = 0) do={ add list=$AddressList comment=naukri.com address=13.227.146.78 }
-:if ([:len [find where list=$AddressList and address=13.227.146.81]] = 0) do={ add list=$AddressList comment=naukri.com address=13.227.146.81 }
-:if ([:len [find where list=$AddressList and address=13.227.146.82]] = 0) do={ add list=$AddressList comment=naukri.com address=13.227.146.82 }

@@ -38,6 +38,7 @@
 :if ([:len [find where list=$AddressList and address=209.197.68.0/22]] = 0) do={ add list=$AddressList comment=AS13428 address=209.197.68.0/22 }
 :if ([:len [find where list=$AddressList and address=209.197.72.0/21]] = 0) do={ add list=$AddressList comment=AS13428 address=209.197.72.0/21 }
 :if ([:len [find where list=$AddressList and address=209.197.80.0/20]] = 0) do={ add list=$AddressList comment=AS13428 address=209.197.80.0/20 }
+:if ([:len [find where list=$AddressList and address=209.197.96.0/20]] = 0) do={ add list=$AddressList comment=AS13428 address=209.197.96.0/20 }
 :if ([:len [find where list=$AddressList and address=209.71.160.0/21]] = 0) do={ add list=$AddressList comment=AS13428 address=209.71.160.0/21 }
 :if ([:len [find where list=$AddressList and address=209.71.168.0/24]] = 0) do={ add list=$AddressList comment=AS13428 address=209.71.168.0/24 }
 :if ([:len [find where list=$AddressList and address=209.71.169.0/25]] = 0) do={ add list=$AddressList comment=AS13428 address=209.71.169.0/25 }
@@ -77,6 +78,7 @@
 :if ([:len [find where list=$AddressList and address=209.71.191.72/29]] = 0) do={ add list=$AddressList comment=AS13428 address=209.71.191.72/29 }
 :if ([:len [find where list=$AddressList and address=209.71.191.80/28]] = 0) do={ add list=$AddressList comment=AS13428 address=209.71.191.80/28 }
 :if ([:len [find where list=$AddressList and address=209.71.191.96/27]] = 0) do={ add list=$AddressList comment=AS13428 address=209.71.191.96/27 }
+:if ([:len [find where list=$AddressList and address=216.7.80.0/21]] = 0) do={ add list=$AddressList comment=AS13428 address=216.7.80.0/21 }
 :if ([:len [find where list=$AddressList and address=23.145.32.0/23]] = 0) do={ add list=$AddressList comment=AS13428 address=23.145.32.0/23 }
 :if ([:len [find where list=$AddressList and address=23.152.196.0/24]] = 0) do={ add list=$AddressList comment=AS13428 address=23.152.196.0/24 }
 :if ([:len [find where list=$AddressList and address=23.155.176.0/23]] = 0) do={ add list=$AddressList comment=AS13428 address=23.155.176.0/23 }

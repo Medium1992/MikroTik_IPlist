@@ -135,6 +135,7 @@
 :if ([:len [find where list=$AddressList and address=16.12.101.122]] = 0) do={ add list=$AddressList comment=notion.so address=16.12.101.122 }
 :if ([:len [find where list=$AddressList and address=16.12.101.130]] = 0) do={ add list=$AddressList comment=notion.so address=16.12.101.130 }
 :if ([:len [find where list=$AddressList and address=16.12.101.138]] = 0) do={ add list=$AddressList comment=notion.so address=16.12.101.138 }
+:if ([:len [find where list=$AddressList and address=16.12.101.146]] = 0) do={ add list=$AddressList comment=notion.so address=16.12.101.146 }
 :if ([:len [find where list=$AddressList and address=16.12.101.154]] = 0) do={ add list=$AddressList comment=notion.so address=16.12.101.154 }
 :if ([:len [find where list=$AddressList and address=16.12.101.162]] = 0) do={ add list=$AddressList comment=notion.so address=16.12.101.162 }
 :if ([:len [find where list=$AddressList and address=16.12.101.170]] = 0) do={ add list=$AddressList comment=notion.so address=16.12.101.170 }
@@ -179,4 +180,3 @@
 :if ([:len [find where list=$AddressList and address=16.12.88.178]] = 0) do={ add list=$AddressList comment=notion.so address=16.12.88.178 }
 :if ([:len [find where list=$AddressList and address=16.12.88.18]] = 0) do={ add list=$AddressList comment=notion.so address=16.12.88.18 }
 :if ([:len [find where list=$AddressList and address=16.12.88.186]] = 0) do={ add list=$AddressList comment=notion.so address=16.12.88.186 }
-:if ([:len [find where list=$AddressList and address=16.12.88.194]] = 0) do={ add list=$AddressList comment=notion.so address=16.12.88.194 }

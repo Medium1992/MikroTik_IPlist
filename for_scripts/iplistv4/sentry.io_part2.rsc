@@ -1,5 +1,7 @@
 :global AddressList
 /ip firewall address-list
+:if ([:len [find where list=$AddressList and address=192.178.183.121]] = 0) do={ add list=$AddressList comment=sentry.io address=192.178.183.121 }
+:if ([:len [find where list=$AddressList and address=192.178.194.121]] = 0) do={ add list=$AddressList comment=sentry.io address=192.178.194.121 }
 :if ([:len [find where list=$AddressList and address=192.178.202.121]] = 0) do={ add list=$AddressList comment=sentry.io address=192.178.202.121 }
 :if ([:len [find where list=$AddressList and address=192.178.203.121]] = 0) do={ add list=$AddressList comment=sentry.io address=192.178.203.121 }
 :if ([:len [find where list=$AddressList and address=192.178.204.121]] = 0) do={ add list=$AddressList comment=sentry.io address=192.178.204.121 }
@@ -129,3 +131,5 @@
 :if ([:len [find where list=$AddressList and address=76.76.21.61]] = 0) do={ add list=$AddressList comment=sentry.io address=76.76.21.61 }
 :if ([:len [find where list=$AddressList and address=76.76.21.93]] = 0) do={ add list=$AddressList comment=sentry.io address=76.76.21.93 }
 :if ([:len [find where list=$AddressList and address=76.76.21.98]] = 0) do={ add list=$AddressList comment=sentry.io address=76.76.21.98 }
+:if ([:len [find where list=$AddressList and address=8.47.69.0]] = 0) do={ add list=$AddressList comment=sentry.io address=8.47.69.0 }
+:if ([:len [find where list=$AddressList and address=8.6.112.0]] = 0) do={ add list=$AddressList comment=sentry.io address=8.6.112.0 }

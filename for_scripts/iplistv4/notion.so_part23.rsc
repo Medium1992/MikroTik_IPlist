@@ -1,5 +1,9 @@
 :global AddressList
 /ip firewall address-list
+:if ([:len [find where list=$AddressList and address=52.92.133.26]] = 0) do={ add list=$AddressList comment=notion.so address=52.92.133.26 }
+:if ([:len [find where list=$AddressList and address=52.92.133.34]] = 0) do={ add list=$AddressList comment=notion.so address=52.92.133.34 }
+:if ([:len [find where list=$AddressList and address=52.92.133.42]] = 0) do={ add list=$AddressList comment=notion.so address=52.92.133.42 }
+:if ([:len [find where list=$AddressList and address=52.92.133.50]] = 0) do={ add list=$AddressList comment=notion.so address=52.92.133.50 }
 :if ([:len [find where list=$AddressList and address=52.92.133.58]] = 0) do={ add list=$AddressList comment=notion.so address=52.92.133.58 }
 :if ([:len [find where list=$AddressList and address=52.92.133.66]] = 0) do={ add list=$AddressList comment=notion.so address=52.92.133.66 }
 :if ([:len [find where list=$AddressList and address=52.92.133.74]] = 0) do={ add list=$AddressList comment=notion.so address=52.92.133.74 }
@@ -176,7 +180,3 @@
 :if ([:len [find where list=$AddressList and address=52.92.145.250]] = 0) do={ add list=$AddressList comment=notion.so address=52.92.145.250 }
 :if ([:len [find where list=$AddressList and address=52.92.145.26]] = 0) do={ add list=$AddressList comment=notion.so address=52.92.145.26 }
 :if ([:len [find where list=$AddressList and address=52.92.145.34]] = 0) do={ add list=$AddressList comment=notion.so address=52.92.145.34 }
-:if ([:len [find where list=$AddressList and address=52.92.145.42]] = 0) do={ add list=$AddressList comment=notion.so address=52.92.145.42 }
-:if ([:len [find where list=$AddressList and address=52.92.145.50]] = 0) do={ add list=$AddressList comment=notion.so address=52.92.145.50 }
-:if ([:len [find where list=$AddressList and address=52.92.145.58]] = 0) do={ add list=$AddressList comment=notion.so address=52.92.145.58 }
-:if ([:len [find where list=$AddressList and address=52.92.145.66]] = 0) do={ add list=$AddressList comment=notion.so address=52.92.145.66 }

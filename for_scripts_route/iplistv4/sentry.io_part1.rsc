@@ -2,6 +2,8 @@
 :global RouteTab
 :global GateWay
 /ip route
+:if ([:len [/ip/route/find dst-address=104.18.30.89 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=104.18.30.89 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=sentry.io }
+:if ([:len [/ip/route/find dst-address=104.18.31.89 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=104.18.31.89 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=sentry.io }
 :if ([:len [/ip/route/find dst-address=104.21.112.1 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=104.21.112.1 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=sentry.io }
 :if ([:len [/ip/route/find dst-address=104.21.16.1 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=104.21.16.1 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=sentry.io }
 :if ([:len [/ip/route/find dst-address=104.21.32.1 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=104.21.32.1 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=sentry.io }
@@ -100,5 +102,3 @@
 :if ([:len [/ip/route/find dst-address=151.101.65.195 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=151.101.65.195 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=sentry.io }
 :if ([:len [/ip/route/find dst-address=151.101.66.217 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=151.101.66.217 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=sentry.io }
 :if ([:len [/ip/route/find dst-address=172.217.16.147 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=172.217.16.147 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=sentry.io }
-:if ([:len [/ip/route/find dst-address=172.217.16.179 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=172.217.16.179 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=sentry.io }
-:if ([:len [/ip/route/find dst-address=172.217.16.243 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=172.217.16.243 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=sentry.io }

@@ -1,5 +1,9 @@
 :global AddressList
 /ip firewall address-list
+:if ([:len [find where list=$AddressList and address=2.16.6.33]] = 0) do={ add list=$AddressList comment=svoboda.org address=2.16.6.33 }
+:if ([:len [find where list=$AddressList and address=2.16.6.7]] = 0) do={ add list=$AddressList comment=svoboda.org address=2.16.6.7 }
+:if ([:len [find where list=$AddressList and address=2.16.65.40]] = 0) do={ add list=$AddressList comment=svoboda.org address=2.16.65.40 }
+:if ([:len [find where list=$AddressList and address=2.16.65.64]] = 0) do={ add list=$AddressList comment=svoboda.org address=2.16.65.64 }
 :if ([:len [find where list=$AddressList and address=2.17.100.139]] = 0) do={ add list=$AddressList comment=svoboda.org address=2.17.100.139 }
 :if ([:len [find where list=$AddressList and address=2.17.100.184]] = 0) do={ add list=$AddressList comment=svoboda.org address=2.17.100.184 }
 :if ([:len [find where list=$AddressList and address=2.17.106.58]] = 0) do={ add list=$AddressList comment=svoboda.org address=2.17.106.58 }
@@ -176,7 +180,3 @@
 :if ([:len [find where list=$AddressList and address=2.20.109.80]] = 0) do={ add list=$AddressList comment=svoboda.org address=2.20.109.80 }
 :if ([:len [find where list=$AddressList and address=2.20.109.83]] = 0) do={ add list=$AddressList comment=svoboda.org address=2.20.109.83 }
 :if ([:len [find where list=$AddressList and address=2.20.110.10]] = 0) do={ add list=$AddressList comment=svoboda.org address=2.20.110.10 }
-:if ([:len [find where list=$AddressList and address=2.20.110.162]] = 0) do={ add list=$AddressList comment=svoboda.org address=2.20.110.162 }
-:if ([:len [find where list=$AddressList and address=2.20.110.178]] = 0) do={ add list=$AddressList comment=svoboda.org address=2.20.110.178 }
-:if ([:len [find where list=$AddressList and address=2.20.110.185]] = 0) do={ add list=$AddressList comment=svoboda.org address=2.20.110.185 }
-:if ([:len [find where list=$AddressList and address=2.20.110.43]] = 0) do={ add list=$AddressList comment=svoboda.org address=2.20.110.43 }

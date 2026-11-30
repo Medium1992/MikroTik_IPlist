@@ -1,5 +1,12 @@
 :global AddressList
 /ip firewall address-list
+:if ([:len [find where list=$AddressList and address=52.92.217.2]] = 0) do={ add list=$AddressList comment=notion.so address=52.92.217.2 }
+:if ([:len [find where list=$AddressList and address=52.92.217.202]] = 0) do={ add list=$AddressList comment=notion.so address=52.92.217.202 }
+:if ([:len [find where list=$AddressList and address=52.92.217.210]] = 0) do={ add list=$AddressList comment=notion.so address=52.92.217.210 }
+:if ([:len [find where list=$AddressList and address=52.92.217.218]] = 0) do={ add list=$AddressList comment=notion.so address=52.92.217.218 }
+:if ([:len [find where list=$AddressList and address=52.92.217.226]] = 0) do={ add list=$AddressList comment=notion.so address=52.92.217.226 }
+:if ([:len [find where list=$AddressList and address=52.92.217.234]] = 0) do={ add list=$AddressList comment=notion.so address=52.92.217.234 }
+:if ([:len [find where list=$AddressList and address=52.92.217.242]] = 0) do={ add list=$AddressList comment=notion.so address=52.92.217.242 }
 :if ([:len [find where list=$AddressList and address=52.92.217.250]] = 0) do={ add list=$AddressList comment=notion.so address=52.92.217.250 }
 :if ([:len [find where list=$AddressList and address=52.92.217.26]] = 0) do={ add list=$AddressList comment=notion.so address=52.92.217.26 }
 :if ([:len [find where list=$AddressList and address=52.92.217.34]] = 0) do={ add list=$AddressList comment=notion.so address=52.92.217.34 }
@@ -15,6 +22,7 @@
 :if ([:len [find where list=$AddressList and address=52.92.218.106]] = 0) do={ add list=$AddressList comment=notion.so address=52.92.218.106 }
 :if ([:len [find where list=$AddressList and address=52.92.218.114]] = 0) do={ add list=$AddressList comment=notion.so address=52.92.218.114 }
 :if ([:len [find where list=$AddressList and address=52.92.218.122]] = 0) do={ add list=$AddressList comment=notion.so address=52.92.218.122 }
+:if ([:len [find where list=$AddressList and address=52.92.218.138]] = 0) do={ add list=$AddressList comment=notion.so address=52.92.218.138 }
 :if ([:len [find where list=$AddressList and address=52.92.218.146]] = 0) do={ add list=$AddressList comment=notion.so address=52.92.218.146 }
 :if ([:len [find where list=$AddressList and address=52.92.218.162]] = 0) do={ add list=$AddressList comment=notion.so address=52.92.218.162 }
 :if ([:len [find where list=$AddressList and address=52.92.218.170]] = 0) do={ add list=$AddressList comment=notion.so address=52.92.218.170 }
@@ -172,11 +180,3 @@
 :if ([:len [find where list=$AddressList and address=52.92.227.74]] = 0) do={ add list=$AddressList comment=notion.so address=52.92.227.74 }
 :if ([:len [find where list=$AddressList and address=52.92.227.82]] = 0) do={ add list=$AddressList comment=notion.so address=52.92.227.82 }
 :if ([:len [find where list=$AddressList and address=52.92.227.90]] = 0) do={ add list=$AddressList comment=notion.so address=52.92.227.90 }
-:if ([:len [find where list=$AddressList and address=52.92.227.98]] = 0) do={ add list=$AddressList comment=notion.so address=52.92.227.98 }
-:if ([:len [find where list=$AddressList and address=52.92.228.10]] = 0) do={ add list=$AddressList comment=notion.so address=52.92.228.10 }
-:if ([:len [find where list=$AddressList and address=52.92.228.106]] = 0) do={ add list=$AddressList comment=notion.so address=52.92.228.106 }
-:if ([:len [find where list=$AddressList and address=52.92.228.114]] = 0) do={ add list=$AddressList comment=notion.so address=52.92.228.114 }
-:if ([:len [find where list=$AddressList and address=52.92.228.122]] = 0) do={ add list=$AddressList comment=notion.so address=52.92.228.122 }
-:if ([:len [find where list=$AddressList and address=52.92.228.130]] = 0) do={ add list=$AddressList comment=notion.so address=52.92.228.130 }
-:if ([:len [find where list=$AddressList and address=52.92.228.138]] = 0) do={ add list=$AddressList comment=notion.so address=52.92.228.138 }
-:if ([:len [find where list=$AddressList and address=52.92.228.146]] = 0) do={ add list=$AddressList comment=notion.so address=52.92.228.146 }

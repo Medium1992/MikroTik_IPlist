@@ -1,5 +1,9 @@
 :global AddressList
 /ip firewall address-list
+:if ([:len [find where list=$AddressList and address=52.218.176.113]] = 0) do={ add list=$AddressList comment=notion.so address=52.218.176.113 }
+:if ([:len [find where list=$AddressList and address=52.218.176.121]] = 0) do={ add list=$AddressList comment=notion.so address=52.218.176.121 }
+:if ([:len [find where list=$AddressList and address=52.218.176.129]] = 0) do={ add list=$AddressList comment=notion.so address=52.218.176.129 }
+:if ([:len [find where list=$AddressList and address=52.218.176.137]] = 0) do={ add list=$AddressList comment=notion.so address=52.218.176.137 }
 :if ([:len [find where list=$AddressList and address=52.218.176.145]] = 0) do={ add list=$AddressList comment=notion.so address=52.218.176.145 }
 :if ([:len [find where list=$AddressList and address=52.218.176.153]] = 0) do={ add list=$AddressList comment=notion.so address=52.218.176.153 }
 :if ([:len [find where list=$AddressList and address=52.218.176.161]] = 0) do={ add list=$AddressList comment=notion.so address=52.218.176.161 }
@@ -176,7 +180,3 @@
 :if ([:len [find where list=$AddressList and address=52.218.181.73]] = 0) do={ add list=$AddressList comment=notion.so address=52.218.181.73 }
 :if ([:len [find where list=$AddressList and address=52.218.181.81]] = 0) do={ add list=$AddressList comment=notion.so address=52.218.181.81 }
 :if ([:len [find where list=$AddressList and address=52.218.181.89]] = 0) do={ add list=$AddressList comment=notion.so address=52.218.181.89 }
-:if ([:len [find where list=$AddressList and address=52.218.181.9]] = 0) do={ add list=$AddressList comment=notion.so address=52.218.181.9 }
-:if ([:len [find where list=$AddressList and address=52.218.181.97]] = 0) do={ add list=$AddressList comment=notion.so address=52.218.181.97 }
-:if ([:len [find where list=$AddressList and address=52.218.182.1]] = 0) do={ add list=$AddressList comment=notion.so address=52.218.182.1 }
-:if ([:len [find where list=$AddressList and address=52.218.182.105]] = 0) do={ add list=$AddressList comment=notion.so address=52.218.182.105 }

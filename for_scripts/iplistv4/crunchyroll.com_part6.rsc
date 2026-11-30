@@ -1,5 +1,9 @@
 :global AddressList
 /ip firewall address-list
+:if ([:len [find where list=$AddressList and address=3.162.174.121]] = 0) do={ add list=$AddressList comment=crunchyroll.com address=3.162.174.121 }
+:if ([:len [find where list=$AddressList and address=3.162.174.41]] = 0) do={ add list=$AddressList comment=crunchyroll.com address=3.162.174.41 }
+:if ([:len [find where list=$AddressList and address=3.162.174.62]] = 0) do={ add list=$AddressList comment=crunchyroll.com address=3.162.174.62 }
+:if ([:len [find where list=$AddressList and address=3.162.174.82]] = 0) do={ add list=$AddressList comment=crunchyroll.com address=3.162.174.82 }
 :if ([:len [find where list=$AddressList and address=3.162.247.10]] = 0) do={ add list=$AddressList comment=crunchyroll.com address=3.162.247.10 }
 :if ([:len [find where list=$AddressList and address=3.162.247.100]] = 0) do={ add list=$AddressList comment=crunchyroll.com address=3.162.247.100 }
 :if ([:len [find where list=$AddressList and address=3.162.247.102]] = 0) do={ add list=$AddressList comment=crunchyroll.com address=3.162.247.102 }
@@ -176,7 +180,3 @@
 :if ([:len [find where list=$AddressList and address=3.169.173.52]] = 0) do={ add list=$AddressList comment=crunchyroll.com address=3.169.173.52 }
 :if ([:len [find where list=$AddressList and address=3.169.173.70]] = 0) do={ add list=$AddressList comment=crunchyroll.com address=3.169.173.70 }
 :if ([:len [find where list=$AddressList and address=3.169.173.73]] = 0) do={ add list=$AddressList comment=crunchyroll.com address=3.169.173.73 }
-:if ([:len [find where list=$AddressList and address=3.169.173.76]] = 0) do={ add list=$AddressList comment=crunchyroll.com address=3.169.173.76 }
-:if ([:len [find where list=$AddressList and address=3.169.173.82]] = 0) do={ add list=$AddressList comment=crunchyroll.com address=3.169.173.82 }
-:if ([:len [find where list=$AddressList and address=3.169.173.97]] = 0) do={ add list=$AddressList comment=crunchyroll.com address=3.169.173.97 }
-:if ([:len [find where list=$AddressList and address=3.169.173.98]] = 0) do={ add list=$AddressList comment=crunchyroll.com address=3.169.173.98 }

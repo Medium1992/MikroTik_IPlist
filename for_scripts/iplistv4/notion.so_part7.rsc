@@ -1,5 +1,9 @@
 :global AddressList
 /ip firewall address-list
+:if ([:len [find where list=$AddressList and address=216.198.54.6]] = 0) do={ add list=$AddressList comment=notion.so address=216.198.54.6 }
+:if ([:len [find where list=$AddressList and address=3.160.132.129]] = 0) do={ add list=$AddressList comment=notion.so address=3.160.132.129 }
+:if ([:len [find where list=$AddressList and address=3.160.132.20]] = 0) do={ add list=$AddressList comment=notion.so address=3.160.132.20 }
+:if ([:len [find where list=$AddressList and address=3.160.132.24]] = 0) do={ add list=$AddressList comment=notion.so address=3.160.132.24 }
 :if ([:len [find where list=$AddressList and address=3.160.132.27]] = 0) do={ add list=$AddressList comment=notion.so address=3.160.132.27 }
 :if ([:len [find where list=$AddressList and address=3.160.132.3]] = 0) do={ add list=$AddressList comment=notion.so address=3.160.132.3 }
 :if ([:len [find where list=$AddressList and address=3.160.132.62]] = 0) do={ add list=$AddressList comment=notion.so address=3.160.132.62 }
@@ -176,7 +180,3 @@
 :if ([:len [find where list=$AddressList and address=3.173.182.127]] = 0) do={ add list=$AddressList comment=notion.so address=3.173.182.127 }
 :if ([:len [find where list=$AddressList and address=3.173.182.16]] = 0) do={ add list=$AddressList comment=notion.so address=3.173.182.16 }
 :if ([:len [find where list=$AddressList and address=3.173.182.4]] = 0) do={ add list=$AddressList comment=notion.so address=3.173.182.4 }
-:if ([:len [find where list=$AddressList and address=3.173.182.60]] = 0) do={ add list=$AddressList comment=notion.so address=3.173.182.60 }
-:if ([:len [find where list=$AddressList and address=3.173.182.78]] = 0) do={ add list=$AddressList comment=notion.so address=3.173.182.78 }
-:if ([:len [find where list=$AddressList and address=3.173.182.98]] = 0) do={ add list=$AddressList comment=notion.so address=3.173.182.98 }
-:if ([:len [find where list=$AddressList and address=3.174.113.10]] = 0) do={ add list=$AddressList comment=notion.so address=3.174.113.10 }

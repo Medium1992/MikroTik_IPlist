@@ -1,5 +1,6 @@
 :global AddressList
 /ip firewall address-list
+:if ([:len [find where list=$AddressList and address=52.182.143.212]] = 0) do={ add list=$AddressList comment=chatgpt.com address=52.182.143.212 }
 :if ([:len [find where list=$AddressList and address=52.182.143.213]] = 0) do={ add list=$AddressList comment=chatgpt.com address=52.182.143.213 }
 :if ([:len [find where list=$AddressList and address=52.182.143.214]] = 0) do={ add list=$AddressList comment=chatgpt.com address=52.182.143.214 }
 :if ([:len [find where list=$AddressList and address=52.182.143.215]] = 0) do={ add list=$AddressList comment=chatgpt.com address=52.182.143.215 }

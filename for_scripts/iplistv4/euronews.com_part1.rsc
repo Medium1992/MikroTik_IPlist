@@ -116,7 +116,9 @@
 :if ([:len [find where list=$AddressList and address=52.18.226.78]] = 0) do={ add list=$AddressList comment=euronews.com address=52.18.226.78 }
 :if ([:len [find where list=$AddressList and address=52.18.45.16]] = 0) do={ add list=$AddressList comment=euronews.com address=52.18.45.16 }
 :if ([:len [find where list=$AddressList and address=52.18.75.11]] = 0) do={ add list=$AddressList comment=euronews.com address=52.18.75.11 }
+:if ([:len [find where list=$AddressList and address=52.19.118.55]] = 0) do={ add list=$AddressList comment=euronews.com address=52.19.118.55 }
 :if ([:len [find where list=$AddressList and address=52.19.33.213]] = 0) do={ add list=$AddressList comment=euronews.com address=52.19.33.213 }
+:if ([:len [find where list=$AddressList and address=52.19.54.1]] = 0) do={ add list=$AddressList comment=euronews.com address=52.19.54.1 }
 :if ([:len [find where list=$AddressList and address=52.19.55.201]] = 0) do={ add list=$AddressList comment=euronews.com address=52.19.55.201 }
 :if ([:len [find where list=$AddressList and address=52.208.148.236]] = 0) do={ add list=$AddressList comment=euronews.com address=52.208.148.236 }
 :if ([:len [find where list=$AddressList and address=52.208.159.131]] = 0) do={ add list=$AddressList comment=euronews.com address=52.208.159.131 }
@@ -149,6 +151,7 @@
 :if ([:len [find where list=$AddressList and address=52.30.89.67]] = 0) do={ add list=$AddressList comment=euronews.com address=52.30.89.67 }
 :if ([:len [find where list=$AddressList and address=52.31.173.73]] = 0) do={ add list=$AddressList comment=euronews.com address=52.31.173.73 }
 :if ([:len [find where list=$AddressList and address=52.31.193.107]] = 0) do={ add list=$AddressList comment=euronews.com address=52.31.193.107 }
+:if ([:len [find where list=$AddressList and address=52.31.25.205]] = 0) do={ add list=$AddressList comment=euronews.com address=52.31.25.205 }
 :if ([:len [find where list=$AddressList and address=52.31.91.92]] = 0) do={ add list=$AddressList comment=euronews.com address=52.31.91.92 }
 :if ([:len [find where list=$AddressList and address=52.48.145.97]] = 0) do={ add list=$AddressList comment=euronews.com address=52.48.145.97 }
 :if ([:len [find where list=$AddressList and address=52.48.166.171]] = 0) do={ add list=$AddressList comment=euronews.com address=52.48.166.171 }
@@ -177,6 +180,3 @@
 :if ([:len [find where list=$AddressList and address=54.155.169.216]] = 0) do={ add list=$AddressList comment=euronews.com address=54.155.169.216 }
 :if ([:len [find where list=$AddressList and address=54.155.253.53]] = 0) do={ add list=$AddressList comment=euronews.com address=54.155.253.53 }
 :if ([:len [find where list=$AddressList and address=54.170.203.69]] = 0) do={ add list=$AddressList comment=euronews.com address=54.170.203.69 }
-:if ([:len [find where list=$AddressList and address=54.170.68.141]] = 0) do={ add list=$AddressList comment=euronews.com address=54.170.68.141 }
-:if ([:len [find where list=$AddressList and address=54.171.175.119]] = 0) do={ add list=$AddressList comment=euronews.com address=54.171.175.119 }
-:if ([:len [find where list=$AddressList and address=54.171.176.68]] = 0) do={ add list=$AddressList comment=euronews.com address=54.171.176.68 }

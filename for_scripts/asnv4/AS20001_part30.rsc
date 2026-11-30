@@ -1,9 +1,5 @@
 :global AddressList
 /ip firewall address-list
-:if ([:len [find where list=$AddressList and address=75.84.92.96/27]] = 0) do={ add list=$AddressList comment=AS20001 address=75.84.92.96/27 }
-:if ([:len [find where list=$AddressList and address=75.84.93.0/24]] = 0) do={ add list=$AddressList comment=AS20001 address=75.84.93.0/24 }
-:if ([:len [find where list=$AddressList and address=75.84.94.0/23]] = 0) do={ add list=$AddressList comment=AS20001 address=75.84.94.0/23 }
-:if ([:len [find where list=$AddressList and address=75.84.96.0/20]] = 0) do={ add list=$AddressList comment=AS20001 address=75.84.96.0/20 }
 :if ([:len [find where list=$AddressList and address=75.85.0.0/17]] = 0) do={ add list=$AddressList comment=AS20001 address=75.85.0.0/17 }
 :if ([:len [find where list=$AddressList and address=75.85.128.0/19]] = 0) do={ add list=$AddressList comment=AS20001 address=75.85.128.0/19 }
 :if ([:len [find where list=$AddressList and address=75.85.160.0/20]] = 0) do={ add list=$AddressList comment=AS20001 address=75.85.160.0/20 }
@@ -180,3 +176,7 @@
 :if ([:len [find where list=$AddressList and address=76.168.3.220/32]] = 0) do={ add list=$AddressList comment=AS20001 address=76.168.3.220/32 }
 :if ([:len [find where list=$AddressList and address=76.168.3.222/31]] = 0) do={ add list=$AddressList comment=AS20001 address=76.168.3.222/31 }
 :if ([:len [find where list=$AddressList and address=76.168.3.224/27]] = 0) do={ add list=$AddressList comment=AS20001 address=76.168.3.224/27 }
+:if ([:len [find where list=$AddressList and address=76.168.32.0/23]] = 0) do={ add list=$AddressList comment=AS20001 address=76.168.32.0/23 }
+:if ([:len [find where list=$AddressList and address=76.168.34.0/24]] = 0) do={ add list=$AddressList comment=AS20001 address=76.168.34.0/24 }
+:if ([:len [find where list=$AddressList and address=76.168.35.0/29]] = 0) do={ add list=$AddressList comment=AS20001 address=76.168.35.0/29 }
+:if ([:len [find where list=$AddressList and address=76.168.35.128/25]] = 0) do={ add list=$AddressList comment=AS20001 address=76.168.35.128/25 }

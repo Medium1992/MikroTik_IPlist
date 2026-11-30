@@ -1,5 +1,9 @@
 :global AddressList
 /ip firewall address-list
+:if ([:len [find where list=$AddressList and address=13.249.8.4]] = 0) do={ add list=$AddressList comment=naukri.com address=13.249.8.4 }
+:if ([:len [find where list=$AddressList and address=13.249.8.42]] = 0) do={ add list=$AddressList comment=naukri.com address=13.249.8.42 }
+:if ([:len [find where list=$AddressList and address=13.249.8.43]] = 0) do={ add list=$AddressList comment=naukri.com address=13.249.8.43 }
+:if ([:len [find where list=$AddressList and address=13.249.8.48]] = 0) do={ add list=$AddressList comment=naukri.com address=13.249.8.48 }
 :if ([:len [find where list=$AddressList and address=13.249.8.50]] = 0) do={ add list=$AddressList comment=naukri.com address=13.249.8.50 }
 :if ([:len [find where list=$AddressList and address=13.249.8.60]] = 0) do={ add list=$AddressList comment=naukri.com address=13.249.8.60 }
 :if ([:len [find where list=$AddressList and address=13.249.8.67]] = 0) do={ add list=$AddressList comment=naukri.com address=13.249.8.67 }
@@ -176,7 +180,3 @@
 :if ([:len [find where list=$AddressList and address=13.33.153.6]] = 0) do={ add list=$AddressList comment=naukri.com address=13.33.153.6 }
 :if ([:len [find where list=$AddressList and address=13.33.153.68]] = 0) do={ add list=$AddressList comment=naukri.com address=13.33.153.68 }
 :if ([:len [find where list=$AddressList and address=13.33.153.73]] = 0) do={ add list=$AddressList comment=naukri.com address=13.33.153.73 }
-:if ([:len [find where list=$AddressList and address=13.33.153.92]] = 0) do={ add list=$AddressList comment=naukri.com address=13.33.153.92 }
-:if ([:len [find where list=$AddressList and address=13.33.187.118]] = 0) do={ add list=$AddressList comment=naukri.com address=13.33.187.118 }
-:if ([:len [find where list=$AddressList and address=13.33.187.15]] = 0) do={ add list=$AddressList comment=naukri.com address=13.33.187.15 }
-:if ([:len [find where list=$AddressList and address=13.33.187.40]] = 0) do={ add list=$AddressList comment=naukri.com address=13.33.187.40 }

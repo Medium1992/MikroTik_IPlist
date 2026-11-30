@@ -18,7 +18,6 @@
 :if ([:len [find where list=$AddressList and address=156.154.170.0/23]] = 0) do={ add list=$AddressList comment=AS12008 address=156.154.170.0/23 }
 :if ([:len [find where list=$AddressList and address=156.154.172.0/23]] = 0) do={ add list=$AddressList comment=AS12008 address=156.154.172.0/23 }
 :if ([:len [find where list=$AddressList and address=156.154.174.0/24]] = 0) do={ add list=$AddressList comment=AS12008 address=156.154.174.0/24 }
-:if ([:len [find where list=$AddressList and address=156.154.191.0/24]] = 0) do={ add list=$AddressList comment=AS12008 address=156.154.191.0/24 }
 :if ([:len [find where list=$AddressList and address=156.154.34.0/24]] = 0) do={ add list=$AddressList comment=AS12008 address=156.154.34.0/24 }
 :if ([:len [find where list=$AddressList and address=156.154.54.0/23]] = 0) do={ add list=$AddressList comment=AS12008 address=156.154.54.0/23 }
 :if ([:len [find where list=$AddressList and address=156.154.64.0/21]] = 0) do={ add list=$AddressList comment=AS12008 address=156.154.64.0/21 }
@@ -45,7 +44,6 @@
 :if ([:len [find where list=$AddressList and address=204.74.66.0/23]] = 0) do={ add list=$AddressList comment=AS12008 address=204.74.66.0/23 }
 :if ([:len [find where list=$AddressList and address=204.74.73.0/24]] = 0) do={ add list=$AddressList comment=AS12008 address=204.74.73.0/24 }
 :if ([:len [find where list=$AddressList and address=204.74.74.0/24]] = 0) do={ add list=$AddressList comment=AS12008 address=204.74.74.0/24 }
-:if ([:len [find where list=$AddressList and address=204.74.99.0/24]] = 0) do={ add list=$AddressList comment=AS12008 address=204.74.99.0/24 }
 :if ([:len [find where list=$AddressList and address=207.248.69.0/24]] = 0) do={ add list=$AddressList comment=AS12008 address=207.248.69.0/24 }
 :if ([:len [find where list=$AddressList and address=209.173.58.0/24]] = 0) do={ add list=$AddressList comment=AS12008 address=209.173.58.0/24 }
 :if ([:len [find where list=$AddressList and address=37.209.192.0/24]] = 0) do={ add list=$AddressList comment=AS12008 address=37.209.192.0/24 }

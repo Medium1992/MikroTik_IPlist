@@ -1,5 +1,9 @@
 :global AddressList
 /ip firewall address-list
+:if ([:len [find where list=$AddressList and address=104.28.159.173/32]] = 0) do={ add list=$AddressList comment=br address=104.28.159.173/32 }
+:if ([:len [find where list=$AddressList and address=104.28.159.192/32]] = 0) do={ add list=$AddressList comment=br address=104.28.159.192/32 }
+:if ([:len [find where list=$AddressList and address=104.28.159.205/32]] = 0) do={ add list=$AddressList comment=br address=104.28.159.205/32 }
+:if ([:len [find where list=$AddressList and address=104.28.159.206/31]] = 0) do={ add list=$AddressList comment=br address=104.28.159.206/31 }
 :if ([:len [find where list=$AddressList and address=104.28.159.208/32]] = 0) do={ add list=$AddressList comment=br address=104.28.159.208/32 }
 :if ([:len [find where list=$AddressList and address=104.28.159.42/32]] = 0) do={ add list=$AddressList comment=br address=104.28.159.42/32 }
 :if ([:len [find where list=$AddressList and address=104.28.159.73/32]] = 0) do={ add list=$AddressList comment=br address=104.28.159.73/32 }
@@ -76,6 +80,10 @@
 :if ([:len [find where list=$AddressList and address=104.28.166.229/32]] = 0) do={ add list=$AddressList comment=br address=104.28.166.229/32 }
 :if ([:len [find where list=$AddressList and address=104.28.166.46/32]] = 0) do={ add list=$AddressList comment=br address=104.28.166.46/32 }
 :if ([:len [find where list=$AddressList and address=104.28.167.151/32]] = 0) do={ add list=$AddressList comment=br address=104.28.167.151/32 }
+:if ([:len [find where list=$AddressList and address=104.28.167.195/32]] = 0) do={ add list=$AddressList comment=br address=104.28.167.195/32 }
+:if ([:len [find where list=$AddressList and address=104.28.167.197/32]] = 0) do={ add list=$AddressList comment=br address=104.28.167.197/32 }
+:if ([:len [find where list=$AddressList and address=104.28.167.198/31]] = 0) do={ add list=$AddressList comment=br address=104.28.167.198/31 }
+:if ([:len [find where list=$AddressList and address=104.28.167.200/32]] = 0) do={ add list=$AddressList comment=br address=104.28.167.200/32 }
 :if ([:len [find where list=$AddressList and address=104.28.168.223/32]] = 0) do={ add list=$AddressList comment=br address=104.28.168.223/32 }
 :if ([:len [find where list=$AddressList and address=104.28.168.224/30]] = 0) do={ add list=$AddressList comment=br address=104.28.168.224/30 }
 :if ([:len [find where list=$AddressList and address=104.28.168.228/32]] = 0) do={ add list=$AddressList comment=br address=104.28.168.228/32 }
@@ -172,11 +180,3 @@
 :if ([:len [find where list=$AddressList and address=104.28.189.132/30]] = 0) do={ add list=$AddressList comment=br address=104.28.189.132/30 }
 :if ([:len [find where list=$AddressList and address=104.28.189.136/31]] = 0) do={ add list=$AddressList comment=br address=104.28.189.136/31 }
 :if ([:len [find where list=$AddressList and address=104.28.189.45/32]] = 0) do={ add list=$AddressList comment=br address=104.28.189.45/32 }
-:if ([:len [find where list=$AddressList and address=104.28.189.46/31]] = 0) do={ add list=$AddressList comment=br address=104.28.189.46/31 }
-:if ([:len [find where list=$AddressList and address=104.28.189.48/30]] = 0) do={ add list=$AddressList comment=br address=104.28.189.48/30 }
-:if ([:len [find where list=$AddressList and address=104.28.190.69/32]] = 0) do={ add list=$AddressList comment=br address=104.28.190.69/32 }
-:if ([:len [find where list=$AddressList and address=104.28.190.70/31]] = 0) do={ add list=$AddressList comment=br address=104.28.190.70/31 }
-:if ([:len [find where list=$AddressList and address=104.28.190.72/30]] = 0) do={ add list=$AddressList comment=br address=104.28.190.72/30 }
-:if ([:len [find where list=$AddressList and address=104.28.191.155/32]] = 0) do={ add list=$AddressList comment=br address=104.28.191.155/32 }
-:if ([:len [find where list=$AddressList and address=104.28.191.156/30]] = 0) do={ add list=$AddressList comment=br address=104.28.191.156/30 }
-:if ([:len [find where list=$AddressList and address=104.28.191.160/31]] = 0) do={ add list=$AddressList comment=br address=104.28.191.160/31 }

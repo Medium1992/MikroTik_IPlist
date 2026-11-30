@@ -1,5 +1,9 @@
 :global AddressList
 /ip firewall address-list
+:if ([:len [find where list=$AddressList and address=16.15.43.152]] = 0) do={ add list=$AddressList comment=notion.so address=16.15.43.152 }
+:if ([:len [find where list=$AddressList and address=16.15.43.165]] = 0) do={ add list=$AddressList comment=notion.so address=16.15.43.165 }
+:if ([:len [find where list=$AddressList and address=16.15.43.166]] = 0) do={ add list=$AddressList comment=notion.so address=16.15.43.166 }
+:if ([:len [find where list=$AddressList and address=16.15.43.173]] = 0) do={ add list=$AddressList comment=notion.so address=16.15.43.173 }
 :if ([:len [find where list=$AddressList and address=16.15.43.176]] = 0) do={ add list=$AddressList comment=notion.so address=16.15.43.176 }
 :if ([:len [find where list=$AddressList and address=16.15.43.189]] = 0) do={ add list=$AddressList comment=notion.so address=16.15.43.189 }
 :if ([:len [find where list=$AddressList and address=16.15.43.192]] = 0) do={ add list=$AddressList comment=notion.so address=16.15.43.192 }
@@ -176,7 +180,3 @@
 :if ([:len [find where list=$AddressList and address=18.202.8.75]] = 0) do={ add list=$AddressList comment=notion.so address=18.202.8.75 }
 :if ([:len [find where list=$AddressList and address=18.214.252.60]] = 0) do={ add list=$AddressList comment=notion.so address=18.214.252.60 }
 :if ([:len [find where list=$AddressList and address=18.238.192.6]] = 0) do={ add list=$AddressList comment=notion.so address=18.238.192.6 }
-:if ([:len [find where list=$AddressList and address=18.238.192.77]] = 0) do={ add list=$AddressList comment=notion.so address=18.238.192.77 }
-:if ([:len [find where list=$AddressList and address=18.238.192.87]] = 0) do={ add list=$AddressList comment=notion.so address=18.238.192.87 }
-:if ([:len [find where list=$AddressList and address=18.238.192.97]] = 0) do={ add list=$AddressList comment=notion.so address=18.238.192.97 }
-:if ([:len [find where list=$AddressList and address=18.239.105.129]] = 0) do={ add list=$AddressList comment=notion.so address=18.239.105.129 }

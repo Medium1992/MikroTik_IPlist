@@ -63,7 +63,6 @@
 :if ([:len [find where list=$AddressList and address=136.162.148.0/22]] = 0) do={ add list=$AddressList comment=AS7029 address=136.162.148.0/22 }
 :if ([:len [find where list=$AddressList and address=136.162.152.0/22]] = 0) do={ add list=$AddressList comment=AS7029 address=136.162.152.0/22 }
 :if ([:len [find where list=$AddressList and address=136.162.240.0/22]] = 0) do={ add list=$AddressList comment=AS7029 address=136.162.240.0/22 }
-:if ([:len [find where list=$AddressList and address=136.162.252.0/22]] = 0) do={ add list=$AddressList comment=AS7029 address=136.162.252.0/22 }
 :if ([:len [find where list=$AddressList and address=136.175.100.0/22]] = 0) do={ add list=$AddressList comment=AS7029 address=136.175.100.0/22 }
 :if ([:len [find where list=$AddressList and address=136.175.192.0/22]] = 0) do={ add list=$AddressList comment=AS7029 address=136.175.192.0/22 }
 :if ([:len [find where list=$AddressList and address=136.175.58.0/23]] = 0) do={ add list=$AddressList comment=AS7029 address=136.175.58.0/23 }
@@ -106,6 +105,7 @@
 :if ([:len [find where list=$AddressList and address=143.20.198.0/24]] = 0) do={ add list=$AddressList comment=AS7029 address=143.20.198.0/24 }
 :if ([:len [find where list=$AddressList and address=143.20.219.0/24]] = 0) do={ add list=$AddressList comment=AS7029 address=143.20.219.0/24 }
 :if ([:len [find where list=$AddressList and address=143.203.72.0/22]] = 0) do={ add list=$AddressList comment=AS7029 address=143.203.72.0/22 }
+:if ([:len [find where list=$AddressList and address=144.121.73.0/24]] = 0) do={ add list=$AddressList comment=AS7029 address=144.121.73.0/24 }
 :if ([:len [find where list=$AddressList and address=144.229.0.0/20]] = 0) do={ add list=$AddressList comment=AS7029 address=144.229.0.0/20 }
 :if ([:len [find where list=$AddressList and address=144.229.100.0/22]] = 0) do={ add list=$AddressList comment=AS7029 address=144.229.100.0/22 }
 :if ([:len [find where list=$AddressList and address=144.229.104.0/21]] = 0) do={ add list=$AddressList comment=AS7029 address=144.229.104.0/21 }

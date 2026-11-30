@@ -1,5 +1,12 @@
 :global AddressList
 /ip firewall address-list
+:if ([:len [find where list=$AddressList and address=52.92.189.42]] = 0) do={ add list=$AddressList comment=notion.so address=52.92.189.42 }
+:if ([:len [find where list=$AddressList and address=52.92.189.50]] = 0) do={ add list=$AddressList comment=notion.so address=52.92.189.50 }
+:if ([:len [find where list=$AddressList and address=52.92.189.58]] = 0) do={ add list=$AddressList comment=notion.so address=52.92.189.58 }
+:if ([:len [find where list=$AddressList and address=52.92.189.66]] = 0) do={ add list=$AddressList comment=notion.so address=52.92.189.66 }
+:if ([:len [find where list=$AddressList and address=52.92.189.74]] = 0) do={ add list=$AddressList comment=notion.so address=52.92.189.74 }
+:if ([:len [find where list=$AddressList and address=52.92.189.82]] = 0) do={ add list=$AddressList comment=notion.so address=52.92.189.82 }
+:if ([:len [find where list=$AddressList and address=52.92.189.90]] = 0) do={ add list=$AddressList comment=notion.so address=52.92.189.90 }
 :if ([:len [find where list=$AddressList and address=52.92.189.98]] = 0) do={ add list=$AddressList comment=notion.so address=52.92.189.98 }
 :if ([:len [find where list=$AddressList and address=52.92.190.10]] = 0) do={ add list=$AddressList comment=notion.so address=52.92.190.10 }
 :if ([:len [find where list=$AddressList and address=52.92.190.106]] = 0) do={ add list=$AddressList comment=notion.so address=52.92.190.106 }
@@ -173,10 +180,3 @@
 :if ([:len [find where list=$AddressList and address=52.92.195.194]] = 0) do={ add list=$AddressList comment=notion.so address=52.92.195.194 }
 :if ([:len [find where list=$AddressList and address=52.92.195.2]] = 0) do={ add list=$AddressList comment=notion.so address=52.92.195.2 }
 :if ([:len [find where list=$AddressList and address=52.92.195.202]] = 0) do={ add list=$AddressList comment=notion.so address=52.92.195.202 }
-:if ([:len [find where list=$AddressList and address=52.92.195.210]] = 0) do={ add list=$AddressList comment=notion.so address=52.92.195.210 }
-:if ([:len [find where list=$AddressList and address=52.92.195.218]] = 0) do={ add list=$AddressList comment=notion.so address=52.92.195.218 }
-:if ([:len [find where list=$AddressList and address=52.92.195.226]] = 0) do={ add list=$AddressList comment=notion.so address=52.92.195.226 }
-:if ([:len [find where list=$AddressList and address=52.92.195.234]] = 0) do={ add list=$AddressList comment=notion.so address=52.92.195.234 }
-:if ([:len [find where list=$AddressList and address=52.92.195.242]] = 0) do={ add list=$AddressList comment=notion.so address=52.92.195.242 }
-:if ([:len [find where list=$AddressList and address=52.92.195.250]] = 0) do={ add list=$AddressList comment=notion.so address=52.92.195.250 }
-:if ([:len [find where list=$AddressList and address=52.92.195.26]] = 0) do={ add list=$AddressList comment=notion.so address=52.92.195.26 }

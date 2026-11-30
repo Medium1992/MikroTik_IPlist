@@ -1,5 +1,6 @@
 :global AddressList
 /ip firewall address-list
+:if ([:len [find where list=$AddressList and address=13.69.239.77]] = 0) do={ add list=$AddressList comment=chatgpt.com address=13.69.239.77 }
 :if ([:len [find where list=$AddressList and address=13.69.239.78]] = 0) do={ add list=$AddressList comment=chatgpt.com address=13.69.239.78 }
 :if ([:len [find where list=$AddressList and address=13.69.239.79]] = 0) do={ add list=$AddressList comment=chatgpt.com address=13.69.239.79 }
 :if ([:len [find where list=$AddressList and address=13.70.79.200]] = 0) do={ add list=$AddressList comment=chatgpt.com address=13.70.79.200 }
@@ -179,4 +180,3 @@
 :if ([:len [find where list=$AddressList and address=18.244.28.36]] = 0) do={ add list=$AddressList comment=chatgpt.com address=18.244.28.36 }
 :if ([:len [find where list=$AddressList and address=18.244.28.45]] = 0) do={ add list=$AddressList comment=chatgpt.com address=18.244.28.45 }
 :if ([:len [find where list=$AddressList and address=18.244.86.46]] = 0) do={ add list=$AddressList comment=chatgpt.com address=18.244.86.46 }
-:if ([:len [find where list=$AddressList and address=18.64.195.35]] = 0) do={ add list=$AddressList comment=chatgpt.com address=18.64.195.35 }

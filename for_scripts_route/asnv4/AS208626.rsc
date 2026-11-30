@@ -3,6 +3,7 @@
 :global GateWay
 /ip route
 :if ([:len [/ip/route/find dst-address=170.168.18.0/24 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=170.168.18.0/24 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=AS208626 }
+:if ([:len [/ip/route/find dst-address=171.22.236.0/24 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=171.22.236.0/24 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=AS208626 }
 :if ([:len [/ip/route/find dst-address=176.118.166.0/24 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=176.118.166.0/24 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=AS208626 }
 :if ([:len [/ip/route/find dst-address=178.171.122.0/24 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=178.171.122.0/24 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=AS208626 }
 :if ([:len [/ip/route/find dst-address=185.170.10.0/24 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=185.170.10.0/24 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=AS208626 }

@@ -1,5 +1,9 @@
 :global AddressList
 /ip firewall address-list
+:if ([:len [find where list=$AddressList and address=3.165.232.102]] = 0) do={ add list=$AddressList comment=linktr.ee address=3.165.232.102 }
+:if ([:len [find where list=$AddressList and address=3.165.232.106]] = 0) do={ add list=$AddressList comment=linktr.ee address=3.165.232.106 }
+:if ([:len [find where list=$AddressList and address=3.165.232.110]] = 0) do={ add list=$AddressList comment=linktr.ee address=3.165.232.110 }
+:if ([:len [find where list=$AddressList and address=3.165.232.21]] = 0) do={ add list=$AddressList comment=linktr.ee address=3.165.232.21 }
 :if ([:len [find where list=$AddressList and address=3.165.232.30]] = 0) do={ add list=$AddressList comment=linktr.ee address=3.165.232.30 }
 :if ([:len [find where list=$AddressList and address=3.165.232.48]] = 0) do={ add list=$AddressList comment=linktr.ee address=3.165.232.48 }
 :if ([:len [find where list=$AddressList and address=3.165.232.79]] = 0) do={ add list=$AddressList comment=linktr.ee address=3.165.232.79 }
@@ -176,7 +180,3 @@
 :if ([:len [find where list=$AddressList and address=52.85.223.48]] = 0) do={ add list=$AddressList comment=linktr.ee address=52.85.223.48 }
 :if ([:len [find where list=$AddressList and address=52.85.223.49]] = 0) do={ add list=$AddressList comment=linktr.ee address=52.85.223.49 }
 :if ([:len [find where list=$AddressList and address=52.85.223.5]] = 0) do={ add list=$AddressList comment=linktr.ee address=52.85.223.5 }
-:if ([:len [find where list=$AddressList and address=52.85.223.6]] = 0) do={ add list=$AddressList comment=linktr.ee address=52.85.223.6 }
-:if ([:len [find where list=$AddressList and address=52.85.223.68]] = 0) do={ add list=$AddressList comment=linktr.ee address=52.85.223.68 }
-:if ([:len [find where list=$AddressList and address=52.85.223.8]] = 0) do={ add list=$AddressList comment=linktr.ee address=52.85.223.8 }
-:if ([:len [find where list=$AddressList and address=52.85.47.105]] = 0) do={ add list=$AddressList comment=linktr.ee address=52.85.47.105 }

@@ -1,5 +1,9 @@
 :global AddressList
 /ip firewall address-list
+:if ([:len [find where list=$AddressList and address=99.86.171.18]] = 0) do={ add list=$AddressList comment=linktr.ee address=99.86.171.18 }
+:if ([:len [find where list=$AddressList and address=99.86.171.33]] = 0) do={ add list=$AddressList comment=linktr.ee address=99.86.171.33 }
+:if ([:len [find where list=$AddressList and address=99.86.171.96]] = 0) do={ add list=$AddressList comment=linktr.ee address=99.86.171.96 }
+:if ([:len [find where list=$AddressList and address=99.86.229.111]] = 0) do={ add list=$AddressList comment=linktr.ee address=99.86.229.111 }
 :if ([:len [find where list=$AddressList and address=99.86.229.113]] = 0) do={ add list=$AddressList comment=linktr.ee address=99.86.229.113 }
 :if ([:len [find where list=$AddressList and address=99.86.229.120]] = 0) do={ add list=$AddressList comment=linktr.ee address=99.86.229.120 }
 :if ([:len [find where list=$AddressList and address=99.86.229.68]] = 0) do={ add list=$AddressList comment=linktr.ee address=99.86.229.68 }

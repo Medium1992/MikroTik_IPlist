@@ -1,5 +1,12 @@
 :global AddressList
 /ip firewall address-list
+:do { add dynamic=yes list=$AddressList comment=tor address=96.44.159.204/32 } on-error={}
+:do { add dynamic=yes list=$AddressList comment=tor address=96.44.160.134/32 } on-error={}
+:do { add dynamic=yes list=$AddressList comment=tor address=96.44.167.209/32 } on-error={}
+:do { add dynamic=yes list=$AddressList comment=tor address=96.44.167.216/32 } on-error={}
+:do { add dynamic=yes list=$AddressList comment=tor address=96.62.250.168/32 } on-error={}
+:do { add dynamic=yes list=$AddressList comment=tor address=96.62.250.192/32 } on-error={}
+:do { add dynamic=yes list=$AddressList comment=tor address=96.62.250.79/32 } on-error={}
 :do { add dynamic=yes list=$AddressList comment=tor address=96.65.68.193/32 } on-error={}
 :do { add dynamic=yes list=$AddressList comment=tor address=96.9.98.1/32 } on-error={}
 :do { add dynamic=yes list=$AddressList comment=tor address=96.9.98.10/32 } on-error={}
@@ -125,6 +132,7 @@
 :do { add dynamic=yes list=$AddressList comment=tor address=96.9.98.212/32 } on-error={}
 :do { add dynamic=yes list=$AddressList comment=tor address=96.9.98.215/32 } on-error={}
 :do { add dynamic=yes list=$AddressList comment=tor address=96.9.98.22/32 } on-error={}
+:do { add dynamic=yes list=$AddressList comment=tor address=96.9.98.220/32 } on-error={}
 :do { add dynamic=yes list=$AddressList comment=tor address=96.9.98.222/32 } on-error={}
 :do { add dynamic=yes list=$AddressList comment=tor address=96.9.98.225/32 } on-error={}
 :do { add dynamic=yes list=$AddressList comment=tor address=96.9.98.23/32 } on-error={}
@@ -226,24 +234,19 @@
 :do { add dynamic=yes list=$AddressList comment=tor address=97.113.210.157/32 } on-error={}
 :do { add dynamic=yes list=$AddressList comment=tor address=97.115.79.164/32 } on-error={}
 :do { add dynamic=yes list=$AddressList comment=tor address=97.120.52.168/32 } on-error={}
+:do { add dynamic=yes list=$AddressList comment=tor address=97.181.167.6/32 } on-error={}
 :do { add dynamic=yes list=$AddressList comment=tor address=97.214.116.219/32 } on-error={}
-:do { add dynamic=yes list=$AddressList comment=tor address=97.248.101.92/32 } on-error={}
 :do { add dynamic=yes list=$AddressList comment=tor address=97.83.186.223/32 } on-error={}
 :do { add dynamic=yes list=$AddressList comment=tor address=97.98.27.66/32 } on-error={}
+:do { add dynamic=yes list=$AddressList comment=tor address=98.115.87.163/32 } on-error={}
 :do { add dynamic=yes list=$AddressList comment=tor address=98.142.254.113/32 } on-error={}
 :do { add dynamic=yes list=$AddressList comment=tor address=98.168.31.145/32 } on-error={}
 :do { add dynamic=yes list=$AddressList comment=tor address=98.206.28.99/32 } on-error={}
 :do { add dynamic=yes list=$AddressList comment=tor address=98.225.252.192/32 } on-error={}
 :do { add dynamic=yes list=$AddressList comment=tor address=98.240.171.173/32 } on-error={}
+:do { add dynamic=yes list=$AddressList comment=tor address=98.247.184.83/32 } on-error={}
 :do { add dynamic=yes list=$AddressList comment=tor address=98.37.233.59/32 } on-error={}
 :do { add dynamic=yes list=$AddressList comment=tor address=98.51.183.63/32 } on-error={}
 :do { add dynamic=yes list=$AddressList comment=tor address=99.101.250.42/32 } on-error={}
 :do { add dynamic=yes list=$AddressList comment=tor address=99.106.143.239/32 } on-error={}
 :do { add dynamic=yes list=$AddressList comment=tor address=99.124.185.197/32 } on-error={}
-:do { add dynamic=yes list=$AddressList comment=tor address=99.125.87.67/32 } on-error={}
-:do { add dynamic=yes list=$AddressList comment=tor address=99.183.197.154/32 } on-error={}
-:do { add dynamic=yes list=$AddressList comment=tor address=99.236.187.42/32 } on-error={}
-:do { add dynamic=yes list=$AddressList comment=tor address=99.236.212.105/32 } on-error={}
-:do { add dynamic=yes list=$AddressList comment=tor address=99.248.195.25/32 } on-error={}
-:do { add dynamic=yes list=$AddressList comment=tor address=99.7.53.93/32 } on-error={}
-:do { add dynamic=yes list=$AddressList comment=tor address=99.9.12.152/32 } on-error={}

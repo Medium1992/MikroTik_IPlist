@@ -120,6 +120,7 @@
 :do { add dynamic=yes list=$AddressList comment=spamhaus-drop address=23.147.164.0/24 } on-error={}
 :do { add dynamic=yes list=$AddressList comment=spamhaus-drop address=23.147.52.0/24 } on-error={}
 :do { add dynamic=yes list=$AddressList comment=spamhaus-drop address=23.148.144.0/24 } on-error={}
+:do { add dynamic=yes list=$AddressList comment=spamhaus-drop address=23.148.146.0/24 } on-error={}
 :do { add dynamic=yes list=$AddressList comment=spamhaus-drop address=23.164.152.0/24 } on-error={}
 :do { add dynamic=yes list=$AddressList comment=spamhaus-drop address=23.164.153.0/24 } on-error={}
 :do { add dynamic=yes list=$AddressList comment=spamhaus-drop address=23.172.112.0/24 } on-error={}
@@ -299,4 +300,3 @@
 :do { add dynamic=yes list=$AddressList comment=spamhaus-drop address=46.151.183.0/24 } on-error={}
 :do { add dynamic=yes list=$AddressList comment=spamhaus-drop address=46.173.240.0/20 } on-error={}
 :do { add dynamic=yes list=$AddressList comment=spamhaus-drop address=46.174.204.0/22 } on-error={}
-:do { add dynamic=yes list=$AddressList comment=spamhaus-drop address=46.29.26.0/24 } on-error={}

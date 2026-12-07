@@ -1,5 +1,9 @@
 :global AddressList
 /ip firewall address-list
+:if ([:len [find where list=$AddressList and address=18.172.213.37]] = 0) do={ add list=$AddressList comment=svoboda.org address=18.172.213.37 }
+:if ([:len [find where list=$AddressList and address=18.172.213.51]] = 0) do={ add list=$AddressList comment=svoboda.org address=18.172.213.51 }
+:if ([:len [find where list=$AddressList and address=18.172.213.75]] = 0) do={ add list=$AddressList comment=svoboda.org address=18.172.213.75 }
+:if ([:len [find where list=$AddressList and address=18.172.213.81]] = 0) do={ add list=$AddressList comment=svoboda.org address=18.172.213.81 }
 :if ([:len [find where list=$AddressList and address=18.172.226.126]] = 0) do={ add list=$AddressList comment=svoboda.org address=18.172.226.126 }
 :if ([:len [find where list=$AddressList and address=18.172.226.16]] = 0) do={ add list=$AddressList comment=svoboda.org address=18.172.226.16 }
 :if ([:len [find where list=$AddressList and address=18.172.226.50]] = 0) do={ add list=$AddressList comment=svoboda.org address=18.172.226.50 }
@@ -136,6 +140,10 @@
 :if ([:len [find where list=$AddressList and address=18.65.159.128]] = 0) do={ add list=$AddressList comment=svoboda.org address=18.65.159.128 }
 :if ([:len [find where list=$AddressList and address=18.65.159.29]] = 0) do={ add list=$AddressList comment=svoboda.org address=18.65.159.29 }
 :if ([:len [find where list=$AddressList and address=18.65.159.5]] = 0) do={ add list=$AddressList comment=svoboda.org address=18.65.159.5 }
+:if ([:len [find where list=$AddressList and address=18.65.194.111]] = 0) do={ add list=$AddressList comment=svoboda.org address=18.65.194.111 }
+:if ([:len [find where list=$AddressList and address=18.65.194.112]] = 0) do={ add list=$AddressList comment=svoboda.org address=18.65.194.112 }
+:if ([:len [find where list=$AddressList and address=18.65.194.78]] = 0) do={ add list=$AddressList comment=svoboda.org address=18.65.194.78 }
+:if ([:len [find where list=$AddressList and address=18.65.194.84]] = 0) do={ add list=$AddressList comment=svoboda.org address=18.65.194.84 }
 :if ([:len [find where list=$AddressList and address=18.65.25.27]] = 0) do={ add list=$AddressList comment=svoboda.org address=18.65.25.27 }
 :if ([:len [find where list=$AddressList and address=18.65.25.32]] = 0) do={ add list=$AddressList comment=svoboda.org address=18.65.25.32 }
 :if ([:len [find where list=$AddressList and address=18.65.25.47]] = 0) do={ add list=$AddressList comment=svoboda.org address=18.65.25.47 }
@@ -172,11 +180,3 @@
 :if ([:len [find where list=$AddressList and address=18.66.248.44]] = 0) do={ add list=$AddressList comment=svoboda.org address=18.66.248.44 }
 :if ([:len [find where list=$AddressList and address=18.66.248.67]] = 0) do={ add list=$AddressList comment=svoboda.org address=18.66.248.67 }
 :if ([:len [find where list=$AddressList and address=18.66.248.72]] = 0) do={ add list=$AddressList comment=svoboda.org address=18.66.248.72 }
-:if ([:len [find where list=$AddressList and address=18.66.26.103]] = 0) do={ add list=$AddressList comment=svoboda.org address=18.66.26.103 }
-:if ([:len [find where list=$AddressList and address=18.66.26.110]] = 0) do={ add list=$AddressList comment=svoboda.org address=18.66.26.110 }
-:if ([:len [find where list=$AddressList and address=18.66.26.26]] = 0) do={ add list=$AddressList comment=svoboda.org address=18.66.26.26 }
-:if ([:len [find where list=$AddressList and address=18.66.26.84]] = 0) do={ add list=$AddressList comment=svoboda.org address=18.66.26.84 }
-:if ([:len [find where list=$AddressList and address=18.66.27.11]] = 0) do={ add list=$AddressList comment=svoboda.org address=18.66.27.11 }
-:if ([:len [find where list=$AddressList and address=18.66.27.29]] = 0) do={ add list=$AddressList comment=svoboda.org address=18.66.27.29 }
-:if ([:len [find where list=$AddressList and address=18.66.27.83]] = 0) do={ add list=$AddressList comment=svoboda.org address=18.66.27.83 }
-:if ([:len [find where list=$AddressList and address=18.66.27.96]] = 0) do={ add list=$AddressList comment=svoboda.org address=18.66.27.96 }

@@ -1,5 +1,31 @@
 :global AddressList
 /ip firewall address-list
+:if ([:len [find where list=$AddressList and address=99.84.91.116]] = 0) do={ add list=$AddressList comment=claude.ai address=99.84.91.116 }
+:if ([:len [find where list=$AddressList and address=99.84.91.128]] = 0) do={ add list=$AddressList comment=claude.ai address=99.84.91.128 }
+:if ([:len [find where list=$AddressList and address=99.84.91.15]] = 0) do={ add list=$AddressList comment=claude.ai address=99.84.91.15 }
+:if ([:len [find where list=$AddressList and address=99.84.91.24]] = 0) do={ add list=$AddressList comment=claude.ai address=99.84.91.24 }
+:if ([:len [find where list=$AddressList and address=99.84.91.29]] = 0) do={ add list=$AddressList comment=claude.ai address=99.84.91.29 }
+:if ([:len [find where list=$AddressList and address=99.84.91.35]] = 0) do={ add list=$AddressList comment=claude.ai address=99.84.91.35 }
+:if ([:len [find where list=$AddressList and address=99.84.91.38]] = 0) do={ add list=$AddressList comment=claude.ai address=99.84.91.38 }
+:if ([:len [find where list=$AddressList and address=99.84.91.42]] = 0) do={ add list=$AddressList comment=claude.ai address=99.84.91.42 }
+:if ([:len [find where list=$AddressList and address=99.84.91.43]] = 0) do={ add list=$AddressList comment=claude.ai address=99.84.91.43 }
+:if ([:len [find where list=$AddressList and address=99.84.91.44]] = 0) do={ add list=$AddressList comment=claude.ai address=99.84.91.44 }
+:if ([:len [find where list=$AddressList and address=99.84.91.54]] = 0) do={ add list=$AddressList comment=claude.ai address=99.84.91.54 }
+:if ([:len [find where list=$AddressList and address=99.84.91.6]] = 0) do={ add list=$AddressList comment=claude.ai address=99.84.91.6 }
+:if ([:len [find where list=$AddressList and address=99.84.91.60]] = 0) do={ add list=$AddressList comment=claude.ai address=99.84.91.60 }
+:if ([:len [find where list=$AddressList and address=99.84.91.61]] = 0) do={ add list=$AddressList comment=claude.ai address=99.84.91.61 }
+:if ([:len [find where list=$AddressList and address=99.84.91.63]] = 0) do={ add list=$AddressList comment=claude.ai address=99.84.91.63 }
+:if ([:len [find where list=$AddressList and address=99.84.91.65]] = 0) do={ add list=$AddressList comment=claude.ai address=99.84.91.65 }
+:if ([:len [find where list=$AddressList and address=99.84.91.67]] = 0) do={ add list=$AddressList comment=claude.ai address=99.84.91.67 }
+:if ([:len [find where list=$AddressList and address=99.84.91.70]] = 0) do={ add list=$AddressList comment=claude.ai address=99.84.91.70 }
+:if ([:len [find where list=$AddressList and address=99.84.91.76]] = 0) do={ add list=$AddressList comment=claude.ai address=99.84.91.76 }
+:if ([:len [find where list=$AddressList and address=99.84.91.85]] = 0) do={ add list=$AddressList comment=claude.ai address=99.84.91.85 }
+:if ([:len [find where list=$AddressList and address=99.84.91.9]] = 0) do={ add list=$AddressList comment=claude.ai address=99.84.91.9 }
+:if ([:len [find where list=$AddressList and address=99.86.12.112]] = 0) do={ add list=$AddressList comment=claude.ai address=99.86.12.112 }
+:if ([:len [find where list=$AddressList and address=99.86.12.115]] = 0) do={ add list=$AddressList comment=claude.ai address=99.86.12.115 }
+:if ([:len [find where list=$AddressList and address=99.86.12.14]] = 0) do={ add list=$AddressList comment=claude.ai address=99.86.12.14 }
+:if ([:len [find where list=$AddressList and address=99.86.12.47]] = 0) do={ add list=$AddressList comment=claude.ai address=99.86.12.47 }
+:if ([:len [find where list=$AddressList and address=99.86.159.109]] = 0) do={ add list=$AddressList comment=claude.ai address=99.86.159.109 }
 :if ([:len [find where list=$AddressList and address=99.86.159.115]] = 0) do={ add list=$AddressList comment=claude.ai address=99.86.159.115 }
 :if ([:len [find where list=$AddressList and address=99.86.159.20]] = 0) do={ add list=$AddressList comment=claude.ai address=99.86.159.20 }
 :if ([:len [find where list=$AddressList and address=99.86.159.66]] = 0) do={ add list=$AddressList comment=claude.ai address=99.86.159.66 }

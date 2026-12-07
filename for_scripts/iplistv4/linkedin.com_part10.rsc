@@ -1,5 +1,11 @@
 :global AddressList
 /ip firewall address-list
+:if ([:len [find where list=$AddressList and address=93.186.137.201]] = 0) do={ add list=$AddressList comment=linkedin.com address=93.186.137.201 }
+:if ([:len [find where list=$AddressList and address=93.186.137.216]] = 0) do={ add list=$AddressList comment=linkedin.com address=93.186.137.216 }
+:if ([:len [find where list=$AddressList and address=95.100.109.104]] = 0) do={ add list=$AddressList comment=linkedin.com address=95.100.109.104 }
+:if ([:len [find where list=$AddressList and address=95.100.109.68]] = 0) do={ add list=$AddressList comment=linkedin.com address=95.100.109.68 }
+:if ([:len [find where list=$AddressList and address=95.100.109.70]] = 0) do={ add list=$AddressList comment=linkedin.com address=95.100.109.70 }
+:if ([:len [find where list=$AddressList and address=95.100.109.87]] = 0) do={ add list=$AddressList comment=linkedin.com address=95.100.109.87 }
 :if ([:len [find where list=$AddressList and address=95.100.109.94]] = 0) do={ add list=$AddressList comment=linkedin.com address=95.100.109.94 }
 :if ([:len [find where list=$AddressList and address=95.100.109.99]] = 0) do={ add list=$AddressList comment=linkedin.com address=95.100.109.99 }
 :if ([:len [find where list=$AddressList and address=95.100.133.73]] = 0) do={ add list=$AddressList comment=linkedin.com address=95.100.133.73 }
@@ -174,5 +180,3 @@
 :if ([:len [find where list=$AddressList and address=96.17.206.215]] = 0) do={ add list=$AddressList comment=linkedin.com address=96.17.206.215 }
 :if ([:len [find where list=$AddressList and address=96.17.207.132]] = 0) do={ add list=$AddressList comment=linkedin.com address=96.17.207.132 }
 :if ([:len [find where list=$AddressList and address=96.17.207.148]] = 0) do={ add list=$AddressList comment=linkedin.com address=96.17.207.148 }
-:if ([:len [find where list=$AddressList and address=96.7.224.16]] = 0) do={ add list=$AddressList comment=linkedin.com address=96.7.224.16 }
-:if ([:len [find where list=$AddressList and address=96.7.224.74]] = 0) do={ add list=$AddressList comment=linkedin.com address=96.7.224.74 }

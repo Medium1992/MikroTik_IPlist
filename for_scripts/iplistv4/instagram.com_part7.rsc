@@ -66,6 +66,7 @@
 :if ([:len [find where list=$AddressList and address=57.144.222.36]] = 0) do={ add list=$AddressList comment=instagram.com address=57.144.222.36 }
 :if ([:len [find where list=$AddressList and address=57.144.222.5]] = 0) do={ add list=$AddressList comment=instagram.com address=57.144.222.5 }
 :if ([:len [find where list=$AddressList and address=57.144.224.5]] = 0) do={ add list=$AddressList comment=instagram.com address=57.144.224.5 }
+:if ([:len [find where list=$AddressList and address=57.144.226.192]] = 0) do={ add list=$AddressList comment=instagram.com address=57.144.226.192 }
 :if ([:len [find where list=$AddressList and address=57.144.226.5]] = 0) do={ add list=$AddressList comment=instagram.com address=57.144.226.5 }
 :if ([:len [find where list=$AddressList and address=57.144.228.128]] = 0) do={ add list=$AddressList comment=instagram.com address=57.144.228.128 }
 :if ([:len [find where list=$AddressList and address=57.144.228.192]] = 0) do={ add list=$AddressList comment=instagram.com address=57.144.228.192 }
@@ -149,6 +150,7 @@
 :if ([:len [find where list=$AddressList and address=57.144.54.5]] = 0) do={ add list=$AddressList comment=instagram.com address=57.144.54.5 }
 :if ([:len [find where list=$AddressList and address=57.144.56.5]] = 0) do={ add list=$AddressList comment=instagram.com address=57.144.56.5 }
 :if ([:len [find where list=$AddressList and address=57.144.60.5]] = 0) do={ add list=$AddressList comment=instagram.com address=57.144.60.5 }
+:if ([:len [find where list=$AddressList and address=57.144.62.141]] = 0) do={ add list=$AddressList comment=instagram.com address=57.144.62.141 }
 :if ([:len [find where list=$AddressList and address=57.144.62.144]] = 0) do={ add list=$AddressList comment=instagram.com address=57.144.62.144 }
 :if ([:len [find where list=$AddressList and address=57.144.62.192]] = 0) do={ add list=$AddressList comment=instagram.com address=57.144.62.192 }
 :if ([:len [find where list=$AddressList and address=57.144.62.5]] = 0) do={ add list=$AddressList comment=instagram.com address=57.144.62.5 }
@@ -178,5 +180,3 @@
 :if ([:len [find where list=$AddressList and address=57.144.78.5]] = 0) do={ add list=$AddressList comment=instagram.com address=57.144.78.5 }
 :if ([:len [find where list=$AddressList and address=57.144.8.192]] = 0) do={ add list=$AddressList comment=instagram.com address=57.144.8.192 }
 :if ([:len [find where list=$AddressList and address=57.144.8.5]] = 0) do={ add list=$AddressList comment=instagram.com address=57.144.8.5 }
-:if ([:len [find where list=$AddressList and address=57.144.80.5]] = 0) do={ add list=$AddressList comment=instagram.com address=57.144.80.5 }
-:if ([:len [find where list=$AddressList and address=57.144.82.5]] = 0) do={ add list=$AddressList comment=instagram.com address=57.144.82.5 }

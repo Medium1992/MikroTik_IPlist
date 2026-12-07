@@ -1,5 +1,9 @@
 :global AddressList
 /ip firewall address-list
+:if ([:len [find where list=$AddressList and address=172.225.156.64/28]] = 0) do={ add list=$AddressList comment=au address=172.225.156.64/28 }
+:if ([:len [find where list=$AddressList and address=172.225.211.0/27]] = 0) do={ add list=$AddressList comment=au address=172.225.211.0/27 }
+:if ([:len [find where list=$AddressList and address=172.225.211.128/25]] = 0) do={ add list=$AddressList comment=au address=172.225.211.128/25 }
+:if ([:len [find where list=$AddressList and address=172.225.211.32/28]] = 0) do={ add list=$AddressList comment=au address=172.225.211.32/28 }
 :if ([:len [find where list=$AddressList and address=172.225.211.80/28]] = 0) do={ add list=$AddressList comment=au address=172.225.211.80/28 }
 :if ([:len [find where list=$AddressList and address=172.225.211.96/27]] = 0) do={ add list=$AddressList comment=au address=172.225.211.96/27 }
 :if ([:len [find where list=$AddressList and address=172.225.230.16/28]] = 0) do={ add list=$AddressList comment=au address=172.225.230.16/28 }
@@ -176,7 +180,3 @@
 :if ([:len [find where list=$AddressList and address=178.173.232.0/24]] = 0) do={ add list=$AddressList comment=au address=178.173.232.0/24 }
 :if ([:len [find where list=$AddressList and address=178.210.240.0/22]] = 0) do={ add list=$AddressList comment=au address=178.210.240.0/22 }
 :if ([:len [find where list=$AddressList and address=178.210.252.0/23]] = 0) do={ add list=$AddressList comment=au address=178.210.252.0/23 }
-:if ([:len [find where list=$AddressList and address=178.236.36.0/23]] = 0) do={ add list=$AddressList comment=au address=178.236.36.0/23 }
-:if ([:len [find where list=$AddressList and address=178.83.151.0/24]] = 0) do={ add list=$AddressList comment=au address=178.83.151.0/24 }
-:if ([:len [find where list=$AddressList and address=178.83.165.0/24]] = 0) do={ add list=$AddressList comment=au address=178.83.165.0/24 }
-:if ([:len [find where list=$AddressList and address=178.83.30.0/24]] = 0) do={ add list=$AddressList comment=au address=178.83.30.0/24 }

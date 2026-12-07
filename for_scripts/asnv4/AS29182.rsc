@@ -31,7 +31,6 @@
 :if ([:len [find where list=$AddressList and address=185.43.4.0/22]] = 0) do={ add list=$AddressList comment=AS29182 address=185.43.4.0/22 }
 :if ([:len [find where list=$AddressList and address=185.60.132.0/22]] = 0) do={ add list=$AddressList comment=AS29182 address=185.60.132.0/22 }
 :if ([:len [find where list=$AddressList and address=185.63.188.0/22]] = 0) do={ add list=$AddressList comment=AS29182 address=185.63.188.0/22 }
-:if ([:len [find where list=$AddressList and address=188.119.114.0/24]] = 0) do={ add list=$AddressList comment=AS29182 address=188.119.114.0/24 }
 :if ([:len [find where list=$AddressList and address=188.120.224.0/20]] = 0) do={ add list=$AddressList comment=AS29182 address=188.120.224.0/20 }
 :if ([:len [find where list=$AddressList and address=188.120.240.0/21]] = 0) do={ add list=$AddressList comment=AS29182 address=188.120.240.0/21 }
 :if ([:len [find where list=$AddressList and address=188.120.248.0/22]] = 0) do={ add list=$AddressList comment=AS29182 address=188.120.248.0/22 }
@@ -40,6 +39,8 @@
 :if ([:len [find where list=$AddressList and address=188.137.226.0/24]] = 0) do={ add list=$AddressList comment=AS29182 address=188.137.226.0/24 }
 :if ([:len [find where list=$AddressList and address=193.150.0.0/23]] = 0) do={ add list=$AddressList comment=AS29182 address=193.150.0.0/23 }
 :if ([:len [find where list=$AddressList and address=193.233.255.0/24]] = 0) do={ add list=$AddressList comment=AS29182 address=193.233.255.0/24 }
+:if ([:len [find where list=$AddressList and address=193.43.146.0/23]] = 0) do={ add list=$AddressList comment=AS29182 address=193.43.146.0/23 }
+:if ([:len [find where list=$AddressList and address=194.116.173.0/24]] = 0) do={ add list=$AddressList comment=AS29182 address=194.116.173.0/24 }
 :if ([:len [find where list=$AddressList and address=194.152.139.0/24]] = 0) do={ add list=$AddressList comment=AS29182 address=194.152.139.0/24 }
 :if ([:len [find where list=$AddressList and address=195.140.144.0/22]] = 0) do={ add list=$AddressList comment=AS29182 address=195.140.144.0/22 }
 :if ([:len [find where list=$AddressList and address=206.245.168.0/24]] = 0) do={ add list=$AddressList comment=AS29182 address=206.245.168.0/24 }
@@ -60,9 +61,13 @@
 :if ([:len [find where list=$AddressList and address=37.230.112.0/21]] = 0) do={ add list=$AddressList comment=AS29182 address=37.230.112.0/21 }
 :if ([:len [find where list=$AddressList and address=37.46.128.0/21]] = 0) do={ add list=$AddressList comment=AS29182 address=37.46.128.0/21 }
 :if ([:len [find where list=$AddressList and address=45.10.216.0/22]] = 0) do={ add list=$AddressList comment=AS29182 address=45.10.216.0/22 }
+:if ([:len [find where list=$AddressList and address=45.130.168.0/22]] = 0) do={ add list=$AddressList comment=AS29182 address=45.130.168.0/22 }
 :if ([:len [find where list=$AddressList and address=45.141.208.0/22]] = 0) do={ add list=$AddressList comment=AS29182 address=45.141.208.0/22 }
 :if ([:len [find where list=$AddressList and address=45.150.8.0/22]] = 0) do={ add list=$AddressList comment=AS29182 address=45.150.8.0/22 }
+:if ([:len [find where list=$AddressList and address=45.159.248.0/24]] = 0) do={ add list=$AddressList comment=AS29182 address=45.159.248.0/24 }
+:if ([:len [find where list=$AddressList and address=45.159.250.0/23]] = 0) do={ add list=$AddressList comment=AS29182 address=45.159.250.0/23 }
 :if ([:len [find where list=$AddressList and address=45.66.12.0/22]] = 0) do={ add list=$AddressList comment=AS29182 address=45.66.12.0/22 }
+:if ([:len [find where list=$AddressList and address=45.8.144.0/22]] = 0) do={ add list=$AddressList comment=AS29182 address=45.8.144.0/22 }
 :if ([:len [find where list=$AddressList and address=5.35.96.0/22]] = 0) do={ add list=$AddressList comment=AS29182 address=5.35.96.0/22 }
 :if ([:len [find where list=$AddressList and address=62.109.0.0/19]] = 0) do={ add list=$AddressList comment=AS29182 address=62.109.0.0/19 }
 :if ([:len [find where list=$AddressList and address=62.181.44.0/24]] = 0) do={ add list=$AddressList comment=AS29182 address=62.181.44.0/24 }

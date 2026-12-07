@@ -1,5 +1,17 @@
 :global AddressList
 /ip firewall address-list
+:if ([:len [find where list=$AddressList and address=52.85.185.46]] = 0) do={ add list=$AddressList comment=soundcloud.com address=52.85.185.46 }
+:if ([:len [find where list=$AddressList and address=52.85.185.52]] = 0) do={ add list=$AddressList comment=soundcloud.com address=52.85.185.52 }
+:if ([:len [find where list=$AddressList and address=52.85.185.72]] = 0) do={ add list=$AddressList comment=soundcloud.com address=52.85.185.72 }
+:if ([:len [find where list=$AddressList and address=52.85.213.113]] = 0) do={ add list=$AddressList comment=soundcloud.com address=52.85.213.113 }
+:if ([:len [find where list=$AddressList and address=52.85.213.115]] = 0) do={ add list=$AddressList comment=soundcloud.com address=52.85.213.115 }
+:if ([:len [find where list=$AddressList and address=52.85.213.37]] = 0) do={ add list=$AddressList comment=soundcloud.com address=52.85.213.37 }
+:if ([:len [find where list=$AddressList and address=52.85.213.91]] = 0) do={ add list=$AddressList comment=soundcloud.com address=52.85.213.91 }
+:if ([:len [find where list=$AddressList and address=52.85.223.100]] = 0) do={ add list=$AddressList comment=soundcloud.com address=52.85.223.100 }
+:if ([:len [find where list=$AddressList and address=52.85.223.102]] = 0) do={ add list=$AddressList comment=soundcloud.com address=52.85.223.102 }
+:if ([:len [find where list=$AddressList and address=52.85.223.107]] = 0) do={ add list=$AddressList comment=soundcloud.com address=52.85.223.107 }
+:if ([:len [find where list=$AddressList and address=52.85.223.108]] = 0) do={ add list=$AddressList comment=soundcloud.com address=52.85.223.108 }
+:if ([:len [find where list=$AddressList and address=52.85.223.11]] = 0) do={ add list=$AddressList comment=soundcloud.com address=52.85.223.11 }
 :if ([:len [find where list=$AddressList and address=52.85.223.110]] = 0) do={ add list=$AddressList comment=soundcloud.com address=52.85.223.110 }
 :if ([:len [find where list=$AddressList and address=52.85.223.114]] = 0) do={ add list=$AddressList comment=soundcloud.com address=52.85.223.114 }
 :if ([:len [find where list=$AddressList and address=52.85.223.115]] = 0) do={ add list=$AddressList comment=soundcloud.com address=52.85.223.115 }
@@ -168,15 +180,3 @@
 :if ([:len [find where list=$AddressList and address=54.192.100.56]] = 0) do={ add list=$AddressList comment=soundcloud.com address=54.192.100.56 }
 :if ([:len [find where list=$AddressList and address=54.192.100.57]] = 0) do={ add list=$AddressList comment=soundcloud.com address=54.192.100.57 }
 :if ([:len [find where list=$AddressList and address=54.192.100.59]] = 0) do={ add list=$AddressList comment=soundcloud.com address=54.192.100.59 }
-:if ([:len [find where list=$AddressList and address=54.192.100.65]] = 0) do={ add list=$AddressList comment=soundcloud.com address=54.192.100.65 }
-:if ([:len [find where list=$AddressList and address=54.192.100.69]] = 0) do={ add list=$AddressList comment=soundcloud.com address=54.192.100.69 }
-:if ([:len [find where list=$AddressList and address=54.192.100.7]] = 0) do={ add list=$AddressList comment=soundcloud.com address=54.192.100.7 }
-:if ([:len [find where list=$AddressList and address=54.192.100.78]] = 0) do={ add list=$AddressList comment=soundcloud.com address=54.192.100.78 }
-:if ([:len [find where list=$AddressList and address=54.192.100.80]] = 0) do={ add list=$AddressList comment=soundcloud.com address=54.192.100.80 }
-:if ([:len [find where list=$AddressList and address=54.192.100.81]] = 0) do={ add list=$AddressList comment=soundcloud.com address=54.192.100.81 }
-:if ([:len [find where list=$AddressList and address=54.192.100.87]] = 0) do={ add list=$AddressList comment=soundcloud.com address=54.192.100.87 }
-:if ([:len [find where list=$AddressList and address=54.192.100.89]] = 0) do={ add list=$AddressList comment=soundcloud.com address=54.192.100.89 }
-:if ([:len [find where list=$AddressList and address=54.192.100.95]] = 0) do={ add list=$AddressList comment=soundcloud.com address=54.192.100.95 }
-:if ([:len [find where list=$AddressList and address=54.192.137.21]] = 0) do={ add list=$AddressList comment=soundcloud.com address=54.192.137.21 }
-:if ([:len [find where list=$AddressList and address=54.192.137.48]] = 0) do={ add list=$AddressList comment=soundcloud.com address=54.192.137.48 }
-:if ([:len [find where list=$AddressList and address=54.192.137.61]] = 0) do={ add list=$AddressList comment=soundcloud.com address=54.192.137.61 }

@@ -112,8 +112,9 @@
 :if ([:len [find where list=$AddressList and address=217.146.92.0/22]] = 0) do={ add list=$AddressList comment=AS25369 address=217.146.92.0/22 }
 :if ([:len [find where list=$AddressList and address=217.67.64.0/22]] = 0) do={ add list=$AddressList comment=AS25369 address=217.67.64.0/22 }
 :if ([:len [find where list=$AddressList and address=222.167.192.0/24]] = 0) do={ add list=$AddressList comment=AS25369 address=222.167.192.0/24 }
-:if ([:len [find where list=$AddressList and address=222.167.214.0/24]] = 0) do={ add list=$AddressList comment=AS25369 address=222.167.214.0/24 }
 :if ([:len [find where list=$AddressList and address=31.14.254.0/24]] = 0) do={ add list=$AddressList comment=AS25369 address=31.14.254.0/24 }
+:if ([:len [find where list=$AddressList and address=31.57.132.0/24]] = 0) do={ add list=$AddressList comment=AS25369 address=31.57.132.0/24 }
+:if ([:len [find where list=$AddressList and address=31.57.238.0/24]] = 0) do={ add list=$AddressList comment=AS25369 address=31.57.238.0/24 }
 :if ([:len [find where list=$AddressList and address=31.58.39.0/24]] = 0) do={ add list=$AddressList comment=AS25369 address=31.58.39.0/24 }
 :if ([:len [find where list=$AddressList and address=37.10.113.0/24]] = 0) do={ add list=$AddressList comment=AS25369 address=37.10.113.0/24 }
 :if ([:len [find where list=$AddressList and address=37.10.114.0/24]] = 0) do={ add list=$AddressList comment=AS25369 address=37.10.114.0/24 }
@@ -179,4 +180,3 @@
 :if ([:len [find where list=$AddressList and address=82.152.218.0/24]] = 0) do={ add list=$AddressList comment=AS25369 address=82.152.218.0/24 }
 :if ([:len [find where list=$AddressList and address=82.152.233.0/24]] = 0) do={ add list=$AddressList comment=AS25369 address=82.152.233.0/24 }
 :if ([:len [find where list=$AddressList and address=82.152.3.0/24]] = 0) do={ add list=$AddressList comment=AS25369 address=82.152.3.0/24 }
-:if ([:len [find where list=$AddressList and address=82.152.59.0/24]] = 0) do={ add list=$AddressList comment=AS25369 address=82.152.59.0/24 }

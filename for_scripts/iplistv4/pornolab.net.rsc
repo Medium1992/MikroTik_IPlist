@@ -35,5 +35,6 @@
 :if ([:len [find where list=$AddressList and address=185.61.148.21]] = 0) do={ add list=$AddressList comment=pornolab.net address=185.61.148.21 }
 :if ([:len [find where list=$AddressList and address=199.59.243.228]] = 0) do={ add list=$AddressList comment=pornolab.net address=199.59.243.228 }
 :if ([:len [find where list=$AddressList and address=54.169.253.230]] = 0) do={ add list=$AddressList comment=pornolab.net address=54.169.253.230 }
+:if ([:len [find where list=$AddressList and address=94.140.112.195]] = 0) do={ add list=$AddressList comment=pornolab.net address=94.140.112.195 }
 :if ([:len [find where list=$AddressList and address=94.140.112.80]] = 0) do={ add list=$AddressList comment=pornolab.net address=94.140.112.80 }
 :if ([:len [find where list=$AddressList and address=95.215.46.63]] = 0) do={ add list=$AddressList comment=pornolab.net address=95.215.46.63 }

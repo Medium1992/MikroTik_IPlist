@@ -8,6 +8,7 @@
 :if ([:len [find where list=$AddressList and address=108.175.52.0/23]] = 0) do={ add list=$AddressList comment=AS8987 address=108.175.52.0/23 }
 :if ([:len [find where list=$AddressList and address=108.175.54.0/24]] = 0) do={ add list=$AddressList comment=AS8987 address=108.175.54.0/24 }
 :if ([:len [find where list=$AddressList and address=108.175.56.0/21]] = 0) do={ add list=$AddressList comment=AS8987 address=108.175.56.0/21 }
+:if ([:len [find where list=$AddressList and address=13.166.0.0/15]] = 0) do={ add list=$AddressList comment=AS8987 address=13.166.0.0/15 }
 :if ([:len [find where list=$AddressList and address=130.137.239.0/24]] = 0) do={ add list=$AddressList comment=AS8987 address=130.137.239.0/24 }
 :if ([:len [find where list=$AddressList and address=136.18.0.0/23]] = 0) do={ add list=$AddressList comment=AS8987 address=136.18.0.0/23 }
 :if ([:len [find where list=$AddressList and address=139.121.10.0/24]] = 0) do={ add list=$AddressList comment=AS8987 address=139.121.10.0/24 }
@@ -52,6 +53,7 @@
 :if ([:len [find where list=$AddressList and address=184.174.0.0/23]] = 0) do={ add list=$AddressList comment=AS8987 address=184.174.0.0/23 }
 :if ([:len [find where list=$AddressList and address=192.16.78.0/23]] = 0) do={ add list=$AddressList comment=AS8987 address=192.16.78.0/23 }
 :if ([:len [find where list=$AddressList and address=195.146.171.0/24]] = 0) do={ add list=$AddressList comment=AS8987 address=195.146.171.0/24 }
+:if ([:len [find where list=$AddressList and address=198.140.192.0/23]] = 0) do={ add list=$AddressList comment=AS8987 address=198.140.192.0/23 }
 :if ([:len [find where list=$AddressList and address=198.22.163.0/24]] = 0) do={ add list=$AddressList comment=AS8987 address=198.22.163.0/24 }
 :if ([:len [find where list=$AddressList and address=198.251.232.0/23]] = 0) do={ add list=$AddressList comment=AS8987 address=198.251.232.0/23 }
 :if ([:len [find where list=$AddressList and address=198.251.234.0/24]] = 0) do={ add list=$AddressList comment=AS8987 address=198.251.234.0/24 }

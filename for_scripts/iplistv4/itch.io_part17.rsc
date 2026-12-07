@@ -1,5 +1,16 @@
 :global AddressList
 /ip firewall address-list
+:if ([:len [find where list=$AddressList and address=88.221.123.168]] = 0) do={ add list=$AddressList comment=itch.io address=88.221.123.168 }
+:if ([:len [find where list=$AddressList and address=88.221.123.178]] = 0) do={ add list=$AddressList comment=itch.io address=88.221.123.178 }
+:if ([:len [find where list=$AddressList and address=88.221.123.195]] = 0) do={ add list=$AddressList comment=itch.io address=88.221.123.195 }
+:if ([:len [find where list=$AddressList and address=88.221.123.241]] = 0) do={ add list=$AddressList comment=itch.io address=88.221.123.241 }
+:if ([:len [find where list=$AddressList and address=88.221.132.105]] = 0) do={ add list=$AddressList comment=itch.io address=88.221.132.105 }
+:if ([:len [find where list=$AddressList and address=88.221.132.107]] = 0) do={ add list=$AddressList comment=itch.io address=88.221.132.107 }
+:if ([:len [find where list=$AddressList and address=88.221.132.115]] = 0) do={ add list=$AddressList comment=itch.io address=88.221.132.115 }
+:if ([:len [find where list=$AddressList and address=88.221.132.122]] = 0) do={ add list=$AddressList comment=itch.io address=88.221.132.122 }
+:if ([:len [find where list=$AddressList and address=88.221.132.123]] = 0) do={ add list=$AddressList comment=itch.io address=88.221.132.123 }
+:if ([:len [find where list=$AddressList and address=88.221.132.129]] = 0) do={ add list=$AddressList comment=itch.io address=88.221.132.129 }
+:if ([:len [find where list=$AddressList and address=88.221.132.136]] = 0) do={ add list=$AddressList comment=itch.io address=88.221.132.136 }
 :if ([:len [find where list=$AddressList and address=88.221.132.137]] = 0) do={ add list=$AddressList comment=itch.io address=88.221.132.137 }
 :if ([:len [find where list=$AddressList and address=88.221.132.154]] = 0) do={ add list=$AddressList comment=itch.io address=88.221.132.154 }
 :if ([:len [find where list=$AddressList and address=88.221.132.155]] = 0) do={ add list=$AddressList comment=itch.io address=88.221.132.155 }
@@ -169,14 +180,3 @@
 :if ([:len [find where list=$AddressList and address=95.100.171.7]] = 0) do={ add list=$AddressList comment=itch.io address=95.100.171.7 }
 :if ([:len [find where list=$AddressList and address=95.100.181.13]] = 0) do={ add list=$AddressList comment=itch.io address=95.100.181.13 }
 :if ([:len [find where list=$AddressList and address=95.100.181.132]] = 0) do={ add list=$AddressList comment=itch.io address=95.100.181.132 }
-:if ([:len [find where list=$AddressList and address=95.100.181.133]] = 0) do={ add list=$AddressList comment=itch.io address=95.100.181.133 }
-:if ([:len [find where list=$AddressList and address=95.100.181.134]] = 0) do={ add list=$AddressList comment=itch.io address=95.100.181.134 }
-:if ([:len [find where list=$AddressList and address=95.100.181.136]] = 0) do={ add list=$AddressList comment=itch.io address=95.100.181.136 }
-:if ([:len [find where list=$AddressList and address=95.100.181.137]] = 0) do={ add list=$AddressList comment=itch.io address=95.100.181.137 }
-:if ([:len [find where list=$AddressList and address=95.100.181.138]] = 0) do={ add list=$AddressList comment=itch.io address=95.100.181.138 }
-:if ([:len [find where list=$AddressList and address=95.100.181.14]] = 0) do={ add list=$AddressList comment=itch.io address=95.100.181.14 }
-:if ([:len [find where list=$AddressList and address=95.100.181.140]] = 0) do={ add list=$AddressList comment=itch.io address=95.100.181.140 }
-:if ([:len [find where list=$AddressList and address=95.100.181.141]] = 0) do={ add list=$AddressList comment=itch.io address=95.100.181.141 }
-:if ([:len [find where list=$AddressList and address=95.100.181.22]] = 0) do={ add list=$AddressList comment=itch.io address=95.100.181.22 }
-:if ([:len [find where list=$AddressList and address=95.100.181.25]] = 0) do={ add list=$AddressList comment=itch.io address=95.100.181.25 }
-:if ([:len [find where list=$AddressList and address=95.100.181.26]] = 0) do={ add list=$AddressList comment=itch.io address=95.100.181.26 }

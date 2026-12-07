@@ -14,6 +14,7 @@
 :if ([:len [find where list=$AddressList and address=104.255.170.0/24]] = 0) do={ add list=$AddressList comment=AS397373 address=104.255.170.0/24 }
 :if ([:len [find where list=$AddressList and address=104.255.174.0/23]] = 0) do={ add list=$AddressList comment=AS397373 address=104.255.174.0/23 }
 :if ([:len [find where list=$AddressList and address=108.165.58.0/24]] = 0) do={ add list=$AddressList comment=AS397373 address=108.165.58.0/24 }
+:if ([:len [find where list=$AddressList and address=13.141.32.0/23]] = 0) do={ add list=$AddressList comment=AS397373 address=13.141.32.0/23 }
 :if ([:len [find where list=$AddressList and address=136.0.115.0/24]] = 0) do={ add list=$AddressList comment=AS397373 address=136.0.115.0/24 }
 :if ([:len [find where list=$AddressList and address=136.0.122.0/24]] = 0) do={ add list=$AddressList comment=AS397373 address=136.0.122.0/24 }
 :if ([:len [find where list=$AddressList and address=136.0.124.0/24]] = 0) do={ add list=$AddressList comment=AS397373 address=136.0.124.0/24 }
@@ -117,6 +118,7 @@
 :if ([:len [find where list=$AddressList and address=216.173.118.0/24]] = 0) do={ add list=$AddressList comment=AS397373 address=216.173.118.0/24 }
 :if ([:len [find where list=$AddressList and address=216.173.83.0/24]] = 0) do={ add list=$AddressList comment=AS397373 address=216.173.83.0/24 }
 :if ([:len [find where list=$AddressList and address=216.87.48.0/23]] = 0) do={ add list=$AddressList comment=AS397373 address=216.87.48.0/23 }
+:if ([:len [find where list=$AddressList and address=23.228.85.0/24]] = 0) do={ add list=$AddressList comment=AS397373 address=23.228.85.0/24 }
 :if ([:len [find where list=$AddressList and address=23.26.111.0/24]] = 0) do={ add list=$AddressList comment=AS397373 address=23.26.111.0/24 }
 :if ([:len [find where list=$AddressList and address=23.26.112.0/24]] = 0) do={ add list=$AddressList comment=AS397373 address=23.26.112.0/24 }
 :if ([:len [find where list=$AddressList and address=23.26.116.0/24]] = 0) do={ add list=$AddressList comment=AS397373 address=23.26.116.0/24 }

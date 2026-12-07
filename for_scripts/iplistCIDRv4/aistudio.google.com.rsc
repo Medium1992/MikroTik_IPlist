@@ -5,6 +5,14 @@
 :if ([:len [find where list=$AddressList and address=108.177.14.95/32]] = 0) do={ add list=$AddressList comment=aistudio.google.com address=108.177.14.95/32 }
 :if ([:len [find where list=$AddressList and address=142.250.0.0/16]] = 0) do={ add list=$AddressList comment=aistudio.google.com address=142.250.0.0/16 }
 :if ([:len [find where list=$AddressList and address=142.251.0.0/16]] = 0) do={ add list=$AddressList comment=aistudio.google.com address=142.251.0.0/16 }
+:if ([:len [find where list=$AddressList and address=172.217.112.4/32]] = 0) do={ add list=$AddressList comment=aistudio.google.com address=172.217.112.4/32 }
+:if ([:len [find where list=$AddressList and address=172.217.113.4/32]] = 0) do={ add list=$AddressList comment=aistudio.google.com address=172.217.113.4/32 }
+:if ([:len [find where list=$AddressList and address=172.217.114.4/32]] = 0) do={ add list=$AddressList comment=aistudio.google.com address=172.217.114.4/32 }
+:if ([:len [find where list=$AddressList and address=172.217.115.4/32]] = 0) do={ add list=$AddressList comment=aistudio.google.com address=172.217.115.4/32 }
+:if ([:len [find where list=$AddressList and address=172.217.116.4/32]] = 0) do={ add list=$AddressList comment=aistudio.google.com address=172.217.116.4/32 }
+:if ([:len [find where list=$AddressList and address=172.217.117.4/32]] = 0) do={ add list=$AddressList comment=aistudio.google.com address=172.217.117.4/32 }
+:if ([:len [find where list=$AddressList and address=172.217.118.4/32]] = 0) do={ add list=$AddressList comment=aistudio.google.com address=172.217.118.4/32 }
+:if ([:len [find where list=$AddressList and address=172.217.119.4/32]] = 0) do={ add list=$AddressList comment=aistudio.google.com address=172.217.119.4/32 }
 :if ([:len [find where list=$AddressList and address=172.217.16.0/21]] = 0) do={ add list=$AddressList comment=aistudio.google.com address=172.217.16.0/21 }
 :if ([:len [find where list=$AddressList and address=172.217.168.0/23]] = 0) do={ add list=$AddressList comment=aistudio.google.com address=172.217.168.0/23 }
 :if ([:len [find where list=$AddressList and address=172.217.171.0/24]] = 0) do={ add list=$AddressList comment=aistudio.google.com address=172.217.171.0/24 }

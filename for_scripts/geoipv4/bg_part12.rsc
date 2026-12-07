@@ -1,9 +1,5 @@
 :global AddressList
 /ip firewall address-list
-:if ([:len [find where list=$AddressList and address=89.106.96.0/19]] = 0) do={ add list=$AddressList comment=bg address=89.106.96.0/19 }
-:if ([:len [find where list=$AddressList and address=89.125.213.147/32]] = 0) do={ add list=$AddressList comment=bg address=89.125.213.147/32 }
-:if ([:len [find where list=$AddressList and address=89.149.153.160/29]] = 0) do={ add list=$AddressList comment=bg address=89.149.153.160/29 }
-:if ([:len [find where list=$AddressList and address=89.149.172.20/30]] = 0) do={ add list=$AddressList comment=bg address=89.149.172.20/30 }
 :if ([:len [find where list=$AddressList and address=89.186.200.0/21]] = 0) do={ add list=$AddressList comment=bg address=89.186.200.0/21 }
 :if ([:len [find where list=$AddressList and address=89.190.192.0/19]] = 0) do={ add list=$AddressList comment=bg address=89.190.192.0/19 }
 :if ([:len [find where list=$AddressList and address=89.215.0.0/16]] = 0) do={ add list=$AddressList comment=bg address=89.215.0.0/16 }
@@ -180,3 +176,7 @@
 :if ([:len [find where list=$AddressList and address=93.123.118.144/30]] = 0) do={ add list=$AddressList comment=bg address=93.123.118.144/30 }
 :if ([:len [find where list=$AddressList and address=93.123.118.150/31]] = 0) do={ add list=$AddressList comment=bg address=93.123.118.150/31 }
 :if ([:len [find where list=$AddressList and address=93.123.118.152/29]] = 0) do={ add list=$AddressList comment=bg address=93.123.118.152/29 }
+:if ([:len [find where list=$AddressList and address=93.123.118.160/27]] = 0) do={ add list=$AddressList comment=bg address=93.123.118.160/27 }
+:if ([:len [find where list=$AddressList and address=93.123.118.192/26]] = 0) do={ add list=$AddressList comment=bg address=93.123.118.192/26 }
+:if ([:len [find where list=$AddressList and address=93.123.12.0/24]] = 0) do={ add list=$AddressList comment=bg address=93.123.12.0/24 }
+:if ([:len [find where list=$AddressList and address=93.123.120.0/21]] = 0) do={ add list=$AddressList comment=bg address=93.123.120.0/21 }

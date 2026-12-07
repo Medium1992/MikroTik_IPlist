@@ -1,10 +1,5 @@
 :global AddressList
 /ip firewall address-list
-:if ([:len [find where list=$AddressList and address=38.140.0.0/18]] = 0) do={ add list=$AddressList comment=AS174 address=38.140.0.0/18 }
-:if ([:len [find where list=$AddressList and address=38.140.128.0/17]] = 0) do={ add list=$AddressList comment=AS174 address=38.140.128.0/17 }
-:if ([:len [find where list=$AddressList and address=38.140.96.0/19]] = 0) do={ add list=$AddressList comment=AS174 address=38.140.96.0/19 }
-:if ([:len [find where list=$AddressList and address=38.141.160.0/21]] = 0) do={ add list=$AddressList comment=AS174 address=38.141.160.0/21 }
-:if ([:len [find where list=$AddressList and address=38.141.175.0/24]] = 0) do={ add list=$AddressList comment=AS174 address=38.141.175.0/24 }
 :if ([:len [find where list=$AddressList and address=38.141.176.0/20]] = 0) do={ add list=$AddressList comment=AS174 address=38.141.176.0/20 }
 :if ([:len [find where list=$AddressList and address=38.141.60.0/22]] = 0) do={ add list=$AddressList comment=AS174 address=38.141.60.0/22 }
 :if ([:len [find where list=$AddressList and address=38.141.68.0/22]] = 0) do={ add list=$AddressList comment=AS174 address=38.141.68.0/22 }
@@ -33,7 +28,9 @@
 :if ([:len [find where list=$AddressList and address=38.143.108.0/22]] = 0) do={ add list=$AddressList comment=AS174 address=38.143.108.0/22 }
 :if ([:len [find where list=$AddressList and address=38.143.112.0/20]] = 0) do={ add list=$AddressList comment=AS174 address=38.143.112.0/20 }
 :if ([:len [find where list=$AddressList and address=38.143.12.0/24]] = 0) do={ add list=$AddressList comment=AS174 address=38.143.12.0/24 }
-:if ([:len [find where list=$AddressList and address=38.143.128.0/21]] = 0) do={ add list=$AddressList comment=AS174 address=38.143.128.0/21 }
+:if ([:len [find where list=$AddressList and address=38.143.129.0/24]] = 0) do={ add list=$AddressList comment=AS174 address=38.143.129.0/24 }
+:if ([:len [find where list=$AddressList and address=38.143.130.0/23]] = 0) do={ add list=$AddressList comment=AS174 address=38.143.130.0/23 }
+:if ([:len [find where list=$AddressList and address=38.143.132.0/22]] = 0) do={ add list=$AddressList comment=AS174 address=38.143.132.0/22 }
 :if ([:len [find where list=$AddressList and address=38.143.136.0/22]] = 0) do={ add list=$AddressList comment=AS174 address=38.143.136.0/22 }
 :if ([:len [find where list=$AddressList and address=38.143.14.0/23]] = 0) do={ add list=$AddressList comment=AS174 address=38.143.14.0/23 }
 :if ([:len [find where list=$AddressList and address=38.143.140.0/23]] = 0) do={ add list=$AddressList comment=AS174 address=38.143.140.0/23 }
@@ -44,7 +41,10 @@
 :if ([:len [find where list=$AddressList and address=38.143.154.0/23]] = 0) do={ add list=$AddressList comment=AS174 address=38.143.154.0/23 }
 :if ([:len [find where list=$AddressList and address=38.143.156.0/22]] = 0) do={ add list=$AddressList comment=AS174 address=38.143.156.0/22 }
 :if ([:len [find where list=$AddressList and address=38.143.16.0/23]] = 0) do={ add list=$AddressList comment=AS174 address=38.143.16.0/23 }
-:if ([:len [find where list=$AddressList and address=38.143.160.0/20]] = 0) do={ add list=$AddressList comment=AS174 address=38.143.160.0/20 }
+:if ([:len [find where list=$AddressList and address=38.143.160.0/22]] = 0) do={ add list=$AddressList comment=AS174 address=38.143.160.0/22 }
+:if ([:len [find where list=$AddressList and address=38.143.164.0/23]] = 0) do={ add list=$AddressList comment=AS174 address=38.143.164.0/23 }
+:if ([:len [find where list=$AddressList and address=38.143.166.0/24]] = 0) do={ add list=$AddressList comment=AS174 address=38.143.166.0/24 }
+:if ([:len [find where list=$AddressList and address=38.143.168.0/21]] = 0) do={ add list=$AddressList comment=AS174 address=38.143.168.0/21 }
 :if ([:len [find where list=$AddressList and address=38.143.176.0/22]] = 0) do={ add list=$AddressList comment=AS174 address=38.143.176.0/22 }
 :if ([:len [find where list=$AddressList and address=38.143.18.0/24]] = 0) do={ add list=$AddressList comment=AS174 address=38.143.18.0/24 }
 :if ([:len [find where list=$AddressList and address=38.143.2.0/24]] = 0) do={ add list=$AddressList comment=AS174 address=38.143.2.0/24 }
@@ -56,7 +56,8 @@
 :if ([:len [find where list=$AddressList and address=38.143.232.0/24]] = 0) do={ add list=$AddressList comment=AS174 address=38.143.232.0/24 }
 :if ([:len [find where list=$AddressList and address=38.143.235.0/24]] = 0) do={ add list=$AddressList comment=AS174 address=38.143.235.0/24 }
 :if ([:len [find where list=$AddressList and address=38.143.24.0/21]] = 0) do={ add list=$AddressList comment=AS174 address=38.143.24.0/21 }
-:if ([:len [find where list=$AddressList and address=38.143.240.0/22]] = 0) do={ add list=$AddressList comment=AS174 address=38.143.240.0/22 }
+:if ([:len [find where list=$AddressList and address=38.143.241.0/24]] = 0) do={ add list=$AddressList comment=AS174 address=38.143.241.0/24 }
+:if ([:len [find where list=$AddressList and address=38.143.242.0/23]] = 0) do={ add list=$AddressList comment=AS174 address=38.143.242.0/23 }
 :if ([:len [find where list=$AddressList and address=38.143.244.0/23]] = 0) do={ add list=$AddressList comment=AS174 address=38.143.244.0/23 }
 :if ([:len [find where list=$AddressList and address=38.143.246.0/24]] = 0) do={ add list=$AddressList comment=AS174 address=38.143.246.0/24 }
 :if ([:len [find where list=$AddressList and address=38.143.248.0/23]] = 0) do={ add list=$AddressList comment=AS174 address=38.143.248.0/23 }
@@ -179,4 +180,3 @@
 :if ([:len [find where list=$AddressList and address=38.149.0.0/16]] = 0) do={ add list=$AddressList comment=AS174 address=38.149.0.0/16 }
 :if ([:len [find where list=$AddressList and address=38.15.0.0/20]] = 0) do={ add list=$AddressList comment=AS174 address=38.15.0.0/20 }
 :if ([:len [find where list=$AddressList and address=38.15.16.0/24]] = 0) do={ add list=$AddressList comment=AS174 address=38.15.16.0/24 }
-:if ([:len [find where list=$AddressList and address=38.15.160.0/21]] = 0) do={ add list=$AddressList comment=AS174 address=38.15.160.0/21 }

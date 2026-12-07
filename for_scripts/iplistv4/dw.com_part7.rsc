@@ -99,6 +99,8 @@
 :if ([:len [find where list=$AddressList and address=95.101.10.34]] = 0) do={ add list=$AddressList comment=dw.com address=95.101.10.34 }
 :if ([:len [find where list=$AddressList and address=95.101.10.42]] = 0) do={ add list=$AddressList comment=dw.com address=95.101.10.42 }
 :if ([:len [find where list=$AddressList and address=95.101.101.88]] = 0) do={ add list=$AddressList comment=dw.com address=95.101.101.88 }
+:if ([:len [find where list=$AddressList and address=95.101.11.17]] = 0) do={ add list=$AddressList comment=dw.com address=95.101.11.17 }
+:if ([:len [find where list=$AddressList and address=95.101.11.73]] = 0) do={ add list=$AddressList comment=dw.com address=95.101.11.73 }
 :if ([:len [find where list=$AddressList and address=95.101.122.152]] = 0) do={ add list=$AddressList comment=dw.com address=95.101.122.152 }
 :if ([:len [find where list=$AddressList and address=95.101.122.96]] = 0) do={ add list=$AddressList comment=dw.com address=95.101.122.96 }
 :if ([:len [find where list=$AddressList and address=95.101.149.32]] = 0) do={ add list=$AddressList comment=dw.com address=95.101.149.32 }

@@ -1,5 +1,16 @@
 :global AddressList
 /ip firewall address-list
+:if ([:len [find where list=$AddressList and address=74.125.70.117]] = 0) do={ add list=$AddressList comment=youtube.com address=74.125.70.117 }
+:if ([:len [find where list=$AddressList and address=74.125.70.118]] = 0) do={ add list=$AddressList comment=youtube.com address=74.125.70.118 }
+:if ([:len [find where list=$AddressList and address=74.125.70.119]] = 0) do={ add list=$AddressList comment=youtube.com address=74.125.70.119 }
+:if ([:len [find where list=$AddressList and address=74.125.70.129]] = 0) do={ add list=$AddressList comment=youtube.com address=74.125.70.129 }
+:if ([:len [find where list=$AddressList and address=74.125.70.132]] = 0) do={ add list=$AddressList comment=youtube.com address=74.125.70.132 }
+:if ([:len [find where list=$AddressList and address=74.125.70.134]] = 0) do={ add list=$AddressList comment=youtube.com address=74.125.70.134 }
+:if ([:len [find where list=$AddressList and address=74.125.70.136]] = 0) do={ add list=$AddressList comment=youtube.com address=74.125.70.136 }
+:if ([:len [find where list=$AddressList and address=74.125.70.138]] = 0) do={ add list=$AddressList comment=youtube.com address=74.125.70.138 }
+:if ([:len [find where list=$AddressList and address=74.125.70.139]] = 0) do={ add list=$AddressList comment=youtube.com address=74.125.70.139 }
+:if ([:len [find where list=$AddressList and address=74.125.70.190]] = 0) do={ add list=$AddressList comment=youtube.com address=74.125.70.190 }
+:if ([:len [find where list=$AddressList and address=74.125.70.91]] = 0) do={ add list=$AddressList comment=youtube.com address=74.125.70.91 }
 :if ([:len [find where list=$AddressList and address=74.125.70.92]] = 0) do={ add list=$AddressList comment=youtube.com address=74.125.70.92 }
 :if ([:len [find where list=$AddressList and address=74.125.70.93]] = 0) do={ add list=$AddressList comment=youtube.com address=74.125.70.93 }
 :if ([:len [find where list=$AddressList and address=74.125.70.94]] = 0) do={ add list=$AddressList comment=youtube.com address=74.125.70.94 }
@@ -169,14 +180,3 @@
 :if ([:len [find where list=$AddressList and address=74.125.99.39]] = 0) do={ add list=$AddressList comment=youtube.com address=74.125.99.39 }
 :if ([:len [find where list=$AddressList and address=74.125.99.42]] = 0) do={ add list=$AddressList comment=youtube.com address=74.125.99.42 }
 :if ([:len [find where list=$AddressList and address=74.125.99.70]] = 0) do={ add list=$AddressList comment=youtube.com address=74.125.99.70 }
-:if ([:len [find where list=$AddressList and address=74.125.99.73]] = 0) do={ add list=$AddressList comment=youtube.com address=74.125.99.73 }
-:if ([:len [find where list=$AddressList and address=74.125.99.74]] = 0) do={ add list=$AddressList comment=youtube.com address=74.125.99.74 }
-:if ([:len [find where list=$AddressList and address=74.125.99.8]] = 0) do={ add list=$AddressList comment=youtube.com address=74.125.99.8 }
-:if ([:len [find where list=$AddressList and address=74.125.99.9]] = 0) do={ add list=$AddressList comment=youtube.com address=74.125.99.9 }
-:if ([:len [find where list=$AddressList and address=74.125.99.97]] = 0) do={ add list=$AddressList comment=youtube.com address=74.125.99.97 }
-:if ([:len [find where list=$AddressList and address=74.125.99.98]] = 0) do={ add list=$AddressList comment=youtube.com address=74.125.99.98 }
-:if ([:len [find where list=$AddressList and address=74.125.99.99]] = 0) do={ add list=$AddressList comment=youtube.com address=74.125.99.99 }
-:if ([:len [find where list=$AddressList and address=74.86.118.24]] = 0) do={ add list=$AddressList comment=youtube.com address=74.86.118.24 }
-:if ([:len [find where list=$AddressList and address=74.86.12.172]] = 0) do={ add list=$AddressList comment=youtube.com address=74.86.12.172 }
-:if ([:len [find where list=$AddressList and address=74.86.12.173]] = 0) do={ add list=$AddressList comment=youtube.com address=74.86.12.173 }
-:if ([:len [find where list=$AddressList and address=74.86.142.55]] = 0) do={ add list=$AddressList comment=youtube.com address=74.86.142.55 }

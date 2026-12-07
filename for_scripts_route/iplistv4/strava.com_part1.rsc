@@ -17,6 +17,7 @@
 :if ([:len [/ip/route/find dst-address=100.56.130.66 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=100.56.130.66 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=strava.com }
 :if ([:len [/ip/route/find dst-address=100.56.154.152 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=100.56.154.152 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=strava.com }
 :if ([:len [/ip/route/find dst-address=100.56.68.160 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=100.56.68.160 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=strava.com }
+:if ([:len [/ip/route/find dst-address=100.57.102.124 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=100.57.102.124 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=strava.com }
 :if ([:len [/ip/route/find dst-address=100.57.207.138 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=100.57.207.138 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=strava.com }
 :if ([:len [/ip/route/find dst-address=100.57.245.0 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=100.57.245.0 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=strava.com }
 :if ([:len [/ip/route/find dst-address=100.61.238.66 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=100.61.238.66 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=strava.com }
@@ -101,4 +102,3 @@
 :if ([:len [/ip/route/find dst-address=108.138.7.33 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=108.138.7.33 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=strava.com }
 :if ([:len [/ip/route/find dst-address=108.138.7.35 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=108.138.7.35 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=strava.com }
 :if ([:len [/ip/route/find dst-address=108.138.7.48 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=108.138.7.48 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=strava.com }
-:if ([:len [/ip/route/find dst-address=108.138.7.49 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=108.138.7.49 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=strava.com }

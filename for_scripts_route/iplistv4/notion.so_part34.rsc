@@ -2,6 +2,15 @@
 :global RouteTab
 :global GateWay
 /ip route
+:if ([:len [/ip/route/find dst-address=52.218.228.209 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=52.218.228.209 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=notion.so }
+:if ([:len [/ip/route/find dst-address=52.218.228.217 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=52.218.228.217 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=notion.so }
+:if ([:len [/ip/route/find dst-address=52.218.228.225 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=52.218.228.225 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=notion.so }
+:if ([:len [/ip/route/find dst-address=52.218.228.233 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=52.218.228.233 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=notion.so }
+:if ([:len [/ip/route/find dst-address=52.218.228.241 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=52.218.228.241 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=notion.so }
+:if ([:len [/ip/route/find dst-address=52.218.228.249 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=52.218.228.249 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=notion.so }
+:if ([:len [/ip/route/find dst-address=52.218.228.25 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=52.218.228.25 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=notion.so }
+:if ([:len [/ip/route/find dst-address=52.218.228.33 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=52.218.228.33 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=notion.so }
+:if ([:len [/ip/route/find dst-address=52.218.228.41 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=52.218.228.41 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=notion.so }
 :if ([:len [/ip/route/find dst-address=52.218.228.49 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=52.218.228.49 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=notion.so }
 :if ([:len [/ip/route/find dst-address=52.218.228.57 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=52.218.228.57 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=notion.so }
 :if ([:len [/ip/route/find dst-address=52.218.228.65 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=52.218.228.65 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=notion.so }
@@ -93,12 +102,3 @@
 :if ([:len [/ip/route/find dst-address=52.218.233.161 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=52.218.233.161 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=notion.so }
 :if ([:len [/ip/route/find dst-address=52.218.233.169 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=52.218.233.169 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=notion.so }
 :if ([:len [/ip/route/find dst-address=52.218.233.17 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=52.218.233.17 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=notion.so }
-:if ([:len [/ip/route/find dst-address=52.218.233.177 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=52.218.233.177 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=notion.so }
-:if ([:len [/ip/route/find dst-address=52.218.233.185 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=52.218.233.185 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=notion.so }
-:if ([:len [/ip/route/find dst-address=52.218.233.193 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=52.218.233.193 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=notion.so }
-:if ([:len [/ip/route/find dst-address=52.218.233.201 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=52.218.233.201 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=notion.so }
-:if ([:len [/ip/route/find dst-address=52.218.233.209 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=52.218.233.209 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=notion.so }
-:if ([:len [/ip/route/find dst-address=52.218.233.217 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=52.218.233.217 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=notion.so }
-:if ([:len [/ip/route/find dst-address=52.218.233.225 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=52.218.233.225 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=notion.so }
-:if ([:len [/ip/route/find dst-address=52.218.233.233 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=52.218.233.233 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=notion.so }
-:if ([:len [/ip/route/find dst-address=52.218.233.241 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=52.218.233.241 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=notion.so }

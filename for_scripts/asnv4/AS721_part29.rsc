@@ -1,9 +1,5 @@
 :global AddressList
 /ip firewall address-list
-:if ([:len [find where list=$AddressList and address=215.1.56.0/23]] = 0) do={ add list=$AddressList comment=AS721 address=215.1.56.0/23 }
-:if ([:len [find where list=$AddressList and address=215.1.58.0/24]] = 0) do={ add list=$AddressList comment=AS721 address=215.1.58.0/24 }
-:if ([:len [find where list=$AddressList and address=215.1.6.0/23]] = 0) do={ add list=$AddressList comment=AS721 address=215.1.6.0/23 }
-:if ([:len [find where list=$AddressList and address=215.1.60.0/23]] = 0) do={ add list=$AddressList comment=AS721 address=215.1.60.0/23 }
 :if ([:len [find where list=$AddressList and address=215.1.64.0/22]] = 0) do={ add list=$AddressList comment=AS721 address=215.1.64.0/22 }
 :if ([:len [find where list=$AddressList and address=215.1.72.0/21]] = 0) do={ add list=$AddressList comment=AS721 address=215.1.72.0/21 }
 :if ([:len [find where list=$AddressList and address=215.1.8.0/22]] = 0) do={ add list=$AddressList comment=AS721 address=215.1.8.0/22 }
@@ -180,3 +176,7 @@
 :if ([:len [find where list=$AddressList and address=55.201.192.0/19]] = 0) do={ add list=$AddressList comment=AS721 address=55.201.192.0/19 }
 :if ([:len [find where list=$AddressList and address=55.201.224.0/20]] = 0) do={ add list=$AddressList comment=AS721 address=55.201.224.0/20 }
 :if ([:len [find where list=$AddressList and address=55.201.240.0/23]] = 0) do={ add list=$AddressList comment=AS721 address=55.201.240.0/23 }
+:if ([:len [find where list=$AddressList and address=55.201.243.0/24]] = 0) do={ add list=$AddressList comment=AS721 address=55.201.243.0/24 }
+:if ([:len [find where list=$AddressList and address=55.201.244.0/22]] = 0) do={ add list=$AddressList comment=AS721 address=55.201.244.0/22 }
+:if ([:len [find where list=$AddressList and address=55.201.248.0/21]] = 0) do={ add list=$AddressList comment=AS721 address=55.201.248.0/21 }
+:if ([:len [find where list=$AddressList and address=55.202.0.0/15]] = 0) do={ add list=$AddressList comment=AS721 address=55.202.0.0/15 }

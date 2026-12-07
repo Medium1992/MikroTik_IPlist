@@ -1,5 +1,6 @@
 :global AddressList
 /ip firewall address-list
+:if ([:len [find where list=$AddressList and address=95.101.29.41]] = 0) do={ add list=$AddressList comment=whoop.com address=95.101.29.41 }
 :if ([:len [find where list=$AddressList and address=95.101.29.42]] = 0) do={ add list=$AddressList comment=whoop.com address=95.101.29.42 }
 :if ([:len [find where list=$AddressList and address=95.101.29.47]] = 0) do={ add list=$AddressList comment=whoop.com address=95.101.29.47 }
 :if ([:len [find where list=$AddressList and address=95.101.29.49]] = 0) do={ add list=$AddressList comment=whoop.com address=95.101.29.49 }
@@ -32,14 +33,17 @@
 :if ([:len [find where list=$AddressList and address=95.101.79.115]] = 0) do={ add list=$AddressList comment=whoop.com address=95.101.79.115 }
 :if ([:len [find where list=$AddressList and address=95.101.79.128]] = 0) do={ add list=$AddressList comment=whoop.com address=95.101.79.128 }
 :if ([:len [find where list=$AddressList and address=95.101.79.24]] = 0) do={ add list=$AddressList comment=whoop.com address=95.101.79.24 }
+:if ([:len [find where list=$AddressList and address=95.101.79.56]] = 0) do={ add list=$AddressList comment=whoop.com address=95.101.79.56 }
 :if ([:len [find where list=$AddressList and address=95.101.79.8]] = 0) do={ add list=$AddressList comment=whoop.com address=95.101.79.8 }
 :if ([:len [find where list=$AddressList and address=95.101.79.81]] = 0) do={ add list=$AddressList comment=whoop.com address=95.101.79.81 }
 :if ([:len [find where list=$AddressList and address=95.101.79.88]] = 0) do={ add list=$AddressList comment=whoop.com address=95.101.79.88 }
 :if ([:len [find where list=$AddressList and address=96.16.248.133]] = 0) do={ add list=$AddressList comment=whoop.com address=96.16.248.133 }
 :if ([:len [find where list=$AddressList and address=96.16.248.135]] = 0) do={ add list=$AddressList comment=whoop.com address=96.16.248.135 }
 :if ([:len [find where list=$AddressList and address=96.16.248.142]] = 0) do={ add list=$AddressList comment=whoop.com address=96.16.248.142 }
+:if ([:len [find where list=$AddressList and address=96.16.248.143]] = 0) do={ add list=$AddressList comment=whoop.com address=96.16.248.143 }
 :if ([:len [find where list=$AddressList and address=96.16.248.145]] = 0) do={ add list=$AddressList comment=whoop.com address=96.16.248.145 }
 :if ([:len [find where list=$AddressList and address=96.16.248.151]] = 0) do={ add list=$AddressList comment=whoop.com address=96.16.248.151 }
+:if ([:len [find where list=$AddressList and address=96.16.248.175]] = 0) do={ add list=$AddressList comment=whoop.com address=96.16.248.175 }
 :if ([:len [find where list=$AddressList and address=96.16.248.176]] = 0) do={ add list=$AddressList comment=whoop.com address=96.16.248.176 }
 :if ([:len [find where list=$AddressList and address=96.16.49.216]] = 0) do={ add list=$AddressList comment=whoop.com address=96.16.49.216 }
 :if ([:len [find where list=$AddressList and address=96.16.49.227]] = 0) do={ add list=$AddressList comment=whoop.com address=96.16.49.227 }
@@ -176,7 +180,3 @@
 :if ([:len [find where list=$AddressList and address=99.86.159.91]] = 0) do={ add list=$AddressList comment=whoop.com address=99.86.159.91 }
 :if ([:len [find where list=$AddressList and address=99.86.171.110]] = 0) do={ add list=$AddressList comment=whoop.com address=99.86.171.110 }
 :if ([:len [find where list=$AddressList and address=99.86.171.114]] = 0) do={ add list=$AddressList comment=whoop.com address=99.86.171.114 }
-:if ([:len [find where list=$AddressList and address=99.86.171.118]] = 0) do={ add list=$AddressList comment=whoop.com address=99.86.171.118 }
-:if ([:len [find where list=$AddressList and address=99.86.171.119]] = 0) do={ add list=$AddressList comment=whoop.com address=99.86.171.119 }
-:if ([:len [find where list=$AddressList and address=99.86.171.125]] = 0) do={ add list=$AddressList comment=whoop.com address=99.86.171.125 }
-:if ([:len [find where list=$AddressList and address=99.86.171.14]] = 0) do={ add list=$AddressList comment=whoop.com address=99.86.171.14 }

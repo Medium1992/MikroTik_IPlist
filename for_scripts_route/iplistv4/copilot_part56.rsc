@@ -2,6 +2,12 @@
 :global RouteTab
 :global GateWay
 /ip route
+:if ([:len [/ip/route/find dst-address=52.182.143.213 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=52.182.143.213 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=copilot }
+:if ([:len [/ip/route/find dst-address=52.182.143.214 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=52.182.143.214 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=copilot }
+:if ([:len [/ip/route/find dst-address=52.182.143.215 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=52.182.143.215 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=copilot }
+:if ([:len [/ip/route/find dst-address=52.247.72.241 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=52.247.72.241 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=copilot }
+:if ([:len [/ip/route/find dst-address=52.250.216.195 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=52.250.216.195 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=copilot }
+:if ([:len [/ip/route/find dst-address=62.115.252.10 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=62.115.252.10 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=copilot }
 :if ([:len [/ip/route/find dst-address=62.115.252.11 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=62.115.252.11 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=copilot }
 :if ([:len [/ip/route/find dst-address=62.115.252.16 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=62.115.252.16 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=copilot }
 :if ([:len [/ip/route/find dst-address=62.115.252.17 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=62.115.252.17 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=copilot }
@@ -96,9 +102,3 @@
 :if ([:len [/ip/route/find dst-address=74.144.159.195 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=74.144.159.195 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=copilot }
 :if ([:len [/ip/route/find dst-address=74.144.159.196 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=74.144.159.196 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=copilot }
 :if ([:len [/ip/route/find dst-address=74.144.159.197 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=74.144.159.197 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=copilot }
-:if ([:len [/ip/route/find dst-address=74.144.159.198 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=74.144.159.198 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=copilot }
-:if ([:len [/ip/route/find dst-address=74.144.159.199 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=74.144.159.199 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=copilot }
-:if ([:len [/ip/route/find dst-address=74.144.159.200 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=74.144.159.200 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=copilot }
-:if ([:len [/ip/route/find dst-address=74.144.159.201 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=74.144.159.201 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=copilot }
-:if ([:len [/ip/route/find dst-address=74.144.159.202 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=74.144.159.202 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=copilot }
-:if ([:len [/ip/route/find dst-address=74.144.159.203 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=74.144.159.203 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=copilot }

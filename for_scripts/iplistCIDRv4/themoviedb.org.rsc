@@ -65,6 +65,7 @@
 :if ([:len [find where list=$AddressList and address=54.230.0.0/16]] = 0) do={ add list=$AddressList comment=themoviedb.org address=54.230.0.0/16 }
 :if ([:len [find where list=$AddressList and address=54.239.0.0/16]] = 0) do={ add list=$AddressList comment=themoviedb.org address=54.239.0.0/16 }
 :if ([:len [find where list=$AddressList and address=54.240.0.0/16]] = 0) do={ add list=$AddressList comment=themoviedb.org address=54.240.0.0/16 }
+:if ([:len [find where list=$AddressList and address=57.0.0.0/8]] = 0) do={ add list=$AddressList comment=themoviedb.org address=57.0.0.0/8 }
 :if ([:len [find where list=$AddressList and address=65.8.0.0/14]] = 0) do={ add list=$AddressList comment=themoviedb.org address=65.8.0.0/14 }
 :if ([:len [find where list=$AddressList and address=79.127.134.0/24]] = 0) do={ add list=$AddressList comment=themoviedb.org address=79.127.134.0/24 }
 :if ([:len [find where list=$AddressList and address=79.127.204.0/24]] = 0) do={ add list=$AddressList comment=themoviedb.org address=79.127.204.0/24 }

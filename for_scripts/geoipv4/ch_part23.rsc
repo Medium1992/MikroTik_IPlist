@@ -18,7 +18,6 @@
 :if ([:len [find where list=$AddressList and address=212.14.90.200/29]] = 0) do={ add list=$AddressList comment=ch address=212.14.90.200/29 }
 :if ([:len [find where list=$AddressList and address=212.147.0.0/17]] = 0) do={ add list=$AddressList comment=ch address=212.147.0.0/17 }
 :if ([:len [find where list=$AddressList and address=212.15.88.0/21]] = 0) do={ add list=$AddressList comment=ch address=212.15.88.0/21 }
-:if ([:len [find where list=$AddressList and address=212.161.104.0/29]] = 0) do={ add list=$AddressList comment=ch address=212.161.104.0/29 }
 :if ([:len [find where list=$AddressList and address=212.161.104.108/30]] = 0) do={ add list=$AddressList comment=ch address=212.161.104.108/30 }
 :if ([:len [find where list=$AddressList and address=212.161.104.112/30]] = 0) do={ add list=$AddressList comment=ch address=212.161.104.112/30 }
 :if ([:len [find where list=$AddressList and address=212.161.104.120/30]] = 0) do={ add list=$AddressList comment=ch address=212.161.104.120/30 }
@@ -35,6 +34,7 @@
 :if ([:len [find where list=$AddressList and address=212.161.104.240/29]] = 0) do={ add list=$AddressList comment=ch address=212.161.104.240/29 }
 :if ([:len [find where list=$AddressList and address=212.161.104.252/30]] = 0) do={ add list=$AddressList comment=ch address=212.161.104.252/30 }
 :if ([:len [find where list=$AddressList and address=212.161.104.32/30]] = 0) do={ add list=$AddressList comment=ch address=212.161.104.32/30 }
+:if ([:len [find where list=$AddressList and address=212.161.104.4/30]] = 0) do={ add list=$AddressList comment=ch address=212.161.104.4/30 }
 :if ([:len [find where list=$AddressList and address=212.161.104.48/30]] = 0) do={ add list=$AddressList comment=ch address=212.161.104.48/30 }
 :if ([:len [find where list=$AddressList and address=212.161.104.56/29]] = 0) do={ add list=$AddressList comment=ch address=212.161.104.56/29 }
 :if ([:len [find where list=$AddressList and address=212.161.104.64/28]] = 0) do={ add list=$AddressList comment=ch address=212.161.104.64/28 }

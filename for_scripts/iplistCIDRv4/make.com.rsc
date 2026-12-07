@@ -20,9 +20,7 @@
 :if ([:len [find where list=$AddressList and address=18.160.0.0/15]] = 0) do={ add list=$AddressList comment=make.com address=18.160.0.0/15 }
 :if ([:len [find where list=$AddressList and address=18.164.0.0/15]] = 0) do={ add list=$AddressList comment=make.com address=18.164.0.0/15 }
 :if ([:len [find where list=$AddressList and address=18.172.0.0/15]] = 0) do={ add list=$AddressList comment=make.com address=18.172.0.0/15 }
-:if ([:len [find where list=$AddressList and address=18.200.184.190/32]] = 0) do={ add list=$AddressList comment=make.com address=18.200.184.190/32 }
-:if ([:len [find where list=$AddressList and address=18.200.192.19/32]] = 0) do={ add list=$AddressList comment=make.com address=18.200.192.19/32 }
-:if ([:len [find where list=$AddressList and address=18.200.42.24/32]] = 0) do={ add list=$AddressList comment=make.com address=18.200.42.24/32 }
+:if ([:len [find where list=$AddressList and address=18.200.0.0/16]] = 0) do={ add list=$AddressList comment=make.com address=18.200.0.0/16 }
 :if ([:len [find where list=$AddressList and address=18.202.0.0/15]] = 0) do={ add list=$AddressList comment=make.com address=18.202.0.0/15 }
 :if ([:len [find where list=$AddressList and address=18.208.125.13/32]] = 0) do={ add list=$AddressList comment=make.com address=18.208.125.13/32 }
 :if ([:len [find where list=$AddressList and address=18.238.0.0/15]] = 0) do={ add list=$AddressList comment=make.com address=18.238.0.0/15 }

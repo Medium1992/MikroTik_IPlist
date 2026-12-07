@@ -82,6 +82,10 @@
 :if ([:len [find where list=$AddressList and address=65.8.19.52]] = 0) do={ add list=$AddressList comment=proton.me address=65.8.19.52 }
 :if ([:len [find where list=$AddressList and address=65.8.19.70]] = 0) do={ add list=$AddressList comment=proton.me address=65.8.19.70 }
 :if ([:len [find where list=$AddressList and address=65.8.19.9]] = 0) do={ add list=$AddressList comment=proton.me address=65.8.19.9 }
+:if ([:len [find where list=$AddressList and address=65.9.106.101]] = 0) do={ add list=$AddressList comment=proton.me address=65.9.106.101 }
+:if ([:len [find where list=$AddressList and address=65.9.106.22]] = 0) do={ add list=$AddressList comment=proton.me address=65.9.106.22 }
+:if ([:len [find where list=$AddressList and address=65.9.106.40]] = 0) do={ add list=$AddressList comment=proton.me address=65.9.106.40 }
+:if ([:len [find where list=$AddressList and address=65.9.106.47]] = 0) do={ add list=$AddressList comment=proton.me address=65.9.106.47 }
 :if ([:len [find where list=$AddressList and address=65.9.189.10]] = 0) do={ add list=$AddressList comment=proton.me address=65.9.189.10 }
 :if ([:len [find where list=$AddressList and address=65.9.189.21]] = 0) do={ add list=$AddressList comment=proton.me address=65.9.189.21 }
 :if ([:len [find where list=$AddressList and address=65.9.189.61]] = 0) do={ add list=$AddressList comment=proton.me address=65.9.189.61 }

@@ -1,5 +1,9 @@
 :global AddressList
 /ip firewall address-list
+:if ([:len [find where list=$AddressList and address=3.162.79.60]] = 0) do={ add list=$AddressList comment=soundcloud.com address=3.162.79.60 }
+:if ([:len [find where list=$AddressList and address=3.162.79.64]] = 0) do={ add list=$AddressList comment=soundcloud.com address=3.162.79.64 }
+:if ([:len [find where list=$AddressList and address=3.162.79.70]] = 0) do={ add list=$AddressList comment=soundcloud.com address=3.162.79.70 }
+:if ([:len [find where list=$AddressList and address=3.162.79.72]] = 0) do={ add list=$AddressList comment=soundcloud.com address=3.162.79.72 }
 :if ([:len [find where list=$AddressList and address=3.162.79.74]] = 0) do={ add list=$AddressList comment=soundcloud.com address=3.162.79.74 }
 :if ([:len [find where list=$AddressList and address=3.162.79.81]] = 0) do={ add list=$AddressList comment=soundcloud.com address=3.162.79.81 }
 :if ([:len [find where list=$AddressList and address=3.162.79.85]] = 0) do={ add list=$AddressList comment=soundcloud.com address=3.162.79.85 }
@@ -176,7 +180,3 @@
 :if ([:len [find where list=$AddressList and address=3.164.6.31]] = 0) do={ add list=$AddressList comment=soundcloud.com address=3.164.6.31 }
 :if ([:len [find where list=$AddressList and address=3.164.6.58]] = 0) do={ add list=$AddressList comment=soundcloud.com address=3.164.6.58 }
 :if ([:len [find where list=$AddressList and address=3.164.6.6]] = 0) do={ add list=$AddressList comment=soundcloud.com address=3.164.6.6 }
-:if ([:len [find where list=$AddressList and address=3.164.6.64]] = 0) do={ add list=$AddressList comment=soundcloud.com address=3.164.6.64 }
-:if ([:len [find where list=$AddressList and address=3.164.6.7]] = 0) do={ add list=$AddressList comment=soundcloud.com address=3.164.6.7 }
-:if ([:len [find where list=$AddressList and address=3.164.6.90]] = 0) do={ add list=$AddressList comment=soundcloud.com address=3.164.6.90 }
-:if ([:len [find where list=$AddressList and address=3.164.68.10]] = 0) do={ add list=$AddressList comment=soundcloud.com address=3.164.68.10 }

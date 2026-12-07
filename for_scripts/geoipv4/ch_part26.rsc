@@ -1,8 +1,9 @@
 :global AddressList
 /ip firewall address-list
+:if ([:len [find where list=$AddressList and address=217.111.240.144/28]] = 0) do={ add list=$AddressList comment=ch address=217.111.240.144/28 }
+:if ([:len [find where list=$AddressList and address=217.111.240.168/29]] = 0) do={ add list=$AddressList comment=ch address=217.111.240.168/29 }
 :if ([:len [find where list=$AddressList and address=217.111.240.180/30]] = 0) do={ add list=$AddressList comment=ch address=217.111.240.180/30 }
 :if ([:len [find where list=$AddressList and address=217.111.240.56/29]] = 0) do={ add list=$AddressList comment=ch address=217.111.240.56/29 }
-:if ([:len [find where list=$AddressList and address=217.111.240.96/27]] = 0) do={ add list=$AddressList comment=ch address=217.111.240.96/27 }
 :if ([:len [find where list=$AddressList and address=217.111.241.0/27]] = 0) do={ add list=$AddressList comment=ch address=217.111.241.0/27 }
 :if ([:len [find where list=$AddressList and address=217.111.241.128/28]] = 0) do={ add list=$AddressList comment=ch address=217.111.241.128/28 }
 :if ([:len [find where list=$AddressList and address=217.111.241.160/28]] = 0) do={ add list=$AddressList comment=ch address=217.111.241.160/28 }
@@ -86,7 +87,8 @@
 :if ([:len [find where list=$AddressList and address=220.42.16.0/23]] = 0) do={ add list=$AddressList comment=ch address=220.42.16.0/23 }
 :if ([:len [find where list=$AddressList and address=220.42.22.0/24]] = 0) do={ add list=$AddressList comment=ch address=220.42.22.0/24 }
 :if ([:len [find where list=$AddressList and address=220.42.28.0/23]] = 0) do={ add list=$AddressList comment=ch address=220.42.28.0/23 }
-:if ([:len [find where list=$AddressList and address=220.42.32.0/19]] = 0) do={ add list=$AddressList comment=ch address=220.42.32.0/19 }
+:if ([:len [find where list=$AddressList and address=220.42.32.0/22]] = 0) do={ add list=$AddressList comment=ch address=220.42.32.0/22 }
+:if ([:len [find where list=$AddressList and address=220.42.48.0/20]] = 0) do={ add list=$AddressList comment=ch address=220.42.48.0/20 }
 :if ([:len [find where list=$AddressList and address=220.42.64.0/18]] = 0) do={ add list=$AddressList comment=ch address=220.42.64.0/18 }
 :if ([:len [find where list=$AddressList and address=220.43.0.0/16]] = 0) do={ add list=$AddressList comment=ch address=220.43.0.0/16 }
 :if ([:len [find where list=$AddressList and address=23.0.174.0/24]] = 0) do={ add list=$AddressList comment=ch address=23.0.174.0/24 }
@@ -94,7 +96,6 @@
 :if ([:len [find where list=$AddressList and address=23.103.132.192/29]] = 0) do={ add list=$AddressList comment=ch address=23.103.132.192/29 }
 :if ([:len [find where list=$AddressList and address=23.103.240.192/26]] = 0) do={ add list=$AddressList comment=ch address=23.103.240.192/26 }
 :if ([:len [find where list=$AddressList and address=23.103.241.128/27]] = 0) do={ add list=$AddressList comment=ch address=23.103.241.128/27 }
-:if ([:len [find where list=$AddressList and address=23.103.255.64/28]] = 0) do={ add list=$AddressList comment=ch address=23.103.255.64/28 }
 :if ([:len [find where list=$AddressList and address=23.130.137.116/32]] = 0) do={ add list=$AddressList comment=ch address=23.130.137.116/32 }
 :if ([:len [find where list=$AddressList and address=23.134.90.0/24]] = 0) do={ add list=$AddressList comment=ch address=23.134.90.0/24 }
 :if ([:len [find where list=$AddressList and address=23.137.252.192/26]] = 0) do={ add list=$AddressList comment=ch address=23.137.252.192/26 }
@@ -179,4 +180,3 @@
 :if ([:len [find where list=$AddressList and address=32.112.202.192/30]] = 0) do={ add list=$AddressList comment=ch address=32.112.202.192/30 }
 :if ([:len [find where list=$AddressList and address=32.112.202.204/30]] = 0) do={ add list=$AddressList comment=ch address=32.112.202.204/30 }
 :if ([:len [find where list=$AddressList and address=32.112.204.118/32]] = 0) do={ add list=$AddressList comment=ch address=32.112.204.118/32 }
-:if ([:len [find where list=$AddressList and address=32.112.207.204/30]] = 0) do={ add list=$AddressList comment=ch address=32.112.207.204/30 }

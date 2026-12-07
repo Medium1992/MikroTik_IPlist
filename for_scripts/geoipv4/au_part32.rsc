@@ -1,5 +1,9 @@
 :global AddressList
 /ip firewall address-list
+:if ([:len [find where list=$AddressList and address=168.110.224.0/20]] = 0) do={ add list=$AddressList comment=au address=168.110.224.0/20 }
+:if ([:len [find where list=$AddressList and address=168.110.64.0/19]] = 0) do={ add list=$AddressList comment=au address=168.110.64.0/19 }
+:if ([:len [find where list=$AddressList and address=168.130.0.0/16]] = 0) do={ add list=$AddressList comment=au address=168.130.0.0/16 }
+:if ([:len [find where list=$AddressList and address=168.132.0.0/16]] = 0) do={ add list=$AddressList comment=au address=168.132.0.0/16 }
 :if ([:len [find where list=$AddressList and address=168.134.0.0/16]] = 0) do={ add list=$AddressList comment=au address=168.134.0.0/16 }
 :if ([:len [find where list=$AddressList and address=168.138.0.0/19]] = 0) do={ add list=$AddressList comment=au address=168.138.0.0/19 }
 :if ([:len [find where list=$AddressList and address=168.138.96.0/20]] = 0) do={ add list=$AddressList comment=au address=168.138.96.0/20 }
@@ -176,7 +180,3 @@
 :if ([:len [find where list=$AddressList and address=172.225.156.184/29]] = 0) do={ add list=$AddressList comment=au address=172.225.156.184/29 }
 :if ([:len [find where list=$AddressList and address=172.225.156.192/28]] = 0) do={ add list=$AddressList comment=au address=172.225.156.192/28 }
 :if ([:len [find where list=$AddressList and address=172.225.156.224/27]] = 0) do={ add list=$AddressList comment=au address=172.225.156.224/27 }
-:if ([:len [find where list=$AddressList and address=172.225.156.64/28]] = 0) do={ add list=$AddressList comment=au address=172.225.156.64/28 }
-:if ([:len [find where list=$AddressList and address=172.225.211.0/27]] = 0) do={ add list=$AddressList comment=au address=172.225.211.0/27 }
-:if ([:len [find where list=$AddressList and address=172.225.211.128/25]] = 0) do={ add list=$AddressList comment=au address=172.225.211.128/25 }
-:if ([:len [find where list=$AddressList and address=172.225.211.32/28]] = 0) do={ add list=$AddressList comment=au address=172.225.211.32/28 }

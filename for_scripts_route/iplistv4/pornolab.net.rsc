@@ -37,5 +37,6 @@
 :if ([:len [/ip/route/find dst-address=185.61.148.21 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=185.61.148.21 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=pornolab.net }
 :if ([:len [/ip/route/find dst-address=199.59.243.228 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=199.59.243.228 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=pornolab.net }
 :if ([:len [/ip/route/find dst-address=54.169.253.230 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=54.169.253.230 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=pornolab.net }
+:if ([:len [/ip/route/find dst-address=94.140.112.195 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=94.140.112.195 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=pornolab.net }
 :if ([:len [/ip/route/find dst-address=94.140.112.80 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=94.140.112.80 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=pornolab.net }
 :if ([:len [/ip/route/find dst-address=95.215.46.63 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=95.215.46.63 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=pornolab.net }

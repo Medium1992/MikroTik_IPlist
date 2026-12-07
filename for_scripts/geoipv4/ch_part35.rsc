@@ -1,5 +1,9 @@
 :global AddressList
 /ip firewall address-list
+:if ([:len [find where list=$AddressList and address=87.119.126.96/29]] = 0) do={ add list=$AddressList comment=ch address=87.119.126.96/29 }
+:if ([:len [find where list=$AddressList and address=87.119.74.240/29]] = 0) do={ add list=$AddressList comment=ch address=87.119.74.240/29 }
+:if ([:len [find where list=$AddressList and address=87.119.80.104/29]] = 0) do={ add list=$AddressList comment=ch address=87.119.80.104/29 }
+:if ([:len [find where list=$AddressList and address=87.119.82.240/29]] = 0) do={ add list=$AddressList comment=ch address=87.119.82.240/29 }
 :if ([:len [find where list=$AddressList and address=87.119.84.8/29]] = 0) do={ add list=$AddressList comment=ch address=87.119.84.8/29 }
 :if ([:len [find where list=$AddressList and address=87.119.89.16/29]] = 0) do={ add list=$AddressList comment=ch address=87.119.89.16/29 }
 :if ([:len [find where list=$AddressList and address=87.119.89.8/29]] = 0) do={ add list=$AddressList comment=ch address=87.119.89.8/29 }
@@ -176,7 +180,3 @@
 :if ([:len [find where list=$AddressList and address=91.198.154.0/24]] = 0) do={ add list=$AddressList comment=ch address=91.198.154.0/24 }
 :if ([:len [find where list=$AddressList and address=91.198.173.0/24]] = 0) do={ add list=$AddressList comment=ch address=91.198.173.0/24 }
 :if ([:len [find where list=$AddressList and address=91.198.229.0/24]] = 0) do={ add list=$AddressList comment=ch address=91.198.229.0/24 }
-:if ([:len [find where list=$AddressList and address=91.198.230.0/24]] = 0) do={ add list=$AddressList comment=ch address=91.198.230.0/24 }
-:if ([:len [find where list=$AddressList and address=91.198.58.0/24]] = 0) do={ add list=$AddressList comment=ch address=91.198.58.0/24 }
-:if ([:len [find where list=$AddressList and address=91.198.6.0/24]] = 0) do={ add list=$AddressList comment=ch address=91.198.6.0/24 }
-:if ([:len [find where list=$AddressList and address=91.198.72.0/23]] = 0) do={ add list=$AddressList comment=ch address=91.198.72.0/23 }

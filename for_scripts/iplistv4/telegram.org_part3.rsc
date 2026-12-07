@@ -1,5 +1,9 @@
 :global AddressList
 /ip firewall address-list
+:if ([:len [find where list=$AddressList and address=63.182.133.8]] = 0) do={ add list=$AddressList comment=telegram.org address=63.182.133.8 }
+:if ([:len [find where list=$AddressList and address=63.182.16.5]] = 0) do={ add list=$AddressList comment=telegram.org address=63.182.16.5 }
+:if ([:len [find where list=$AddressList and address=63.182.19.208]] = 0) do={ add list=$AddressList comment=telegram.org address=63.182.19.208 }
+:if ([:len [find where list=$AddressList and address=63.182.25.117]] = 0) do={ add list=$AddressList comment=telegram.org address=63.182.25.117 }
 :if ([:len [find where list=$AddressList and address=63.182.6.95]] = 0) do={ add list=$AddressList comment=telegram.org address=63.182.6.95 }
 :if ([:len [find where list=$AddressList and address=63.183.127.2]] = 0) do={ add list=$AddressList comment=telegram.org address=63.183.127.2 }
 :if ([:len [find where list=$AddressList and address=63.183.248.225]] = 0) do={ add list=$AddressList comment=telegram.org address=63.183.248.225 }
@@ -24,6 +28,7 @@
 :if ([:len [find where list=$AddressList and address=63.186.18.177]] = 0) do={ add list=$AddressList comment=telegram.org address=63.186.18.177 }
 :if ([:len [find where list=$AddressList and address=63.186.221.113]] = 0) do={ add list=$AddressList comment=telegram.org address=63.186.221.113 }
 :if ([:len [find where list=$AddressList and address=63.186.45.32]] = 0) do={ add list=$AddressList comment=telegram.org address=63.186.45.32 }
+:if ([:len [find where list=$AddressList and address=63.187.104.234]] = 0) do={ add list=$AddressList comment=telegram.org address=63.187.104.234 }
 :if ([:len [find where list=$AddressList and address=63.187.154.121]] = 0) do={ add list=$AddressList comment=telegram.org address=63.187.154.121 }
 :if ([:len [find where list=$AddressList and address=63.187.175.29]] = 0) do={ add list=$AddressList comment=telegram.org address=63.187.175.29 }
 :if ([:len [find where list=$AddressList and address=63.187.202.250]] = 0) do={ add list=$AddressList comment=telegram.org address=63.187.202.250 }

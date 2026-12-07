@@ -2,6 +2,12 @@
 :global RouteTab
 :global GateWay
 /ip route
+:if ([:len [/ip/route/find dst-address=76.17.179.0/25 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=76.17.179.0/25 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=AS7922 }
+:if ([:len [/ip/route/find dst-address=76.17.179.128/27 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=76.17.179.128/27 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=AS7922 }
+:if ([:len [/ip/route/find dst-address=76.17.179.160/28 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=76.17.179.160/28 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=AS7922 }
+:if ([:len [/ip/route/find dst-address=76.17.179.176/29 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=76.17.179.176/29 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=AS7922 }
+:if ([:len [/ip/route/find dst-address=76.17.179.184/31 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=76.17.179.184/31 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=AS7922 }
+:if ([:len [/ip/route/find dst-address=76.17.179.187/32 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=76.17.179.187/32 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=AS7922 }
 :if ([:len [/ip/route/find dst-address=76.17.179.188/30 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=76.17.179.188/30 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=AS7922 }
 :if ([:len [/ip/route/find dst-address=76.17.179.192/26 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=76.17.179.192/26 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=AS7922 }
 :if ([:len [/ip/route/find dst-address=76.17.180.0/22 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=76.17.180.0/22 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=AS7922 }
@@ -96,9 +102,3 @@
 :if ([:len [/ip/route/find dst-address=76.21.16.192/26 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=76.21.16.192/26 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=AS7922 }
 :if ([:len [/ip/route/find dst-address=76.21.160.0/19 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=76.21.160.0/19 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=AS7922 }
 :if ([:len [/ip/route/find dst-address=76.21.17.0/24 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=76.21.17.0/24 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=AS7922 }
-:if ([:len [/ip/route/find dst-address=76.21.18.0/23 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=76.21.18.0/23 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=AS7922 }
-:if ([:len [/ip/route/find dst-address=76.21.192.0/18 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=76.21.192.0/18 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=AS7922 }
-:if ([:len [/ip/route/find dst-address=76.21.20.0/27 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=76.21.20.0/27 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=AS7922 }
-:if ([:len [/ip/route/find dst-address=76.21.20.128/25 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=76.21.20.128/25 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=AS7922 }
-:if ([:len [/ip/route/find dst-address=76.21.20.32/32 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=76.21.20.32/32 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=AS7922 }
-:if ([:len [/ip/route/find dst-address=76.21.20.34/31 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=76.21.20.34/31 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=AS7922 }

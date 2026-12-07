@@ -2,6 +2,9 @@
 :global RouteTab
 :global GateWay
 /ip route
+:if ([:len [/ip/route/find dst-address=23.48.152.6 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=23.48.152.6 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=naukri.com }
+:if ([:len [/ip/route/find dst-address=23.48.153.77 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=23.48.153.77 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=naukri.com }
+:if ([:len [/ip/route/find dst-address=23.48.205.149 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=23.48.205.149 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=naukri.com }
 :if ([:len [/ip/route/find dst-address=23.48.214.133 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=23.48.214.133 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=naukri.com }
 :if ([:len [/ip/route/find dst-address=23.48.214.147 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=23.48.214.147 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=naukri.com }
 :if ([:len [/ip/route/find dst-address=23.48.23.136 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=23.48.23.136 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=naukri.com }
@@ -99,6 +102,3 @@
 :if ([:len [/ip/route/find dst-address=23.53.40.235 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=23.53.40.235 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=naukri.com }
 :if ([:len [/ip/route/find dst-address=23.53.40.43 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=23.53.40.43 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=naukri.com }
 :if ([:len [/ip/route/find dst-address=23.53.40.8 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=23.53.40.8 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=naukri.com }
-:if ([:len [/ip/route/find dst-address=23.53.41.80 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=23.53.41.80 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=naukri.com }
-:if ([:len [/ip/route/find dst-address=23.53.41.82 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=23.53.41.82 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=naukri.com }
-:if ([:len [/ip/route/find dst-address=23.53.41.91 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=23.53.41.91 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=naukri.com }

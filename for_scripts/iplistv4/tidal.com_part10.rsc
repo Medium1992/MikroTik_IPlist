@@ -1,5 +1,12 @@
 :global AddressList
 /ip firewall address-list
+:if ([:len [find where list=$AddressList and address=18.239.18.117]] = 0) do={ add list=$AddressList comment=tidal.com address=18.239.18.117 }
+:if ([:len [find where list=$AddressList and address=18.239.18.124]] = 0) do={ add list=$AddressList comment=tidal.com address=18.239.18.124 }
+:if ([:len [find where list=$AddressList and address=18.239.18.15]] = 0) do={ add list=$AddressList comment=tidal.com address=18.239.18.15 }
+:if ([:len [find where list=$AddressList and address=18.239.18.46]] = 0) do={ add list=$AddressList comment=tidal.com address=18.239.18.46 }
+:if ([:len [find where list=$AddressList and address=18.239.18.59]] = 0) do={ add list=$AddressList comment=tidal.com address=18.239.18.59 }
+:if ([:len [find where list=$AddressList and address=18.239.18.77]] = 0) do={ add list=$AddressList comment=tidal.com address=18.239.18.77 }
+:if ([:len [find where list=$AddressList and address=18.239.18.83]] = 0) do={ add list=$AddressList comment=tidal.com address=18.239.18.83 }
 :if ([:len [find where list=$AddressList and address=18.239.18.86]] = 0) do={ add list=$AddressList comment=tidal.com address=18.239.18.86 }
 :if ([:len [find where list=$AddressList and address=18.239.18.88]] = 0) do={ add list=$AddressList comment=tidal.com address=18.239.18.88 }
 :if ([:len [find where list=$AddressList and address=18.239.18.92]] = 0) do={ add list=$AddressList comment=tidal.com address=18.239.18.92 }
@@ -173,10 +180,3 @@
 :if ([:len [find where list=$AddressList and address=18.244.87.42]] = 0) do={ add list=$AddressList comment=tidal.com address=18.244.87.42 }
 :if ([:len [find where list=$AddressList and address=18.244.87.44]] = 0) do={ add list=$AddressList comment=tidal.com address=18.244.87.44 }
 :if ([:len [find where list=$AddressList and address=18.244.87.48]] = 0) do={ add list=$AddressList comment=tidal.com address=18.244.87.48 }
-:if ([:len [find where list=$AddressList and address=18.244.87.57]] = 0) do={ add list=$AddressList comment=tidal.com address=18.244.87.57 }
-:if ([:len [find where list=$AddressList and address=18.244.87.66]] = 0) do={ add list=$AddressList comment=tidal.com address=18.244.87.66 }
-:if ([:len [find where list=$AddressList and address=18.244.87.67]] = 0) do={ add list=$AddressList comment=tidal.com address=18.244.87.67 }
-:if ([:len [find where list=$AddressList and address=18.244.87.68]] = 0) do={ add list=$AddressList comment=tidal.com address=18.244.87.68 }
-:if ([:len [find where list=$AddressList and address=18.244.87.70]] = 0) do={ add list=$AddressList comment=tidal.com address=18.244.87.70 }
-:if ([:len [find where list=$AddressList and address=18.244.87.73]] = 0) do={ add list=$AddressList comment=tidal.com address=18.244.87.73 }
-:if ([:len [find where list=$AddressList and address=18.244.87.74]] = 0) do={ add list=$AddressList comment=tidal.com address=18.244.87.74 }

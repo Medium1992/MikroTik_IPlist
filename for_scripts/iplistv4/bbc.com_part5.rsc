@@ -1,5 +1,9 @@
 :global AddressList
 /ip firewall address-list
+:if ([:len [find where list=$AddressList and address=18.164.57.157]] = 0) do={ add list=$AddressList comment=bbc.com address=18.164.57.157 }
+:if ([:len [find where list=$AddressList and address=18.164.68.28]] = 0) do={ add list=$AddressList comment=bbc.com address=18.164.68.28 }
+:if ([:len [find where list=$AddressList and address=18.164.68.3]] = 0) do={ add list=$AddressList comment=bbc.com address=18.164.68.3 }
+:if ([:len [find where list=$AddressList and address=18.164.68.63]] = 0) do={ add list=$AddressList comment=bbc.com address=18.164.68.63 }
 :if ([:len [find where list=$AddressList and address=18.164.68.69]] = 0) do={ add list=$AddressList comment=bbc.com address=18.164.68.69 }
 :if ([:len [find where list=$AddressList and address=18.165.122.10]] = 0) do={ add list=$AddressList comment=bbc.com address=18.165.122.10 }
 :if ([:len [find where list=$AddressList and address=18.165.122.109]] = 0) do={ add list=$AddressList comment=bbc.com address=18.165.122.109 }
@@ -176,7 +180,3 @@
 :if ([:len [find where list=$AddressList and address=18.202.145.173]] = 0) do={ add list=$AddressList comment=bbc.com address=18.202.145.173 }
 :if ([:len [find where list=$AddressList and address=18.202.146.245]] = 0) do={ add list=$AddressList comment=bbc.com address=18.202.146.245 }
 :if ([:len [find where list=$AddressList and address=18.202.154.79]] = 0) do={ add list=$AddressList comment=bbc.com address=18.202.154.79 }
-:if ([:len [find where list=$AddressList and address=18.202.156.245]] = 0) do={ add list=$AddressList comment=bbc.com address=18.202.156.245 }
-:if ([:len [find where list=$AddressList and address=18.202.181.50]] = 0) do={ add list=$AddressList comment=bbc.com address=18.202.181.50 }
-:if ([:len [find where list=$AddressList and address=18.202.199.178]] = 0) do={ add list=$AddressList comment=bbc.com address=18.202.199.178 }
-:if ([:len [find where list=$AddressList and address=18.202.45.228]] = 0) do={ add list=$AddressList comment=bbc.com address=18.202.45.228 }

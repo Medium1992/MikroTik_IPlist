@@ -1,5 +1,9 @@
 :global AddressList
 /ip firewall address-list
+:if ([:len [find where list=$AddressList and address=88.221.83.185]] = 0) do={ add list=$AddressList comment=currenttime.tv address=88.221.83.185 }
+:if ([:len [find where list=$AddressList and address=88.221.83.200]] = 0) do={ add list=$AddressList comment=currenttime.tv address=88.221.83.200 }
+:if ([:len [find where list=$AddressList and address=88.221.83.208]] = 0) do={ add list=$AddressList comment=currenttime.tv address=88.221.83.208 }
+:if ([:len [find where list=$AddressList and address=88.221.83.226]] = 0) do={ add list=$AddressList comment=currenttime.tv address=88.221.83.226 }
 :if ([:len [find where list=$AddressList and address=88.221.83.234]] = 0) do={ add list=$AddressList comment=currenttime.tv address=88.221.83.234 }
 :if ([:len [find where list=$AddressList and address=88.221.87.105]] = 0) do={ add list=$AddressList comment=currenttime.tv address=88.221.87.105 }
 :if ([:len [find where list=$AddressList and address=88.221.87.216]] = 0) do={ add list=$AddressList comment=currenttime.tv address=88.221.87.216 }
@@ -176,7 +180,3 @@
 :if ([:len [find where list=$AddressList and address=92.123.26.48]] = 0) do={ add list=$AddressList comment=currenttime.tv address=92.123.26.48 }
 :if ([:len [find where list=$AddressList and address=92.123.26.89]] = 0) do={ add list=$AddressList comment=currenttime.tv address=92.123.26.89 }
 :if ([:len [find where list=$AddressList and address=92.123.26.9]] = 0) do={ add list=$AddressList comment=currenttime.tv address=92.123.26.9 }
-:if ([:len [find where list=$AddressList and address=92.123.27.106]] = 0) do={ add list=$AddressList comment=currenttime.tv address=92.123.27.106 }
-:if ([:len [find where list=$AddressList and address=92.123.27.25]] = 0) do={ add list=$AddressList comment=currenttime.tv address=92.123.27.25 }
-:if ([:len [find where list=$AddressList and address=92.123.27.90]] = 0) do={ add list=$AddressList comment=currenttime.tv address=92.123.27.90 }
-:if ([:len [find where list=$AddressList and address=92.123.27.99]] = 0) do={ add list=$AddressList comment=currenttime.tv address=92.123.27.99 }

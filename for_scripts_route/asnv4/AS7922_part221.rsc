@@ -2,6 +2,12 @@
 :global RouteTab
 :global GateWay
 /ip route
+:if ([:len [/ip/route/find dst-address=76.21.18.0/23 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=76.21.18.0/23 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=AS7922 }
+:if ([:len [/ip/route/find dst-address=76.21.192.0/18 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=76.21.192.0/18 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=AS7922 }
+:if ([:len [/ip/route/find dst-address=76.21.20.0/27 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=76.21.20.0/27 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=AS7922 }
+:if ([:len [/ip/route/find dst-address=76.21.20.128/25 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=76.21.20.128/25 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=AS7922 }
+:if ([:len [/ip/route/find dst-address=76.21.20.32/32 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=76.21.20.32/32 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=AS7922 }
+:if ([:len [/ip/route/find dst-address=76.21.20.34/31 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=76.21.20.34/31 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=AS7922 }
 :if ([:len [/ip/route/find dst-address=76.21.20.36/30 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=76.21.20.36/30 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=AS7922 }
 :if ([:len [/ip/route/find dst-address=76.21.20.40/29 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=76.21.20.40/29 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=AS7922 }
 :if ([:len [/ip/route/find dst-address=76.21.20.48/28 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=76.21.20.48/28 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=AS7922 }
@@ -96,9 +102,3 @@
 :if ([:len [/ip/route/find dst-address=76.24.128.0/19 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=76.24.128.0/19 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=AS7922 }
 :if ([:len [/ip/route/find dst-address=76.24.16.0/23 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=76.24.16.0/23 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=AS7922 }
 :if ([:len [/ip/route/find dst-address=76.24.160.0/20 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=76.24.160.0/20 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=AS7922 }
-:if ([:len [/ip/route/find dst-address=76.24.176.0/21 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=76.24.176.0/21 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=AS7922 }
-:if ([:len [/ip/route/find dst-address=76.24.18.0/25 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=76.24.18.0/25 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=AS7922 }
-:if ([:len [/ip/route/find dst-address=76.24.18.128/26 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=76.24.18.128/26 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=AS7922 }
-:if ([:len [/ip/route/find dst-address=76.24.18.192/27 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=76.24.18.192/27 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=AS7922 }
-:if ([:len [/ip/route/find dst-address=76.24.18.224/29 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=76.24.18.224/29 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=AS7922 }
-:if ([:len [/ip/route/find dst-address=76.24.18.233/32 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=76.24.18.233/32 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=AS7922 }

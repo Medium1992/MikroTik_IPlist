@@ -1,5 +1,16 @@
 :global AddressList
 /ip firewall address-list
+:if ([:len [find where list=$AddressList and address=52.92.234.130]] = 0) do={ add list=$AddressList comment=notion.so address=52.92.234.130 }
+:if ([:len [find where list=$AddressList and address=52.92.234.138]] = 0) do={ add list=$AddressList comment=notion.so address=52.92.234.138 }
+:if ([:len [find where list=$AddressList and address=52.92.234.146]] = 0) do={ add list=$AddressList comment=notion.so address=52.92.234.146 }
+:if ([:len [find where list=$AddressList and address=52.92.234.154]] = 0) do={ add list=$AddressList comment=notion.so address=52.92.234.154 }
+:if ([:len [find where list=$AddressList and address=52.92.234.162]] = 0) do={ add list=$AddressList comment=notion.so address=52.92.234.162 }
+:if ([:len [find where list=$AddressList and address=52.92.234.170]] = 0) do={ add list=$AddressList comment=notion.so address=52.92.234.170 }
+:if ([:len [find where list=$AddressList and address=52.92.234.178]] = 0) do={ add list=$AddressList comment=notion.so address=52.92.234.178 }
+:if ([:len [find where list=$AddressList and address=52.92.234.18]] = 0) do={ add list=$AddressList comment=notion.so address=52.92.234.18 }
+:if ([:len [find where list=$AddressList and address=52.92.234.186]] = 0) do={ add list=$AddressList comment=notion.so address=52.92.234.186 }
+:if ([:len [find where list=$AddressList and address=52.92.234.194]] = 0) do={ add list=$AddressList comment=notion.so address=52.92.234.194 }
+:if ([:len [find where list=$AddressList and address=52.92.234.2]] = 0) do={ add list=$AddressList comment=notion.so address=52.92.234.2 }
 :if ([:len [find where list=$AddressList and address=52.92.234.202]] = 0) do={ add list=$AddressList comment=notion.so address=52.92.234.202 }
 :if ([:len [find where list=$AddressList and address=52.92.234.210]] = 0) do={ add list=$AddressList comment=notion.so address=52.92.234.210 }
 :if ([:len [find where list=$AddressList and address=52.92.234.218]] = 0) do={ add list=$AddressList comment=notion.so address=52.92.234.218 }
@@ -169,14 +180,3 @@
 :if ([:len [find where list=$AddressList and address=52.92.239.98]] = 0) do={ add list=$AddressList comment=notion.so address=52.92.239.98 }
 :if ([:len [find where list=$AddressList and address=52.92.240.10]] = 0) do={ add list=$AddressList comment=notion.so address=52.92.240.10 }
 :if ([:len [find where list=$AddressList and address=52.92.240.106]] = 0) do={ add list=$AddressList comment=notion.so address=52.92.240.106 }
-:if ([:len [find where list=$AddressList and address=52.92.240.114]] = 0) do={ add list=$AddressList comment=notion.so address=52.92.240.114 }
-:if ([:len [find where list=$AddressList and address=52.92.240.122]] = 0) do={ add list=$AddressList comment=notion.so address=52.92.240.122 }
-:if ([:len [find where list=$AddressList and address=52.92.240.130]] = 0) do={ add list=$AddressList comment=notion.so address=52.92.240.130 }
-:if ([:len [find where list=$AddressList and address=52.92.240.138]] = 0) do={ add list=$AddressList comment=notion.so address=52.92.240.138 }
-:if ([:len [find where list=$AddressList and address=52.92.240.146]] = 0) do={ add list=$AddressList comment=notion.so address=52.92.240.146 }
-:if ([:len [find where list=$AddressList and address=52.92.240.154]] = 0) do={ add list=$AddressList comment=notion.so address=52.92.240.154 }
-:if ([:len [find where list=$AddressList and address=52.92.240.162]] = 0) do={ add list=$AddressList comment=notion.so address=52.92.240.162 }
-:if ([:len [find where list=$AddressList and address=52.92.240.170]] = 0) do={ add list=$AddressList comment=notion.so address=52.92.240.170 }
-:if ([:len [find where list=$AddressList and address=52.92.240.178]] = 0) do={ add list=$AddressList comment=notion.so address=52.92.240.178 }
-:if ([:len [find where list=$AddressList and address=52.92.240.18]] = 0) do={ add list=$AddressList comment=notion.so address=52.92.240.18 }
-:if ([:len [find where list=$AddressList and address=52.92.240.186]] = 0) do={ add list=$AddressList comment=notion.so address=52.92.240.186 }

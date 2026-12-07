@@ -1,5 +1,10 @@
 :global AddressList
 /ip firewall address-list
+:if ([:len [find where list=$AddressList and address=108.157.214.74]] = 0) do={ add list=$AddressList comment=claude.ai address=108.157.214.74 }
+:if ([:len [find where list=$AddressList and address=108.157.214.81]] = 0) do={ add list=$AddressList comment=claude.ai address=108.157.214.81 }
+:if ([:len [find where list=$AddressList and address=108.157.214.85]] = 0) do={ add list=$AddressList comment=claude.ai address=108.157.214.85 }
+:if ([:len [find where list=$AddressList and address=108.157.214.87]] = 0) do={ add list=$AddressList comment=claude.ai address=108.157.214.87 }
+:if ([:len [find where list=$AddressList and address=108.157.214.88]] = 0) do={ add list=$AddressList comment=claude.ai address=108.157.214.88 }
 :if ([:len [find where list=$AddressList and address=108.157.214.9]] = 0) do={ add list=$AddressList comment=claude.ai address=108.157.214.9 }
 :if ([:len [find where list=$AddressList and address=108.157.229.104]] = 0) do={ add list=$AddressList comment=claude.ai address=108.157.229.104 }
 :if ([:len [find where list=$AddressList and address=108.157.229.105]] = 0) do={ add list=$AddressList comment=claude.ai address=108.157.229.105 }
@@ -175,8 +180,3 @@
 :if ([:len [find where list=$AddressList and address=13.225.196.120]] = 0) do={ add list=$AddressList comment=claude.ai address=13.225.196.120 }
 :if ([:len [find where list=$AddressList and address=13.225.196.18]] = 0) do={ add list=$AddressList comment=claude.ai address=13.225.196.18 }
 :if ([:len [find where list=$AddressList and address=13.225.196.19]] = 0) do={ add list=$AddressList comment=claude.ai address=13.225.196.19 }
-:if ([:len [find where list=$AddressList and address=13.225.196.28]] = 0) do={ add list=$AddressList comment=claude.ai address=13.225.196.28 }
-:if ([:len [find where list=$AddressList and address=13.225.196.29]] = 0) do={ add list=$AddressList comment=claude.ai address=13.225.196.29 }
-:if ([:len [find where list=$AddressList and address=13.225.196.39]] = 0) do={ add list=$AddressList comment=claude.ai address=13.225.196.39 }
-:if ([:len [find where list=$AddressList and address=13.225.196.4]] = 0) do={ add list=$AddressList comment=claude.ai address=13.225.196.4 }
-:if ([:len [find where list=$AddressList and address=13.225.196.64]] = 0) do={ add list=$AddressList comment=claude.ai address=13.225.196.64 }

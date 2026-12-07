@@ -80,6 +80,14 @@
 :if ([:len [find where list=$AddressList and address=142.251.39.138]] = 0) do={ add list=$AddressList comment=aistudio.google.com address=142.251.39.138 }
 :if ([:len [find where list=$AddressList and address=142.251.39.42]] = 0) do={ add list=$AddressList comment=aistudio.google.com address=142.251.39.42 }
 :if ([:len [find where list=$AddressList and address=142.251.39.74]] = 0) do={ add list=$AddressList comment=aistudio.google.com address=142.251.39.74 }
+:if ([:len [find where list=$AddressList and address=172.217.112.4]] = 0) do={ add list=$AddressList comment=aistudio.google.com address=172.217.112.4 }
+:if ([:len [find where list=$AddressList and address=172.217.113.4]] = 0) do={ add list=$AddressList comment=aistudio.google.com address=172.217.113.4 }
+:if ([:len [find where list=$AddressList and address=172.217.114.4]] = 0) do={ add list=$AddressList comment=aistudio.google.com address=172.217.114.4 }
+:if ([:len [find where list=$AddressList and address=172.217.115.4]] = 0) do={ add list=$AddressList comment=aistudio.google.com address=172.217.115.4 }
+:if ([:len [find where list=$AddressList and address=172.217.116.4]] = 0) do={ add list=$AddressList comment=aistudio.google.com address=172.217.116.4 }
+:if ([:len [find where list=$AddressList and address=172.217.117.4]] = 0) do={ add list=$AddressList comment=aistudio.google.com address=172.217.117.4 }
+:if ([:len [find where list=$AddressList and address=172.217.118.4]] = 0) do={ add list=$AddressList comment=aistudio.google.com address=172.217.118.4 }
+:if ([:len [find where list=$AddressList and address=172.217.119.4]] = 0) do={ add list=$AddressList comment=aistudio.google.com address=172.217.119.4 }
 :if ([:len [find where list=$AddressList and address=172.217.16.138]] = 0) do={ add list=$AddressList comment=aistudio.google.com address=172.217.16.138 }
 :if ([:len [find where list=$AddressList and address=172.217.16.170]] = 0) do={ add list=$AddressList comment=aistudio.google.com address=172.217.16.170 }
 :if ([:len [find where list=$AddressList and address=172.217.16.234]] = 0) do={ add list=$AddressList comment=aistudio.google.com address=172.217.16.234 }
@@ -172,11 +180,3 @@
 :if ([:len [find where list=$AddressList and address=216.58.207.106]] = 0) do={ add list=$AddressList comment=aistudio.google.com address=216.58.207.106 }
 :if ([:len [find where list=$AddressList and address=216.58.207.202]] = 0) do={ add list=$AddressList comment=aistudio.google.com address=216.58.207.202 }
 :if ([:len [find where list=$AddressList and address=216.58.207.234]] = 0) do={ add list=$AddressList comment=aistudio.google.com address=216.58.207.234 }
-:if ([:len [find where list=$AddressList and address=216.58.207.42]] = 0) do={ add list=$AddressList comment=aistudio.google.com address=216.58.207.42 }
-:if ([:len [find where list=$AddressList and address=216.58.211.10]] = 0) do={ add list=$AddressList comment=aistudio.google.com address=216.58.211.10 }
-:if ([:len [find where list=$AddressList and address=216.58.212.10]] = 0) do={ add list=$AddressList comment=aistudio.google.com address=216.58.212.10 }
-:if ([:len [find where list=$AddressList and address=216.58.212.42]] = 0) do={ add list=$AddressList comment=aistudio.google.com address=216.58.212.42 }
-:if ([:len [find where list=$AddressList and address=216.58.213.106]] = 0) do={ add list=$AddressList comment=aistudio.google.com address=216.58.213.106 }
-:if ([:len [find where list=$AddressList and address=216.58.214.138]] = 0) do={ add list=$AddressList comment=aistudio.google.com address=216.58.214.138 }
-:if ([:len [find where list=$AddressList and address=64.233.161.95]] = 0) do={ add list=$AddressList comment=aistudio.google.com address=64.233.161.95 }
-:if ([:len [find where list=$AddressList and address=64.233.162.95]] = 0) do={ add list=$AddressList comment=aistudio.google.com address=64.233.162.95 }

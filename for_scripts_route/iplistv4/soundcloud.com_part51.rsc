@@ -2,6 +2,14 @@
 :global RouteTab
 :global GateWay
 /ip route
+:if ([:len [/ip/route/find dst-address=52.222.177.114 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=52.222.177.114 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=soundcloud.com }
+:if ([:len [/ip/route/find dst-address=52.222.177.122 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=52.222.177.122 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=soundcloud.com }
+:if ([:len [/ip/route/find dst-address=52.222.177.16 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=52.222.177.16 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=soundcloud.com }
+:if ([:len [/ip/route/find dst-address=52.222.177.26 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=52.222.177.26 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=soundcloud.com }
+:if ([:len [/ip/route/find dst-address=52.222.177.54 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=52.222.177.54 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=soundcloud.com }
+:if ([:len [/ip/route/find dst-address=52.222.177.79 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=52.222.177.79 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=soundcloud.com }
+:if ([:len [/ip/route/find dst-address=52.222.177.95 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=52.222.177.95 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=soundcloud.com }
+:if ([:len [/ip/route/find dst-address=52.222.177.96 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=52.222.177.96 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=soundcloud.com }
 :if ([:len [/ip/route/find dst-address=52.222.191.117 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=52.222.191.117 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=soundcloud.com }
 :if ([:len [/ip/route/find dst-address=52.222.191.118 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=52.222.191.118 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=soundcloud.com }
 :if ([:len [/ip/route/find dst-address=52.222.191.127 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=52.222.191.127 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=soundcloud.com }
@@ -94,11 +102,3 @@
 :if ([:len [/ip/route/find dst-address=52.84.143.36 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=52.84.143.36 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=soundcloud.com }
 :if ([:len [/ip/route/find dst-address=52.84.143.39 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=52.84.143.39 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=soundcloud.com }
 :if ([:len [/ip/route/find dst-address=52.84.143.40 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=52.84.143.40 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=soundcloud.com }
-:if ([:len [/ip/route/find dst-address=52.84.143.68 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=52.84.143.68 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=soundcloud.com }
-:if ([:len [/ip/route/find dst-address=52.84.143.70 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=52.84.143.70 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=soundcloud.com }
-:if ([:len [/ip/route/find dst-address=52.84.143.79 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=52.84.143.79 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=soundcloud.com }
-:if ([:len [/ip/route/find dst-address=52.84.143.94 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=52.84.143.94 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=soundcloud.com }
-:if ([:len [/ip/route/find dst-address=52.84.143.96 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=52.84.143.96 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=soundcloud.com }
-:if ([:len [/ip/route/find dst-address=52.84.150.35 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=52.84.150.35 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=soundcloud.com }
-:if ([:len [/ip/route/find dst-address=52.84.150.39 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=52.84.150.39 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=soundcloud.com }
-:if ([:len [/ip/route/find dst-address=52.84.150.52 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=52.84.150.52 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=soundcloud.com }

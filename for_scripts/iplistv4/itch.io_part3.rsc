@@ -1,5 +1,6 @@
 :global AddressList
 /ip firewall address-list
+:if ([:len [find where list=$AddressList and address=2.16.10.114]] = 0) do={ add list=$AddressList comment=itch.io address=2.16.10.114 }
 :if ([:len [find where list=$AddressList and address=2.16.10.118]] = 0) do={ add list=$AddressList comment=itch.io address=2.16.10.118 }
 :if ([:len [find where list=$AddressList and address=2.16.10.119]] = 0) do={ add list=$AddressList comment=itch.io address=2.16.10.119 }
 :if ([:len [find where list=$AddressList and address=2.16.10.120]] = 0) do={ add list=$AddressList comment=itch.io address=2.16.10.120 }
@@ -179,4 +180,3 @@
 :if ([:len [find where list=$AddressList and address=2.16.168.217]] = 0) do={ add list=$AddressList comment=itch.io address=2.16.168.217 }
 :if ([:len [find where list=$AddressList and address=2.16.168.218]] = 0) do={ add list=$AddressList comment=itch.io address=2.16.168.218 }
 :if ([:len [find where list=$AddressList and address=2.16.168.220]] = 0) do={ add list=$AddressList comment=itch.io address=2.16.168.220 }
-:if ([:len [find where list=$AddressList and address=2.16.168.221]] = 0) do={ add list=$AddressList comment=itch.io address=2.16.168.221 }

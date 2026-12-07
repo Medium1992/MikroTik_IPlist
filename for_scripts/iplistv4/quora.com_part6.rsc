@@ -1,5 +1,9 @@
 :global AddressList
 /ip firewall address-list
+:if ([:len [find where list=$AddressList and address=44.196.44.54]] = 0) do={ add list=$AddressList comment=quora.com address=44.196.44.54 }
+:if ([:len [find where list=$AddressList and address=44.197.124.164]] = 0) do={ add list=$AddressList comment=quora.com address=44.197.124.164 }
+:if ([:len [find where list=$AddressList and address=44.197.128.113]] = 0) do={ add list=$AddressList comment=quora.com address=44.197.128.113 }
+:if ([:len [find where list=$AddressList and address=44.198.144.81]] = 0) do={ add list=$AddressList comment=quora.com address=44.198.144.81 }
 :if ([:len [find where list=$AddressList and address=44.198.194.98]] = 0) do={ add list=$AddressList comment=quora.com address=44.198.194.98 }
 :if ([:len [find where list=$AddressList and address=44.198.20.141]] = 0) do={ add list=$AddressList comment=quora.com address=44.198.20.141 }
 :if ([:len [find where list=$AddressList and address=44.198.217.61]] = 0) do={ add list=$AddressList comment=quora.com address=44.198.217.61 }
@@ -176,7 +180,3 @@
 :if ([:len [find where list=$AddressList and address=52.204.52.208]] = 0) do={ add list=$AddressList comment=quora.com address=52.204.52.208 }
 :if ([:len [find where list=$AddressList and address=52.204.81.123]] = 0) do={ add list=$AddressList comment=quora.com address=52.204.81.123 }
 :if ([:len [find where list=$AddressList and address=52.205.151.33]] = 0) do={ add list=$AddressList comment=quora.com address=52.205.151.33 }
-:if ([:len [find where list=$AddressList and address=52.205.165.157]] = 0) do={ add list=$AddressList comment=quora.com address=52.205.165.157 }
-:if ([:len [find where list=$AddressList and address=52.205.230.123]] = 0) do={ add list=$AddressList comment=quora.com address=52.205.230.123 }
-:if ([:len [find where list=$AddressList and address=52.205.5.76]] = 0) do={ add list=$AddressList comment=quora.com address=52.205.5.76 }
-:if ([:len [find where list=$AddressList and address=52.205.50.57]] = 0) do={ add list=$AddressList comment=quora.com address=52.205.50.57 }

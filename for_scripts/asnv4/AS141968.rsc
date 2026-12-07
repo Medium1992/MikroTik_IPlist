@@ -15,6 +15,7 @@
 :if ([:len [find where list=$AddressList and address=151.244.239.0/24]] = 0) do={ add list=$AddressList comment=AS141968 address=151.244.239.0/24 }
 :if ([:len [find where list=$AddressList and address=151.245.85.0/24]] = 0) do={ add list=$AddressList comment=AS141968 address=151.245.85.0/24 }
 :if ([:len [find where list=$AddressList and address=162.4.17.0/24]] = 0) do={ add list=$AddressList comment=AS141968 address=162.4.17.0/24 }
+:if ([:len [find where list=$AddressList and address=164.37.217.0/24]] = 0) do={ add list=$AddressList comment=AS141968 address=164.37.217.0/24 }
 :if ([:len [find where list=$AddressList and address=178.248.73.0/24]] = 0) do={ add list=$AddressList comment=AS141968 address=178.248.73.0/24 }
 :if ([:len [find where list=$AddressList and address=185.205.222.0/24]] = 0) do={ add list=$AddressList comment=AS141968 address=185.205.222.0/24 }
 :if ([:len [find where list=$AddressList and address=191.222.32.0/22]] = 0) do={ add list=$AddressList comment=AS141968 address=191.222.32.0/22 }
@@ -28,6 +29,7 @@
 :if ([:len [find where list=$AddressList and address=45.149.187.0/24]] = 0) do={ add list=$AddressList comment=AS141968 address=45.149.187.0/24 }
 :if ([:len [find where list=$AddressList and address=45.158.126.0/24]] = 0) do={ add list=$AddressList comment=AS141968 address=45.158.126.0/24 }
 :if ([:len [find where list=$AddressList and address=45.66.153.0/24]] = 0) do={ add list=$AddressList comment=AS141968 address=45.66.153.0/24 }
+:if ([:len [find where list=$AddressList and address=79.182.32.0/24]] = 0) do={ add list=$AddressList comment=AS141968 address=79.182.32.0/24 }
 :if ([:len [find where list=$AddressList and address=82.153.126.0/24]] = 0) do={ add list=$AddressList comment=AS141968 address=82.153.126.0/24 }
 :if ([:len [find where list=$AddressList and address=82.153.226.0/24]] = 0) do={ add list=$AddressList comment=AS141968 address=82.153.226.0/24 }
 :if ([:len [find where list=$AddressList and address=82.25.62.0/24]] = 0) do={ add list=$AddressList comment=AS141968 address=82.25.62.0/24 }

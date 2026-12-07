@@ -1,5 +1,7 @@
 :global AddressList
 /ip firewall address-list
+:if ([:len [find where list=$AddressList and address=2.18.79.79]] = 0) do={ add list=$AddressList comment=linkedin.com address=2.18.79.79 }
+:if ([:len [find where list=$AddressList and address=2.18.79.80]] = 0) do={ add list=$AddressList comment=linkedin.com address=2.18.79.80 }
 :if ([:len [find where list=$AddressList and address=2.18.79.81]] = 0) do={ add list=$AddressList comment=linkedin.com address=2.18.79.81 }
 :if ([:len [find where list=$AddressList and address=2.18.79.82]] = 0) do={ add list=$AddressList comment=linkedin.com address=2.18.79.82 }
 :if ([:len [find where list=$AddressList and address=2.18.79.83]] = 0) do={ add list=$AddressList comment=linkedin.com address=2.18.79.83 }
@@ -54,6 +56,7 @@
 :if ([:len [find where list=$AddressList and address=2.19.183.164]] = 0) do={ add list=$AddressList comment=linkedin.com address=2.19.183.164 }
 :if ([:len [find where list=$AddressList and address=2.19.183.177]] = 0) do={ add list=$AddressList comment=linkedin.com address=2.19.183.177 }
 :if ([:len [find where list=$AddressList and address=2.19.183.180]] = 0) do={ add list=$AddressList comment=linkedin.com address=2.19.183.180 }
+:if ([:len [find where list=$AddressList and address=2.19.183.181]] = 0) do={ add list=$AddressList comment=linkedin.com address=2.19.183.181 }
 :if ([:len [find where list=$AddressList and address=2.19.192.104]] = 0) do={ add list=$AddressList comment=linkedin.com address=2.19.192.104 }
 :if ([:len [find where list=$AddressList and address=2.19.192.18]] = 0) do={ add list=$AddressList comment=linkedin.com address=2.19.192.18 }
 :if ([:len [find where list=$AddressList and address=2.19.192.24]] = 0) do={ add list=$AddressList comment=linkedin.com address=2.19.192.24 }
@@ -177,6 +180,3 @@
 :if ([:len [find where list=$AddressList and address=2.21.20.141]] = 0) do={ add list=$AddressList comment=linkedin.com address=2.21.20.141 }
 :if ([:len [find where list=$AddressList and address=2.21.20.142]] = 0) do={ add list=$AddressList comment=linkedin.com address=2.21.20.142 }
 :if ([:len [find where list=$AddressList and address=2.21.20.143]] = 0) do={ add list=$AddressList comment=linkedin.com address=2.21.20.143 }
-:if ([:len [find where list=$AddressList and address=2.21.20.144]] = 0) do={ add list=$AddressList comment=linkedin.com address=2.21.20.144 }
-:if ([:len [find where list=$AddressList and address=2.21.20.145]] = 0) do={ add list=$AddressList comment=linkedin.com address=2.21.20.145 }
-:if ([:len [find where list=$AddressList and address=2.21.20.146]] = 0) do={ add list=$AddressList comment=linkedin.com address=2.21.20.146 }

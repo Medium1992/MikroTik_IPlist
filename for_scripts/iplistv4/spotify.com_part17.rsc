@@ -1,5 +1,14 @@
 :global AddressList
 /ip firewall address-list
+:if ([:len [find where list=$AddressList and address=23.220.255.67]] = 0) do={ add list=$AddressList comment=spotify.com address=23.220.255.67 }
+:if ([:len [find where list=$AddressList and address=23.220.255.7]] = 0) do={ add list=$AddressList comment=spotify.com address=23.220.255.7 }
+:if ([:len [find where list=$AddressList and address=23.220.255.8]] = 0) do={ add list=$AddressList comment=spotify.com address=23.220.255.8 }
+:if ([:len [find where list=$AddressList and address=23.220.255.9]] = 0) do={ add list=$AddressList comment=spotify.com address=23.220.255.9 }
+:if ([:len [find where list=$AddressList and address=23.220.72.142]] = 0) do={ add list=$AddressList comment=spotify.com address=23.220.72.142 }
+:if ([:len [find where list=$AddressList and address=23.220.72.149]] = 0) do={ add list=$AddressList comment=spotify.com address=23.220.72.149 }
+:if ([:len [find where list=$AddressList and address=23.220.72.211]] = 0) do={ add list=$AddressList comment=spotify.com address=23.220.72.211 }
+:if ([:len [find where list=$AddressList and address=23.220.72.215]] = 0) do={ add list=$AddressList comment=spotify.com address=23.220.72.215 }
+:if ([:len [find where list=$AddressList and address=23.221.212.140]] = 0) do={ add list=$AddressList comment=spotify.com address=23.221.212.140 }
 :if ([:len [find where list=$AddressList and address=23.221.212.148]] = 0) do={ add list=$AddressList comment=spotify.com address=23.221.212.148 }
 :if ([:len [find where list=$AddressList and address=23.221.212.152]] = 0) do={ add list=$AddressList comment=spotify.com address=23.221.212.152 }
 :if ([:len [find where list=$AddressList and address=23.221.66.131]] = 0) do={ add list=$AddressList comment=spotify.com address=23.221.66.131 }
@@ -171,12 +180,3 @@
 :if ([:len [find where list=$AddressList and address=23.35.105.177]] = 0) do={ add list=$AddressList comment=spotify.com address=23.35.105.177 }
 :if ([:len [find where list=$AddressList and address=23.35.105.178]] = 0) do={ add list=$AddressList comment=spotify.com address=23.35.105.178 }
 :if ([:len [find where list=$AddressList and address=23.35.105.179]] = 0) do={ add list=$AddressList comment=spotify.com address=23.35.105.179 }
-:if ([:len [find where list=$AddressList and address=23.35.105.18]] = 0) do={ add list=$AddressList comment=spotify.com address=23.35.105.18 }
-:if ([:len [find where list=$AddressList and address=23.35.105.184]] = 0) do={ add list=$AddressList comment=spotify.com address=23.35.105.184 }
-:if ([:len [find where list=$AddressList and address=23.35.105.185]] = 0) do={ add list=$AddressList comment=spotify.com address=23.35.105.185 }
-:if ([:len [find where list=$AddressList and address=23.35.105.186]] = 0) do={ add list=$AddressList comment=spotify.com address=23.35.105.186 }
-:if ([:len [find where list=$AddressList and address=23.35.105.187]] = 0) do={ add list=$AddressList comment=spotify.com address=23.35.105.187 }
-:if ([:len [find where list=$AddressList and address=23.35.105.192]] = 0) do={ add list=$AddressList comment=spotify.com address=23.35.105.192 }
-:if ([:len [find where list=$AddressList and address=23.35.105.193]] = 0) do={ add list=$AddressList comment=spotify.com address=23.35.105.193 }
-:if ([:len [find where list=$AddressList and address=23.35.105.194]] = 0) do={ add list=$AddressList comment=spotify.com address=23.35.105.194 }
-:if ([:len [find where list=$AddressList and address=23.35.105.195]] = 0) do={ add list=$AddressList comment=spotify.com address=23.35.105.195 }

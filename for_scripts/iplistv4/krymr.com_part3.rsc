@@ -1,5 +1,9 @@
 :global AddressList
 /ip firewall address-list
+:if ([:len [find where list=$AddressList and address=13.225.103.105]] = 0) do={ add list=$AddressList comment=krymr.com address=13.225.103.105 }
+:if ([:len [find where list=$AddressList and address=13.225.103.65]] = 0) do={ add list=$AddressList comment=krymr.com address=13.225.103.65 }
+:if ([:len [find where list=$AddressList and address=13.225.103.71]] = 0) do={ add list=$AddressList comment=krymr.com address=13.225.103.71 }
+:if ([:len [find where list=$AddressList and address=13.225.103.83]] = 0) do={ add list=$AddressList comment=krymr.com address=13.225.103.83 }
 :if ([:len [find where list=$AddressList and address=13.225.103.86]] = 0) do={ add list=$AddressList comment=krymr.com address=13.225.103.86 }
 :if ([:len [find where list=$AddressList and address=13.225.103.93]] = 0) do={ add list=$AddressList comment=krymr.com address=13.225.103.93 }
 :if ([:len [find where list=$AddressList and address=13.225.107.5]] = 0) do={ add list=$AddressList comment=krymr.com address=13.225.107.5 }
@@ -176,7 +180,3 @@
 :if ([:len [find where list=$AddressList and address=173.222.106.45]] = 0) do={ add list=$AddressList comment=krymr.com address=173.222.106.45 }
 :if ([:len [find where list=$AddressList and address=173.222.107.197]] = 0) do={ add list=$AddressList comment=krymr.com address=173.222.107.197 }
 :if ([:len [find where list=$AddressList and address=173.222.107.207]] = 0) do={ add list=$AddressList comment=krymr.com address=173.222.107.207 }
-:if ([:len [find where list=$AddressList and address=173.222.108.104]] = 0) do={ add list=$AddressList comment=krymr.com address=173.222.108.104 }
-:if ([:len [find where list=$AddressList and address=173.222.108.106]] = 0) do={ add list=$AddressList comment=krymr.com address=173.222.108.106 }
-:if ([:len [find where list=$AddressList and address=173.222.108.122]] = 0) do={ add list=$AddressList comment=krymr.com address=173.222.108.122 }
-:if ([:len [find where list=$AddressList and address=173.222.108.34]] = 0) do={ add list=$AddressList comment=krymr.com address=173.222.108.34 }

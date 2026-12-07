@@ -2,6 +2,8 @@
 :global RouteTab
 :global GateWay
 /ip route
+:if ([:len [/ip/route/find dst-address=99.84.237.30 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=99.84.237.30 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=make.com }
+:if ([:len [/ip/route/find dst-address=99.84.237.39 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=99.84.237.39 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=make.com }
 :if ([:len [/ip/route/find dst-address=99.84.237.9 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=99.84.237.9 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=make.com }
 :if ([:len [/ip/route/find dst-address=99.84.9.112 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=99.84.9.112 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=make.com }
 :if ([:len [/ip/route/find dst-address=99.84.9.129 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=99.84.9.129 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=make.com }

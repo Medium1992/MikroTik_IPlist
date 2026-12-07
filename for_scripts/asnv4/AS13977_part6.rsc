@@ -1,5 +1,16 @@
 :global AddressList
 /ip firewall address-list
+:if ([:len [find where list=$AddressList and address=71.254.2.96/28]] = 0) do={ add list=$AddressList comment=AS13977 address=71.254.2.96/28 }
+:if ([:len [find where list=$AddressList and address=71.254.3.0/24]] = 0) do={ add list=$AddressList comment=AS13977 address=71.254.3.0/24 }
+:if ([:len [find where list=$AddressList and address=71.254.4.0/22]] = 0) do={ add list=$AddressList comment=AS13977 address=71.254.4.0/22 }
+:if ([:len [find where list=$AddressList and address=71.254.8.0/21]] = 0) do={ add list=$AddressList comment=AS13977 address=71.254.8.0/21 }
+:if ([:len [find where list=$AddressList and address=71.254.96.0/20]] = 0) do={ add list=$AddressList comment=AS13977 address=71.254.96.0/20 }
+:if ([:len [find where list=$AddressList and address=71.255.112.0/24]] = 0) do={ add list=$AddressList comment=AS13977 address=71.255.112.0/24 }
+:if ([:len [find where list=$AddressList and address=71.255.118.0/23]] = 0) do={ add list=$AddressList comment=AS13977 address=71.255.118.0/23 }
+:if ([:len [find where list=$AddressList and address=71.255.128.0/19]] = 0) do={ add list=$AddressList comment=AS13977 address=71.255.128.0/19 }
+:if ([:len [find where list=$AddressList and address=72.14.76.0/24]] = 0) do={ add list=$AddressList comment=AS13977 address=72.14.76.0/24 }
+:if ([:len [find where list=$AddressList and address=72.14.84.0/24]] = 0) do={ add list=$AddressList comment=AS13977 address=72.14.84.0/24 }
+:if ([:len [find where list=$AddressList and address=72.14.90.0/24]] = 0) do={ add list=$AddressList comment=AS13977 address=72.14.90.0/24 }
 :if ([:len [find where list=$AddressList and address=72.14.96.0/24]] = 0) do={ add list=$AddressList comment=AS13977 address=72.14.96.0/24 }
 :if ([:len [find where list=$AddressList and address=72.64.0.0/22]] = 0) do={ add list=$AddressList comment=AS13977 address=72.64.0.0/22 }
 :if ([:len [find where list=$AddressList and address=72.64.10.0/24]] = 0) do={ add list=$AddressList comment=AS13977 address=72.64.10.0/24 }

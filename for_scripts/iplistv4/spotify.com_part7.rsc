@@ -1,5 +1,9 @@
 :global AddressList
 /ip firewall address-list
+:if ([:len [find where list=$AddressList and address=2.17.251.187]] = 0) do={ add list=$AddressList comment=spotify.com address=2.17.251.187 }
+:if ([:len [find where list=$AddressList and address=2.17.251.19]] = 0) do={ add list=$AddressList comment=spotify.com address=2.17.251.19 }
+:if ([:len [find where list=$AddressList and address=2.17.251.21]] = 0) do={ add list=$AddressList comment=spotify.com address=2.17.251.21 }
+:if ([:len [find where list=$AddressList and address=2.17.251.28]] = 0) do={ add list=$AddressList comment=spotify.com address=2.17.251.28 }
 :if ([:len [find where list=$AddressList and address=2.17.251.29]] = 0) do={ add list=$AddressList comment=spotify.com address=2.17.251.29 }
 :if ([:len [find where list=$AddressList and address=2.17.251.42]] = 0) do={ add list=$AddressList comment=spotify.com address=2.17.251.42 }
 :if ([:len [find where list=$AddressList and address=2.17.251.5]] = 0) do={ add list=$AddressList comment=spotify.com address=2.17.251.5 }
@@ -176,7 +180,3 @@
 :if ([:len [find where list=$AddressList and address=2.18.79.99]] = 0) do={ add list=$AddressList comment=spotify.com address=2.18.79.99 }
 :if ([:len [find where list=$AddressList and address=2.19.11.101]] = 0) do={ add list=$AddressList comment=spotify.com address=2.19.11.101 }
 :if ([:len [find where list=$AddressList and address=2.19.11.107]] = 0) do={ add list=$AddressList comment=spotify.com address=2.19.11.107 }
-:if ([:len [find where list=$AddressList and address=2.19.11.116]] = 0) do={ add list=$AddressList comment=spotify.com address=2.19.11.116 }
-:if ([:len [find where list=$AddressList and address=2.19.11.134]] = 0) do={ add list=$AddressList comment=spotify.com address=2.19.11.134 }
-:if ([:len [find where list=$AddressList and address=2.19.11.135]] = 0) do={ add list=$AddressList comment=spotify.com address=2.19.11.135 }
-:if ([:len [find where list=$AddressList and address=2.19.11.154]] = 0) do={ add list=$AddressList comment=spotify.com address=2.19.11.154 }

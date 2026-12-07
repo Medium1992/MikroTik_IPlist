@@ -18,6 +18,7 @@
 :if ([:len [find where list=$AddressList and address=154.50.33.0/24]] = 0) do={ add list=$AddressList comment=AS46475 address=154.50.33.0/24 }
 :if ([:len [find where list=$AddressList and address=154.51.166.0/24]] = 0) do={ add list=$AddressList comment=AS46475 address=154.51.166.0/24 }
 :if ([:len [find where list=$AddressList and address=154.58.228.0/24]] = 0) do={ add list=$AddressList comment=AS46475 address=154.58.228.0/24 }
+:if ([:len [find where list=$AddressList and address=154.62.160.0/23]] = 0) do={ add list=$AddressList comment=AS46475 address=154.62.160.0/23 }
 :if ([:len [find where list=$AddressList and address=154.63.34.0/24]] = 0) do={ add list=$AddressList comment=AS46475 address=154.63.34.0/24 }
 :if ([:len [find where list=$AddressList and address=162.253.40.0/22]] = 0) do={ add list=$AddressList comment=AS46475 address=162.253.40.0/22 }
 :if ([:len [find where list=$AddressList and address=176.126.104.0/24]] = 0) do={ add list=$AddressList comment=AS46475 address=176.126.104.0/24 }
@@ -61,6 +62,7 @@
 :if ([:len [find where list=$AddressList and address=38.129.4.0/24]] = 0) do={ add list=$AddressList comment=AS46475 address=38.129.4.0/24 }
 :if ([:len [find where list=$AddressList and address=38.129.88.0/24]] = 0) do={ add list=$AddressList comment=AS46475 address=38.129.88.0/24 }
 :if ([:len [find where list=$AddressList and address=38.133.189.0/24]] = 0) do={ add list=$AddressList comment=AS46475 address=38.133.189.0/24 }
+:if ([:len [find where list=$AddressList and address=38.143.240.0/24]] = 0) do={ add list=$AddressList comment=AS46475 address=38.143.240.0/24 }
 :if ([:len [find where list=$AddressList and address=38.147.110.0/24]] = 0) do={ add list=$AddressList comment=AS46475 address=38.147.110.0/24 }
 :if ([:len [find where list=$AddressList and address=38.155.79.0/24]] = 0) do={ add list=$AddressList comment=AS46475 address=38.155.79.0/24 }
 :if ([:len [find where list=$AddressList and address=38.246.32.0/22]] = 0) do={ add list=$AddressList comment=AS46475 address=38.246.32.0/22 }

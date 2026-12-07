@@ -2,6 +2,14 @@
 :global RouteTab
 :global GateWay
 /ip route
+:if ([:len [/ip/route/find dst-address=172.217.17.106 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=172.217.17.106 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=aistudio.google.com }
+:if ([:len [/ip/route/find dst-address=172.217.17.138 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=172.217.17.138 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=aistudio.google.com }
+:if ([:len [/ip/route/find dst-address=172.217.17.202 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=172.217.17.202 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=aistudio.google.com }
+:if ([:len [/ip/route/find dst-address=172.217.17.234 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=172.217.17.234 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=aistudio.google.com }
+:if ([:len [/ip/route/find dst-address=172.217.17.74 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=172.217.17.74 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=aistudio.google.com }
+:if ([:len [/ip/route/find dst-address=172.217.171.106 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=172.217.171.106 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=aistudio.google.com }
+:if ([:len [/ip/route/find dst-address=172.217.171.170 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=172.217.171.170 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=aistudio.google.com }
+:if ([:len [/ip/route/find dst-address=172.217.171.234 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=172.217.171.234 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=aistudio.google.com }
 :if ([:len [/ip/route/find dst-address=172.217.171.74 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=172.217.171.74 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=aistudio.google.com }
 :if ([:len [/ip/route/find dst-address=172.217.18.170 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=172.217.18.170 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=aistudio.google.com }
 :if ([:len [/ip/route/find dst-address=172.217.18.42 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=172.217.18.42 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=aistudio.google.com }

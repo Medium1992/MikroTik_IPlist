@@ -1,5 +1,9 @@
 :global AddressList
 /ip firewall address-list
+:if ([:len [find where list=$AddressList and address=18.173.166.5]] = 0) do={ add list=$AddressList comment=krymr.com address=18.173.166.5 }
+:if ([:len [find where list=$AddressList and address=18.173.166.89]] = 0) do={ add list=$AddressList comment=krymr.com address=18.173.166.89 }
+:if ([:len [find where list=$AddressList and address=18.173.249.109]] = 0) do={ add list=$AddressList comment=krymr.com address=18.173.249.109 }
+:if ([:len [find where list=$AddressList and address=18.173.249.129]] = 0) do={ add list=$AddressList comment=krymr.com address=18.173.249.129 }
 :if ([:len [find where list=$AddressList and address=18.173.249.14]] = 0) do={ add list=$AddressList comment=krymr.com address=18.173.249.14 }
 :if ([:len [find where list=$AddressList and address=18.173.249.32]] = 0) do={ add list=$AddressList comment=krymr.com address=18.173.249.32 }
 :if ([:len [find where list=$AddressList and address=18.238.176.122]] = 0) do={ add list=$AddressList comment=krymr.com address=18.238.176.122 }
@@ -176,7 +180,3 @@
 :if ([:len [find where list=$AddressList and address=184.25.5.127]] = 0) do={ add list=$AddressList comment=krymr.com address=184.25.5.127 }
 :if ([:len [find where list=$AddressList and address=184.25.7.196]] = 0) do={ add list=$AddressList comment=krymr.com address=184.25.7.196 }
 :if ([:len [find where list=$AddressList and address=184.26.127.67]] = 0) do={ add list=$AddressList comment=krymr.com address=184.26.127.67 }
-:if ([:len [find where list=$AddressList and address=184.26.127.80]] = 0) do={ add list=$AddressList comment=krymr.com address=184.26.127.80 }
-:if ([:len [find where list=$AddressList and address=184.26.14.118]] = 0) do={ add list=$AddressList comment=krymr.com address=184.26.14.118 }
-:if ([:len [find where list=$AddressList and address=184.27.111.177]] = 0) do={ add list=$AddressList comment=krymr.com address=184.27.111.177 }
-:if ([:len [find where list=$AddressList and address=184.27.140.31]] = 0) do={ add list=$AddressList comment=krymr.com address=184.27.140.31 }

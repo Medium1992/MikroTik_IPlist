@@ -1,7 +1,7 @@
 :global AddressList
 /ip firewall address-list
+:if ([:len [find where list=$AddressList and address=181.41.206.0/24]] = 0) do={ add list=$AddressList comment=AS174 address=181.41.206.0/24 }
 :if ([:len [find where list=$AddressList and address=185.11.218.0/24]] = 0) do={ add list=$AddressList comment=AS174 address=185.11.218.0/24 }
-:if ([:len [find where list=$AddressList and address=185.112.241.0/24]] = 0) do={ add list=$AddressList comment=AS174 address=185.112.241.0/24 }
 :if ([:len [find where list=$AddressList and address=185.112.242.0/24]] = 0) do={ add list=$AddressList comment=AS174 address=185.112.242.0/24 }
 :if ([:len [find where list=$AddressList and address=185.118.105.0/24]] = 0) do={ add list=$AddressList comment=AS174 address=185.118.105.0/24 }
 :if ([:len [find where list=$AddressList and address=185.122.186.0/24]] = 0) do={ add list=$AddressList comment=AS174 address=185.122.186.0/24 }
@@ -155,7 +155,7 @@
 :if ([:len [find where list=$AddressList and address=198.69.32.0/19]] = 0) do={ add list=$AddressList comment=AS174 address=198.69.32.0/19 }
 :if ([:len [find where list=$AddressList and address=198.69.8.0/22]] = 0) do={ add list=$AddressList comment=AS174 address=198.69.8.0/22 }
 :if ([:len [find where list=$AddressList and address=198.69.96.0/19]] = 0) do={ add list=$AddressList comment=AS174 address=198.69.96.0/19 }
-:if ([:len [find where list=$AddressList and address=198.70.0.0/24]] = 0) do={ add list=$AddressList comment=AS174 address=198.70.0.0/24 }
+:if ([:len [find where list=$AddressList and address=198.70.0.0/23]] = 0) do={ add list=$AddressList comment=AS174 address=198.70.0.0/23 }
 :if ([:len [find where list=$AddressList and address=198.70.128.0/19]] = 0) do={ add list=$AddressList comment=AS174 address=198.70.128.0/19 }
 :if ([:len [find where list=$AddressList and address=198.70.16.0/23]] = 0) do={ add list=$AddressList comment=AS174 address=198.70.16.0/23 }
 :if ([:len [find where list=$AddressList and address=198.70.160.0/22]] = 0) do={ add list=$AddressList comment=AS174 address=198.70.160.0/22 }

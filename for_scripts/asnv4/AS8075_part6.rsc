@@ -1,5 +1,9 @@
 :global AddressList
 /ip firewall address-list
+:if ([:len [find where list=$AddressList and address=4.212.0.0/16]] = 0) do={ add list=$AddressList comment=AS8075 address=4.212.0.0/16 }
+:if ([:len [find where list=$AddressList and address=4.213.0.0/17]] = 0) do={ add list=$AddressList comment=AS8075 address=4.213.0.0/17 }
+:if ([:len [find where list=$AddressList and address=4.213.128.0/18]] = 0) do={ add list=$AddressList comment=AS8075 address=4.213.128.0/18 }
+:if ([:len [find where list=$AddressList and address=4.213.192.0/19]] = 0) do={ add list=$AddressList comment=AS8075 address=4.213.192.0/19 }
 :if ([:len [find where list=$AddressList and address=4.213.224.0/20]] = 0) do={ add list=$AddressList comment=AS8075 address=4.213.224.0/20 }
 :if ([:len [find where list=$AddressList and address=4.213.240.0/22]] = 0) do={ add list=$AddressList comment=AS8075 address=4.213.240.0/22 }
 :if ([:len [find where list=$AddressList and address=4.213.244.0/23]] = 0) do={ add list=$AddressList comment=AS8075 address=4.213.244.0/23 }
@@ -176,7 +180,3 @@
 :if ([:len [find where list=$AddressList and address=62.132.26.0/23]] = 0) do={ add list=$AddressList comment=AS8075 address=62.132.26.0/23 }
 :if ([:len [find where list=$AddressList and address=62.164.204.0/23]] = 0) do={ add list=$AddressList comment=AS8075 address=62.164.204.0/23 }
 :if ([:len [find where list=$AddressList and address=62.231.53.0/24]] = 0) do={ add list=$AddressList comment=AS8075 address=62.231.53.0/24 }
-:if ([:len [find where list=$AddressList and address=62.97.228.0/24]] = 0) do={ add list=$AddressList comment=AS8075 address=62.97.228.0/24 }
-:if ([:len [find where list=$AddressList and address=63.116.158.0/24]] = 0) do={ add list=$AddressList comment=AS8075 address=63.116.158.0/24 }
-:if ([:len [find where list=$AddressList and address=64.112.188.0/24]] = 0) do={ add list=$AddressList comment=AS8075 address=64.112.188.0/24 }
-:if ([:len [find where list=$AddressList and address=64.13.130.0/23]] = 0) do={ add list=$AddressList comment=AS8075 address=64.13.130.0/23 }

@@ -1,5 +1,6 @@
 :global AddressList
 /ip firewall address-list
+:if ([:len [find where list=$AddressList and address=54.170.203.69]] = 0) do={ add list=$AddressList comment=euronews.com address=54.170.203.69 }
 :if ([:len [find where list=$AddressList and address=54.170.68.141]] = 0) do={ add list=$AddressList comment=euronews.com address=54.170.68.141 }
 :if ([:len [find where list=$AddressList and address=54.171.175.119]] = 0) do={ add list=$AddressList comment=euronews.com address=54.171.175.119 }
 :if ([:len [find where list=$AddressList and address=54.171.176.68]] = 0) do={ add list=$AddressList comment=euronews.com address=54.171.176.68 }
@@ -15,6 +16,7 @@
 :if ([:len [find where list=$AddressList and address=54.217.202.89]] = 0) do={ add list=$AddressList comment=euronews.com address=54.217.202.89 }
 :if ([:len [find where list=$AddressList and address=54.217.26.24]] = 0) do={ add list=$AddressList comment=euronews.com address=54.217.26.24 }
 :if ([:len [find where list=$AddressList and address=54.217.58.160]] = 0) do={ add list=$AddressList comment=euronews.com address=54.217.58.160 }
+:if ([:len [find where list=$AddressList and address=54.220.128.34]] = 0) do={ add list=$AddressList comment=euronews.com address=54.220.128.34 }
 :if ([:len [find where list=$AddressList and address=54.220.13.121]] = 0) do={ add list=$AddressList comment=euronews.com address=54.220.13.121 }
 :if ([:len [find where list=$AddressList and address=54.220.146.224]] = 0) do={ add list=$AddressList comment=euronews.com address=54.220.146.224 }
 :if ([:len [find where list=$AddressList and address=54.220.227.133]] = 0) do={ add list=$AddressList comment=euronews.com address=54.220.227.133 }

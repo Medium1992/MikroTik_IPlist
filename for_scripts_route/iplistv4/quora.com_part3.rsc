@@ -2,6 +2,8 @@
 :global RouteTab
 :global GateWay
 /ip route
+:if ([:len [/ip/route/find dst-address=3.209.193.78 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=3.209.193.78 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=quora.com }
+:if ([:len [/ip/route/find dst-address=3.209.213.79 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=3.209.213.79 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=quora.com }
 :if ([:len [/ip/route/find dst-address=3.209.216.243 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=3.209.216.243 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=quora.com }
 :if ([:len [/ip/route/find dst-address=3.209.225.38 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=3.209.225.38 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=quora.com }
 :if ([:len [/ip/route/find dst-address=3.209.23.71 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=3.209.23.71 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=quora.com }
@@ -88,6 +90,7 @@
 :if ([:len [/ip/route/find dst-address=3.212.200.162 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=3.212.200.162 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=quora.com }
 :if ([:len [/ip/route/find dst-address=3.212.215.214 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=3.212.215.214 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=quora.com }
 :if ([:len [/ip/route/find dst-address=3.212.221.4 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=3.212.221.4 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=quora.com }
+:if ([:len [/ip/route/find dst-address=3.212.227.227 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=3.212.227.227 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=quora.com }
 :if ([:len [/ip/route/find dst-address=3.212.230.161 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=3.212.230.161 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=quora.com }
 :if ([:len [/ip/route/find dst-address=3.212.231.228 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=3.212.231.228 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=quora.com }
 :if ([:len [/ip/route/find dst-address=3.212.232.76 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=3.212.232.76 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=quora.com }
@@ -99,6 +102,3 @@
 :if ([:len [/ip/route/find dst-address=3.212.34.255 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=3.212.34.255 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=quora.com }
 :if ([:len [/ip/route/find dst-address=3.212.40.93 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=3.212.40.93 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=quora.com }
 :if ([:len [/ip/route/find dst-address=3.212.45.239 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=3.212.45.239 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=quora.com }
-:if ([:len [/ip/route/find dst-address=3.212.59.157 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=3.212.59.157 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=quora.com }
-:if ([:len [/ip/route/find dst-address=3.212.59.68 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=3.212.59.68 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=quora.com }
-:if ([:len [/ip/route/find dst-address=3.212.63.77 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=3.212.63.77 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=quora.com }

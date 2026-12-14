@@ -1,5 +1,9 @@
 :global AddressList
 /ip firewall address-list
+:if ([:len [find where list=$AddressList and address=18.244.87.72]] = 0) do={ add list=$AddressList comment=whoop.com address=18.244.87.72 }
+:if ([:len [find where list=$AddressList and address=18.244.87.8]] = 0) do={ add list=$AddressList comment=whoop.com address=18.244.87.8 }
+:if ([:len [find where list=$AddressList and address=18.244.87.84]] = 0) do={ add list=$AddressList comment=whoop.com address=18.244.87.84 }
+:if ([:len [find where list=$AddressList and address=18.244.87.91]] = 0) do={ add list=$AddressList comment=whoop.com address=18.244.87.91 }
 :if ([:len [find where list=$AddressList and address=18.244.87.94]] = 0) do={ add list=$AddressList comment=whoop.com address=18.244.87.94 }
 :if ([:len [find where list=$AddressList and address=18.244.87.95]] = 0) do={ add list=$AddressList comment=whoop.com address=18.244.87.95 }
 :if ([:len [find where list=$AddressList and address=18.244.87.98]] = 0) do={ add list=$AddressList comment=whoop.com address=18.244.87.98 }
@@ -176,7 +180,3 @@
 :if ([:len [find where list=$AddressList and address=18.66.26.25]] = 0) do={ add list=$AddressList comment=whoop.com address=18.66.26.25 }
 :if ([:len [find where list=$AddressList and address=18.66.26.27]] = 0) do={ add list=$AddressList comment=whoop.com address=18.66.26.27 }
 :if ([:len [find where list=$AddressList and address=18.66.26.43]] = 0) do={ add list=$AddressList comment=whoop.com address=18.66.26.43 }
-:if ([:len [find where list=$AddressList and address=18.66.26.5]] = 0) do={ add list=$AddressList comment=whoop.com address=18.66.26.5 }
-:if ([:len [find where list=$AddressList and address=18.66.26.60]] = 0) do={ add list=$AddressList comment=whoop.com address=18.66.26.60 }
-:if ([:len [find where list=$AddressList and address=18.66.26.62]] = 0) do={ add list=$AddressList comment=whoop.com address=18.66.26.62 }
-:if ([:len [find where list=$AddressList and address=18.66.26.65]] = 0) do={ add list=$AddressList comment=whoop.com address=18.66.26.65 }

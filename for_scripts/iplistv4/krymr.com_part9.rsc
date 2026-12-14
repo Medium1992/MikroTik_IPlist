@@ -1,5 +1,9 @@
 :global AddressList
 /ip firewall address-list
+:if ([:len [find where list=$AddressList and address=23.194.98.44]] = 0) do={ add list=$AddressList comment=krymr.com address=23.194.98.44 }
+:if ([:len [find where list=$AddressList and address=23.195.71.254]] = 0) do={ add list=$AddressList comment=krymr.com address=23.195.71.254 }
+:if ([:len [find where list=$AddressList and address=23.195.81.160]] = 0) do={ add list=$AddressList comment=krymr.com address=23.195.81.160 }
+:if ([:len [find where list=$AddressList and address=23.195.81.179]] = 0) do={ add list=$AddressList comment=krymr.com address=23.195.81.179 }
 :if ([:len [find where list=$AddressList and address=23.196.100.42]] = 0) do={ add list=$AddressList comment=krymr.com address=23.196.100.42 }
 :if ([:len [find where list=$AddressList and address=23.196.111.115]] = 0) do={ add list=$AddressList comment=krymr.com address=23.196.111.115 }
 :if ([:len [find where list=$AddressList and address=23.196.137.10]] = 0) do={ add list=$AddressList comment=krymr.com address=23.196.137.10 }
@@ -176,7 +180,3 @@
 :if ([:len [find where list=$AddressList and address=23.213.13.72]] = 0) do={ add list=$AddressList comment=krymr.com address=23.213.13.72 }
 :if ([:len [find where list=$AddressList and address=23.213.13.74]] = 0) do={ add list=$AddressList comment=krymr.com address=23.213.13.74 }
 :if ([:len [find where list=$AddressList and address=23.213.13.81]] = 0) do={ add list=$AddressList comment=krymr.com address=23.213.13.81 }
-:if ([:len [find where list=$AddressList and address=23.213.161.201]] = 0) do={ add list=$AddressList comment=krymr.com address=23.213.161.201 }
-:if ([:len [find where list=$AddressList and address=23.213.161.202]] = 0) do={ add list=$AddressList comment=krymr.com address=23.213.161.202 }
-:if ([:len [find where list=$AddressList and address=23.213.161.209]] = 0) do={ add list=$AddressList comment=krymr.com address=23.213.161.209 }
-:if ([:len [find where list=$AddressList and address=23.213.161.211]] = 0) do={ add list=$AddressList comment=krymr.com address=23.213.161.211 }

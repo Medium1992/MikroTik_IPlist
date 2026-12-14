@@ -84,8 +84,7 @@
 :if ([:len [find where list=$AddressList and address=23.206.0.0/16]] = 0) do={ add list=$AddressList comment=ralphlauren.eu address=23.206.0.0/16 }
 :if ([:len [find where list=$AddressList and address=23.208.0.0/16]] = 0) do={ add list=$AddressList comment=ralphlauren.eu address=23.208.0.0/16 }
 :if ([:len [find where list=$AddressList and address=23.211.0.0/16]] = 0) do={ add list=$AddressList comment=ralphlauren.eu address=23.211.0.0/16 }
-:if ([:len [find where list=$AddressList and address=23.212.0.0/15]] = 0) do={ add list=$AddressList comment=ralphlauren.eu address=23.212.0.0/15 }
-:if ([:len [find where list=$AddressList and address=23.214.0.0/16]] = 0) do={ add list=$AddressList comment=ralphlauren.eu address=23.214.0.0/16 }
+:if ([:len [find where list=$AddressList and address=23.212.0.0/14]] = 0) do={ add list=$AddressList comment=ralphlauren.eu address=23.212.0.0/14 }
 :if ([:len [find where list=$AddressList and address=23.216.0.0/16]] = 0) do={ add list=$AddressList comment=ralphlauren.eu address=23.216.0.0/16 }
 :if ([:len [find where list=$AddressList and address=23.218.0.0/15]] = 0) do={ add list=$AddressList comment=ralphlauren.eu address=23.218.0.0/15 }
 :if ([:len [find where list=$AddressList and address=23.221.0.0/16]] = 0) do={ add list=$AddressList comment=ralphlauren.eu address=23.221.0.0/16 }

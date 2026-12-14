@@ -1,5 +1,6 @@
 :global AddressList
 /ip firewall address-list
+:if ([:len [find where list=$AddressList and address=151.101.87.42]] = 0) do={ add list=$AddressList comment=spotify.com address=151.101.87.42 }
 :if ([:len [find where list=$AddressList and address=173.222.107.89]] = 0) do={ add list=$AddressList comment=spotify.com address=173.222.107.89 }
 :if ([:len [find where list=$AddressList and address=173.222.107.91]] = 0) do={ add list=$AddressList comment=spotify.com address=173.222.107.91 }
 :if ([:len [find where list=$AddressList and address=173.222.107.92]] = 0) do={ add list=$AddressList comment=spotify.com address=173.222.107.92 }
@@ -179,4 +180,3 @@
 :if ([:len [find where list=$AddressList and address=184.51.252.183]] = 0) do={ add list=$AddressList comment=spotify.com address=184.51.252.183 }
 :if ([:len [find where list=$AddressList and address=184.51.252.184]] = 0) do={ add list=$AddressList comment=spotify.com address=184.51.252.184 }
 :if ([:len [find where list=$AddressList and address=184.51.252.185]] = 0) do={ add list=$AddressList comment=spotify.com address=184.51.252.185 }
-:if ([:len [find where list=$AddressList and address=184.51.252.186]] = 0) do={ add list=$AddressList comment=spotify.com address=184.51.252.186 }

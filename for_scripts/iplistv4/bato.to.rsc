@@ -12,6 +12,10 @@
 :if ([:len [find where list=$AddressList and address=13.227.173.82]] = 0) do={ add list=$AddressList comment=bato.to address=13.227.173.82 }
 :if ([:len [find where list=$AddressList and address=13.227.173.87]] = 0) do={ add list=$AddressList comment=bato.to address=13.227.173.87 }
 :if ([:len [find where list=$AddressList and address=13.227.173.9]] = 0) do={ add list=$AddressList comment=bato.to address=13.227.173.9 }
+:if ([:len [find where list=$AddressList and address=13.227.192.46]] = 0) do={ add list=$AddressList comment=bato.to address=13.227.192.46 }
+:if ([:len [find where list=$AddressList and address=13.227.192.52]] = 0) do={ add list=$AddressList comment=bato.to address=13.227.192.52 }
+:if ([:len [find where list=$AddressList and address=13.227.192.57]] = 0) do={ add list=$AddressList comment=bato.to address=13.227.192.57 }
+:if ([:len [find where list=$AddressList and address=13.227.192.6]] = 0) do={ add list=$AddressList comment=bato.to address=13.227.192.6 }
 :if ([:len [find where list=$AddressList and address=13.227.47.102]] = 0) do={ add list=$AddressList comment=bato.to address=13.227.47.102 }
 :if ([:len [find where list=$AddressList and address=13.227.47.120]] = 0) do={ add list=$AddressList comment=bato.to address=13.227.47.120 }
 :if ([:len [find where list=$AddressList and address=13.227.47.56]] = 0) do={ add list=$AddressList comment=bato.to address=13.227.47.56 }

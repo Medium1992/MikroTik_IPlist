@@ -1,0 +1,30 @@
+:global AddressList
+/ip firewall address-list
+:if ([:len [find where list=$AddressList and address=94.192.184.0/22]] = 0) do={ add list=$AddressList comment=AS6079 address=94.192.184.0/22 }
+:if ([:len [find where list=$AddressList and address=94.192.24.0/22]] = 0) do={ add list=$AddressList comment=AS6079 address=94.192.24.0/22 }
+:if ([:len [find where list=$AddressList and address=94.192.32.0/22]] = 0) do={ add list=$AddressList comment=AS6079 address=94.192.32.0/22 }
+:if ([:len [find where list=$AddressList and address=94.192.8.0/22]] = 0) do={ add list=$AddressList comment=AS6079 address=94.192.8.0/22 }
+:if ([:len [find where list=$AddressList and address=94.193.216.0/22]] = 0) do={ add list=$AddressList comment=AS6079 address=94.193.216.0/22 }
+:if ([:len [find where list=$AddressList and address=94.193.240.0/21]] = 0) do={ add list=$AddressList comment=AS6079 address=94.193.240.0/21 }
+:if ([:len [find where list=$AddressList and address=94.194.208.0/22]] = 0) do={ add list=$AddressList comment=AS6079 address=94.194.208.0/22 }
+:if ([:len [find where list=$AddressList and address=94.195.0.0/17]] = 0) do={ add list=$AddressList comment=AS6079 address=94.195.0.0/17 }
+:if ([:len [find where list=$AddressList and address=94.195.128.0/18]] = 0) do={ add list=$AddressList comment=AS6079 address=94.195.128.0/18 }
+:if ([:len [find where list=$AddressList and address=94.195.192.0/20]] = 0) do={ add list=$AddressList comment=AS6079 address=94.195.192.0/20 }
+:if ([:len [find where list=$AddressList and address=95.134.1.0/24]] = 0) do={ add list=$AddressList comment=AS6079 address=95.134.1.0/24 }
+:if ([:len [find where list=$AddressList and address=95.134.204.0/24]] = 0) do={ add list=$AddressList comment=AS6079 address=95.134.204.0/24 }
+:if ([:len [find where list=$AddressList and address=95.134.213.0/24]] = 0) do={ add list=$AddressList comment=AS6079 address=95.134.213.0/24 }
+:if ([:len [find where list=$AddressList and address=95.134.220.0/24]] = 0) do={ add list=$AddressList comment=AS6079 address=95.134.220.0/24 }
+:if ([:len [find where list=$AddressList and address=95.134.228.0/23]] = 0) do={ add list=$AddressList comment=AS6079 address=95.134.228.0/23 }
+:if ([:len [find where list=$AddressList and address=95.134.234.0/24]] = 0) do={ add list=$AddressList comment=AS6079 address=95.134.234.0/24 }
+:if ([:len [find where list=$AddressList and address=95.134.50.0/24]] = 0) do={ add list=$AddressList comment=AS6079 address=95.134.50.0/24 }
+:if ([:len [find where list=$AddressList and address=95.134.52.0/24]] = 0) do={ add list=$AddressList comment=AS6079 address=95.134.52.0/24 }
+:if ([:len [find where list=$AddressList and address=95.134.70.0/24]] = 0) do={ add list=$AddressList comment=AS6079 address=95.134.70.0/24 }
+:if ([:len [find where list=$AddressList and address=95.135.134.0/24]] = 0) do={ add list=$AddressList comment=AS6079 address=95.135.134.0/24 }
+:if ([:len [find where list=$AddressList and address=95.135.139.0/24]] = 0) do={ add list=$AddressList comment=AS6079 address=95.135.139.0/24 }
+:if ([:len [find where list=$AddressList and address=95.135.140.0/23]] = 0) do={ add list=$AddressList comment=AS6079 address=95.135.140.0/23 }
+:if ([:len [find where list=$AddressList and address=95.135.233.0/24]] = 0) do={ add list=$AddressList comment=AS6079 address=95.135.233.0/24 }
+:if ([:len [find where list=$AddressList and address=95.175.148.0/24]] = 0) do={ add list=$AddressList comment=AS6079 address=95.175.148.0/24 }
+:if ([:len [find where list=$AddressList and address=95.214.188.0/22]] = 0) do={ add list=$AddressList comment=AS6079 address=95.214.188.0/22 }
+:if ([:len [find where list=$AddressList and address=96.44.150.0/24]] = 0) do={ add list=$AddressList comment=AS6079 address=96.44.150.0/24 }
+:if ([:len [find where list=$AddressList and address=96.62.227.0/24]] = 0) do={ add list=$AddressList comment=AS6079 address=96.62.227.0/24 }
+:if ([:len [find where list=$AddressList and address=96.62.248.0/24]] = 0) do={ add list=$AddressList comment=AS6079 address=96.62.248.0/24 }

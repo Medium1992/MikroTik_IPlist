@@ -2,6 +2,12 @@
 :global RouteTab
 :global GateWay
 /ip route
+:if ([:len [/ip/route/find dst-address=52.200.230.79 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=52.200.230.79 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=strava.com }
+:if ([:len [/ip/route/find dst-address=52.200.245.231 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=52.200.245.231 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=strava.com }
+:if ([:len [/ip/route/find dst-address=52.200.28.49 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=52.200.28.49 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=strava.com }
+:if ([:len [/ip/route/find dst-address=52.200.4.236 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=52.200.4.236 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=strava.com }
+:if ([:len [/ip/route/find dst-address=52.200.52.204 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=52.200.52.204 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=strava.com }
+:if ([:len [/ip/route/find dst-address=52.201.8.60 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=52.201.8.60 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=strava.com }
 :if ([:len [/ip/route/find dst-address=52.202.145.45 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=52.202.145.45 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=strava.com }
 :if ([:len [/ip/route/find dst-address=52.202.162.42 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=52.202.162.42 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=strava.com }
 :if ([:len [/ip/route/find dst-address=52.202.172.221 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=52.202.172.221 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=strava.com }
@@ -96,9 +102,3 @@
 :if ([:len [/ip/route/find dst-address=52.222.214.94 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=52.222.214.94 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=strava.com }
 :if ([:len [/ip/route/find dst-address=52.23.16.167 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=52.23.16.167 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=strava.com }
 :if ([:len [/ip/route/find dst-address=52.23.25.61 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=52.23.25.61 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=strava.com }
-:if ([:len [/ip/route/find dst-address=52.23.94.77 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=52.23.94.77 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=strava.com }
-:if ([:len [/ip/route/find dst-address=52.24.159.122 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=52.24.159.122 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=strava.com }
-:if ([:len [/ip/route/find dst-address=52.24.169.131 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=52.24.169.131 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=strava.com }
-:if ([:len [/ip/route/find dst-address=52.24.245.17 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=52.24.245.17 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=strava.com }
-:if ([:len [/ip/route/find dst-address=52.25.166.142 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=52.25.166.142 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=strava.com }
-:if ([:len [/ip/route/find dst-address=52.26.247.212 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=52.26.247.212 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=strava.com }

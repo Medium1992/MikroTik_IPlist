@@ -1,5 +1,23 @@
 :global AddressList
 /ip firewall address-list
+:if ([:len [find where list=$AddressList and address=95.100.98.130]] = 0) do={ add list=$AddressList comment=svoboda.org address=95.100.98.130 }
+:if ([:len [find where list=$AddressList and address=95.100.98.136]] = 0) do={ add list=$AddressList comment=svoboda.org address=95.100.98.136 }
+:if ([:len [find where list=$AddressList and address=95.100.98.27]] = 0) do={ add list=$AddressList comment=svoboda.org address=95.100.98.27 }
+:if ([:len [find where list=$AddressList and address=95.100.98.65]] = 0) do={ add list=$AddressList comment=svoboda.org address=95.100.98.65 }
+:if ([:len [find where list=$AddressList and address=95.100.98.99]] = 0) do={ add list=$AddressList comment=svoboda.org address=95.100.98.99 }
+:if ([:len [find where list=$AddressList and address=95.101.1.44]] = 0) do={ add list=$AddressList comment=svoboda.org address=95.101.1.44 }
+:if ([:len [find where list=$AddressList and address=95.101.10.121]] = 0) do={ add list=$AddressList comment=svoboda.org address=95.101.10.121 }
+:if ([:len [find where list=$AddressList and address=95.101.10.137]] = 0) do={ add list=$AddressList comment=svoboda.org address=95.101.10.137 }
+:if ([:len [find where list=$AddressList and address=95.101.10.145]] = 0) do={ add list=$AddressList comment=svoboda.org address=95.101.10.145 }
+:if ([:len [find where list=$AddressList and address=95.101.10.177]] = 0) do={ add list=$AddressList comment=svoboda.org address=95.101.10.177 }
+:if ([:len [find where list=$AddressList and address=95.101.10.203]] = 0) do={ add list=$AddressList comment=svoboda.org address=95.101.10.203 }
+:if ([:len [find where list=$AddressList and address=95.101.10.211]] = 0) do={ add list=$AddressList comment=svoboda.org address=95.101.10.211 }
+:if ([:len [find where list=$AddressList and address=95.101.11.154]] = 0) do={ add list=$AddressList comment=svoboda.org address=95.101.11.154 }
+:if ([:len [find where list=$AddressList and address=95.101.116.10]] = 0) do={ add list=$AddressList comment=svoboda.org address=95.101.116.10 }
+:if ([:len [find where list=$AddressList and address=95.101.116.221]] = 0) do={ add list=$AddressList comment=svoboda.org address=95.101.116.221 }
+:if ([:len [find where list=$AddressList and address=95.101.116.223]] = 0) do={ add list=$AddressList comment=svoboda.org address=95.101.116.223 }
+:if ([:len [find where list=$AddressList and address=95.101.116.28]] = 0) do={ add list=$AddressList comment=svoboda.org address=95.101.116.28 }
+:if ([:len [find where list=$AddressList and address=95.101.116.33]] = 0) do={ add list=$AddressList comment=svoboda.org address=95.101.116.33 }
 :if ([:len [find where list=$AddressList and address=95.101.116.4]] = 0) do={ add list=$AddressList comment=svoboda.org address=95.101.116.4 }
 :if ([:len [find where list=$AddressList and address=95.101.123.105]] = 0) do={ add list=$AddressList comment=svoboda.org address=95.101.123.105 }
 :if ([:len [find where list=$AddressList and address=95.101.123.26]] = 0) do={ add list=$AddressList comment=svoboda.org address=95.101.123.26 }
@@ -162,21 +180,3 @@
 :if ([:len [find where list=$AddressList and address=99.86.18.80]] = 0) do={ add list=$AddressList comment=svoboda.org address=99.86.18.80 }
 :if ([:len [find where list=$AddressList and address=99.86.18.92]] = 0) do={ add list=$AddressList comment=svoboda.org address=99.86.18.92 }
 :if ([:len [find where list=$AddressList and address=99.86.182.108]] = 0) do={ add list=$AddressList comment=svoboda.org address=99.86.182.108 }
-:if ([:len [find where list=$AddressList and address=99.86.182.33]] = 0) do={ add list=$AddressList comment=svoboda.org address=99.86.182.33 }
-:if ([:len [find where list=$AddressList and address=99.86.182.42]] = 0) do={ add list=$AddressList comment=svoboda.org address=99.86.182.42 }
-:if ([:len [find where list=$AddressList and address=99.86.182.96]] = 0) do={ add list=$AddressList comment=svoboda.org address=99.86.182.96 }
-:if ([:len [find where list=$AddressList and address=99.86.20.114]] = 0) do={ add list=$AddressList comment=svoboda.org address=99.86.20.114 }
-:if ([:len [find where list=$AddressList and address=99.86.20.35]] = 0) do={ add list=$AddressList comment=svoboda.org address=99.86.20.35 }
-:if ([:len [find where list=$AddressList and address=99.86.20.48]] = 0) do={ add list=$AddressList comment=svoboda.org address=99.86.20.48 }
-:if ([:len [find where list=$AddressList and address=99.86.20.65]] = 0) do={ add list=$AddressList comment=svoboda.org address=99.86.20.65 }
-:if ([:len [find where list=$AddressList and address=99.86.240.10]] = 0) do={ add list=$AddressList comment=svoboda.org address=99.86.240.10 }
-:if ([:len [find where list=$AddressList and address=99.86.240.106]] = 0) do={ add list=$AddressList comment=svoboda.org address=99.86.240.106 }
-:if ([:len [find where list=$AddressList and address=99.86.240.108]] = 0) do={ add list=$AddressList comment=svoboda.org address=99.86.240.108 }
-:if ([:len [find where list=$AddressList and address=99.86.240.124]] = 0) do={ add list=$AddressList comment=svoboda.org address=99.86.240.124 }
-:if ([:len [find where list=$AddressList and address=99.86.240.125]] = 0) do={ add list=$AddressList comment=svoboda.org address=99.86.240.125 }
-:if ([:len [find where list=$AddressList and address=99.86.240.24]] = 0) do={ add list=$AddressList comment=svoboda.org address=99.86.240.24 }
-:if ([:len [find where list=$AddressList and address=99.86.240.31]] = 0) do={ add list=$AddressList comment=svoboda.org address=99.86.240.31 }
-:if ([:len [find where list=$AddressList and address=99.86.240.54]] = 0) do={ add list=$AddressList comment=svoboda.org address=99.86.240.54 }
-:if ([:len [find where list=$AddressList and address=99.86.253.3]] = 0) do={ add list=$AddressList comment=svoboda.org address=99.86.253.3 }
-:if ([:len [find where list=$AddressList and address=99.86.253.87]] = 0) do={ add list=$AddressList comment=svoboda.org address=99.86.253.87 }
-:if ([:len [find where list=$AddressList and address=99.86.253.93]] = 0) do={ add list=$AddressList comment=svoboda.org address=99.86.253.93 }

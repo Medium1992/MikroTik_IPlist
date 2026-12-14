@@ -1,5 +1,10 @@
 :global AddressList
 /ip firewall address-list
+:if ([:len [find where list=$AddressList and address=18.66.218.69]] = 0) do={ add list=$AddressList comment=strava.com address=18.66.218.69 }
+:if ([:len [find where list=$AddressList and address=18.66.218.73]] = 0) do={ add list=$AddressList comment=strava.com address=18.66.218.73 }
+:if ([:len [find where list=$AddressList and address=18.66.218.74]] = 0) do={ add list=$AddressList comment=strava.com address=18.66.218.74 }
+:if ([:len [find where list=$AddressList and address=18.66.218.8]] = 0) do={ add list=$AddressList comment=strava.com address=18.66.218.8 }
+:if ([:len [find where list=$AddressList and address=18.66.218.86]] = 0) do={ add list=$AddressList comment=strava.com address=18.66.218.86 }
 :if ([:len [find where list=$AddressList and address=18.66.218.92]] = 0) do={ add list=$AddressList comment=strava.com address=18.66.218.92 }
 :if ([:len [find where list=$AddressList and address=18.66.233.109]] = 0) do={ add list=$AddressList comment=strava.com address=18.66.233.109 }
 :if ([:len [find where list=$AddressList and address=18.66.233.110]] = 0) do={ add list=$AddressList comment=strava.com address=18.66.233.110 }
@@ -175,8 +180,3 @@
 :if ([:len [find where list=$AddressList and address=3.160.196.111]] = 0) do={ add list=$AddressList comment=strava.com address=3.160.196.111 }
 :if ([:len [find where list=$AddressList and address=3.160.196.125]] = 0) do={ add list=$AddressList comment=strava.com address=3.160.196.125 }
 :if ([:len [find where list=$AddressList and address=3.160.196.126]] = 0) do={ add list=$AddressList comment=strava.com address=3.160.196.126 }
-:if ([:len [find where list=$AddressList and address=3.160.196.25]] = 0) do={ add list=$AddressList comment=strava.com address=3.160.196.25 }
-:if ([:len [find where list=$AddressList and address=3.160.196.41]] = 0) do={ add list=$AddressList comment=strava.com address=3.160.196.41 }
-:if ([:len [find where list=$AddressList and address=3.160.196.42]] = 0) do={ add list=$AddressList comment=strava.com address=3.160.196.42 }
-:if ([:len [find where list=$AddressList and address=3.160.196.77]] = 0) do={ add list=$AddressList comment=strava.com address=3.160.196.77 }
-:if ([:len [find where list=$AddressList and address=3.160.212.11]] = 0) do={ add list=$AddressList comment=strava.com address=3.160.212.11 }

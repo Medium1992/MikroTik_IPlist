@@ -1,5 +1,12 @@
 :global AddressList
 /ip firewall address-list
+:if ([:len [find where list=$AddressList and address=13.225.196.10]] = 0) do={ add list=$AddressList comment=claude.ai address=13.225.196.10 }
+:if ([:len [find where list=$AddressList and address=13.225.196.102]] = 0) do={ add list=$AddressList comment=claude.ai address=13.225.196.102 }
+:if ([:len [find where list=$AddressList and address=13.225.196.104]] = 0) do={ add list=$AddressList comment=claude.ai address=13.225.196.104 }
+:if ([:len [find where list=$AddressList and address=13.225.196.116]] = 0) do={ add list=$AddressList comment=claude.ai address=13.225.196.116 }
+:if ([:len [find where list=$AddressList and address=13.225.196.120]] = 0) do={ add list=$AddressList comment=claude.ai address=13.225.196.120 }
+:if ([:len [find where list=$AddressList and address=13.225.196.18]] = 0) do={ add list=$AddressList comment=claude.ai address=13.225.196.18 }
+:if ([:len [find where list=$AddressList and address=13.225.196.19]] = 0) do={ add list=$AddressList comment=claude.ai address=13.225.196.19 }
 :if ([:len [find where list=$AddressList and address=13.225.196.28]] = 0) do={ add list=$AddressList comment=claude.ai address=13.225.196.28 }
 :if ([:len [find where list=$AddressList and address=13.225.196.29]] = 0) do={ add list=$AddressList comment=claude.ai address=13.225.196.29 }
 :if ([:len [find where list=$AddressList and address=13.225.196.39]] = 0) do={ add list=$AddressList comment=claude.ai address=13.225.196.39 }
@@ -112,6 +119,7 @@
 :if ([:len [find where list=$AddressList and address=13.227.192.77]] = 0) do={ add list=$AddressList comment=claude.ai address=13.227.192.77 }
 :if ([:len [find where list=$AddressList and address=13.227.192.83]] = 0) do={ add list=$AddressList comment=claude.ai address=13.227.192.83 }
 :if ([:len [find where list=$AddressList and address=13.227.192.90]] = 0) do={ add list=$AddressList comment=claude.ai address=13.227.192.90 }
+:if ([:len [find where list=$AddressList and address=13.227.192.92]] = 0) do={ add list=$AddressList comment=claude.ai address=13.227.192.92 }
 :if ([:len [find where list=$AddressList and address=13.227.192.99]] = 0) do={ add list=$AddressList comment=claude.ai address=13.227.192.99 }
 :if ([:len [find where list=$AddressList and address=13.227.219.100]] = 0) do={ add list=$AddressList comment=claude.ai address=13.227.219.100 }
 :if ([:len [find where list=$AddressList and address=13.227.219.129]] = 0) do={ add list=$AddressList comment=claude.ai address=13.227.219.129 }
@@ -172,11 +180,3 @@
 :if ([:len [find where list=$AddressList and address=13.32.110.112]] = 0) do={ add list=$AddressList comment=claude.ai address=13.32.110.112 }
 :if ([:len [find where list=$AddressList and address=13.32.110.13]] = 0) do={ add list=$AddressList comment=claude.ai address=13.32.110.13 }
 :if ([:len [find where list=$AddressList and address=13.32.110.21]] = 0) do={ add list=$AddressList comment=claude.ai address=13.32.110.21 }
-:if ([:len [find where list=$AddressList and address=13.32.110.22]] = 0) do={ add list=$AddressList comment=claude.ai address=13.32.110.22 }
-:if ([:len [find where list=$AddressList and address=13.32.110.51]] = 0) do={ add list=$AddressList comment=claude.ai address=13.32.110.51 }
-:if ([:len [find where list=$AddressList and address=13.32.110.59]] = 0) do={ add list=$AddressList comment=claude.ai address=13.32.110.59 }
-:if ([:len [find where list=$AddressList and address=13.32.110.67]] = 0) do={ add list=$AddressList comment=claude.ai address=13.32.110.67 }
-:if ([:len [find where list=$AddressList and address=13.32.110.77]] = 0) do={ add list=$AddressList comment=claude.ai address=13.32.110.77 }
-:if ([:len [find where list=$AddressList and address=13.32.110.8]] = 0) do={ add list=$AddressList comment=claude.ai address=13.32.110.8 }
-:if ([:len [find where list=$AddressList and address=13.32.110.81]] = 0) do={ add list=$AddressList comment=claude.ai address=13.32.110.81 }
-:if ([:len [find where list=$AddressList and address=13.32.110.82]] = 0) do={ add list=$AddressList comment=claude.ai address=13.32.110.82 }

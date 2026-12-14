@@ -1,3 +1,3 @@
 :global AddressList
 /ip firewall address-list
-:do {add list=$AddressList comment=AS272739 address=38.156.70.0/23} on-error {}
+:if ([:len [find where list=$AddressList and address=164.163.220.0/23]] = 0) do={ add list=$AddressList comment=AS272739 address=164.163.220.0/23 }

@@ -1,5 +1,9 @@
 :global AddressList
 /ip firewall address-list
+:if ([:len [find where list=$AddressList and address=2.22.85.100]] = 0) do={ add list=$AddressList comment=bbc.com address=2.22.85.100 }
+:if ([:len [find where list=$AddressList and address=2.23.115.162]] = 0) do={ add list=$AddressList comment=bbc.com address=2.23.115.162 }
+:if ([:len [find where list=$AddressList and address=2.23.144.145]] = 0) do={ add list=$AddressList comment=bbc.com address=2.23.144.145 }
+:if ([:len [find where list=$AddressList and address=2.23.144.63]] = 0) do={ add list=$AddressList comment=bbc.com address=2.23.144.63 }
 :if ([:len [find where list=$AddressList and address=2.23.148.146]] = 0) do={ add list=$AddressList comment=bbc.com address=2.23.148.146 }
 :if ([:len [find where list=$AddressList and address=2.23.149.11]] = 0) do={ add list=$AddressList comment=bbc.com address=2.23.149.11 }
 :if ([:len [find where list=$AddressList and address=2.23.16.175]] = 0) do={ add list=$AddressList comment=bbc.com address=2.23.16.175 }
@@ -176,7 +180,3 @@
 :if ([:len [find where list=$AddressList and address=23.216.251.202]] = 0) do={ add list=$AddressList comment=bbc.com address=23.216.251.202 }
 :if ([:len [find where list=$AddressList and address=23.216.68.25]] = 0) do={ add list=$AddressList comment=bbc.com address=23.216.68.25 }
 :if ([:len [find where list=$AddressList and address=23.217.12.171]] = 0) do={ add list=$AddressList comment=bbc.com address=23.217.12.171 }
-:if ([:len [find where list=$AddressList and address=23.217.130.31]] = 0) do={ add list=$AddressList comment=bbc.com address=23.217.130.31 }
-:if ([:len [find where list=$AddressList and address=23.217.230.243]] = 0) do={ add list=$AddressList comment=bbc.com address=23.217.230.243 }
-:if ([:len [find where list=$AddressList and address=23.217.4.164]] = 0) do={ add list=$AddressList comment=bbc.com address=23.217.4.164 }
-:if ([:len [find where list=$AddressList and address=23.217.48.148]] = 0) do={ add list=$AddressList comment=bbc.com address=23.217.48.148 }

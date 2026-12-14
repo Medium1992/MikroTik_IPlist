@@ -2,6 +2,7 @@
 :global RouteTab
 :global GateWay
 /ip route
+:if ([:len [/ip/route/find dst-address=57.144.245.150 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=57.144.245.150 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=whatsapp.com }
 :if ([:len [/ip/route/find dst-address=57.144.245.32 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=57.144.245.32 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=whatsapp.com }
 :if ([:len [/ip/route/find dst-address=57.144.245.33 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=57.144.245.33 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=whatsapp.com }
 :if ([:len [/ip/route/find dst-address=57.144.247.32 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=57.144.247.32 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=whatsapp.com }
@@ -29,7 +30,13 @@
 :if ([:len [/ip/route/find dst-address=57.144.29.32 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=57.144.29.32 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=whatsapp.com }
 :if ([:len [/ip/route/find dst-address=57.144.31.32 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=57.144.31.32 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=whatsapp.com }
 :if ([:len [/ip/route/find dst-address=57.144.33.32 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=57.144.33.32 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=whatsapp.com }
+:if ([:len [/ip/route/find dst-address=57.144.34.1 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=57.144.34.1 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=whatsapp.com }
+:if ([:len [/ip/route/find dst-address=57.144.34.128 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=57.144.34.128 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=whatsapp.com }
+:if ([:len [/ip/route/find dst-address=57.144.34.141 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=57.144.34.141 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=whatsapp.com }
+:if ([:len [/ip/route/find dst-address=57.144.35.149 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=57.144.35.149 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=whatsapp.com }
+:if ([:len [/ip/route/find dst-address=57.144.35.150 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=57.144.35.150 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=whatsapp.com }
 :if ([:len [/ip/route/find dst-address=57.144.35.32 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=57.144.35.32 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=whatsapp.com }
+:if ([:len [/ip/route/find dst-address=57.144.35.33 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=57.144.35.33 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=whatsapp.com }
 :if ([:len [/ip/route/find dst-address=57.144.36.128 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=57.144.36.128 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=whatsapp.com }
 :if ([:len [/ip/route/find dst-address=57.144.36.141 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=57.144.36.141 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=whatsapp.com }
 :if ([:len [/ip/route/find dst-address=57.144.37.149 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=57.144.37.149 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=whatsapp.com }
@@ -95,10 +102,3 @@
 :if ([:len [/ip/route/find dst-address=57.145.21.32 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=57.145.21.32 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=whatsapp.com }
 :if ([:len [/ip/route/find dst-address=57.145.23.32 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=57.145.23.32 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=whatsapp.com }
 :if ([:len [/ip/route/find dst-address=57.145.24.155 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=57.145.24.155 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=whatsapp.com }
-:if ([:len [/ip/route/find dst-address=57.145.25.32 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=57.145.25.32 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=whatsapp.com }
-:if ([:len [/ip/route/find dst-address=57.145.25.33 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=57.145.25.33 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=whatsapp.com }
-:if ([:len [/ip/route/find dst-address=57.145.29.32 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=57.145.29.32 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=whatsapp.com }
-:if ([:len [/ip/route/find dst-address=57.145.3.32 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=57.145.3.32 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=whatsapp.com }
-:if ([:len [/ip/route/find dst-address=57.145.4.1 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=57.145.4.1 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=whatsapp.com }
-:if ([:len [/ip/route/find dst-address=57.145.4.128 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=57.145.4.128 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=whatsapp.com }
-:if ([:len [/ip/route/find dst-address=57.145.4.141 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=57.145.4.141 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=whatsapp.com }

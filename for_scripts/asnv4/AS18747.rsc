@@ -16,7 +16,6 @@
 :if ([:len [find where list=$AddressList and address=181.119.248.0/22]] = 0) do={ add list=$AddressList comment=AS18747 address=181.119.248.0/22 }
 :if ([:len [find where list=$AddressList and address=181.119.252.0/23]] = 0) do={ add list=$AddressList comment=AS18747 address=181.119.252.0/23 }
 :if ([:len [find where list=$AddressList and address=181.119.255.0/24]] = 0) do={ add list=$AddressList comment=AS18747 address=181.119.255.0/24 }
-:if ([:len [find where list=$AddressList and address=181.119.65.0/24]] = 0) do={ add list=$AddressList comment=AS18747 address=181.119.65.0/24 }
 :if ([:len [find where list=$AddressList and address=181.119.69.0/24]] = 0) do={ add list=$AddressList comment=AS18747 address=181.119.69.0/24 }
 :if ([:len [find where list=$AddressList and address=181.119.71.0/24]] = 0) do={ add list=$AddressList comment=AS18747 address=181.119.71.0/24 }
 :if ([:len [find where list=$AddressList and address=181.119.72.0/21]] = 0) do={ add list=$AddressList comment=AS18747 address=181.119.72.0/21 }
@@ -61,7 +60,6 @@
 :if ([:len [find where list=$AddressList and address=190.61.168.0/21]] = 0) do={ add list=$AddressList comment=AS18747 address=190.61.168.0/21 }
 :if ([:len [find where list=$AddressList and address=190.61.176.0/20]] = 0) do={ add list=$AddressList comment=AS18747 address=190.61.176.0/20 }
 :if ([:len [find where list=$AddressList and address=190.61.192.0/18]] = 0) do={ add list=$AddressList comment=AS18747 address=190.61.192.0/18 }
-:if ([:len [find where list=$AddressList and address=190.61.20.0/24]] = 0) do={ add list=$AddressList comment=AS18747 address=190.61.20.0/24 }
 :if ([:len [find where list=$AddressList and address=190.61.24.0/21]] = 0) do={ add list=$AddressList comment=AS18747 address=190.61.24.0/21 }
 :if ([:len [find where list=$AddressList and address=200.110.128.0/19]] = 0) do={ add list=$AddressList comment=AS18747 address=200.110.128.0/19 }
 :if ([:len [find where list=$AddressList and address=200.3.247.0/24]] = 0) do={ add list=$AddressList comment=AS18747 address=200.3.247.0/24 }

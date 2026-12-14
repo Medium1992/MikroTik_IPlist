@@ -2,6 +2,7 @@
 :global RouteTab
 :global GateWay
 /ip route
+:if ([:len [/ip/route/find dst-address=3.17.233.126/32 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=3.17.233.126/32 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=netflix.com }
 :if ([:len [/ip/route/find dst-address=3.18.92.247/32 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=3.18.92.247/32 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=netflix.com }
 :if ([:len [/ip/route/find dst-address=3.19.205.174/32 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=3.19.205.174/32 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=netflix.com }
 :if ([:len [/ip/route/find dst-address=3.21.223.19/32 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=3.21.223.19/32 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=netflix.com }
@@ -101,4 +102,3 @@
 :if ([:len [/ip/route/find dst-address=52.4.0.0/16 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=52.4.0.0/16 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=netflix.com }
 :if ([:len [/ip/route/find dst-address=52.41.15.42/32 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=52.41.15.42/32 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=netflix.com }
 :if ([:len [/ip/route/find dst-address=52.41.157.130/32 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=52.41.157.130/32 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=netflix.com }
-:if ([:len [/ip/route/find dst-address=52.5.181.79/32 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=52.5.181.79/32 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=netflix.com }

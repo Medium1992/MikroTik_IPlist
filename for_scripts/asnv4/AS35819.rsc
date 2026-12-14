@@ -63,6 +63,7 @@
 :if ([:len [find where list=$AddressList and address=37.240.128.0/18]] = 0) do={ add list=$AddressList comment=AS35819 address=37.240.128.0/18 }
 :if ([:len [find where list=$AddressList and address=37.241.0.0/17]] = 0) do={ add list=$AddressList comment=AS35819 address=37.241.0.0/17 }
 :if ([:len [find where list=$AddressList and address=37.241.128.0/18]] = 0) do={ add list=$AddressList comment=AS35819 address=37.241.128.0/18 }
+:if ([:len [find where list=$AddressList and address=37.241.240.0/20]] = 0) do={ add list=$AddressList comment=AS35819 address=37.241.240.0/20 }
 :if ([:len [find where list=$AddressList and address=37.242.0.0/24]] = 0) do={ add list=$AddressList comment=AS35819 address=37.242.0.0/24 }
 :if ([:len [find where list=$AddressList and address=37.242.12.0/22]] = 0) do={ add list=$AddressList comment=AS35819 address=37.242.12.0/22 }
 :if ([:len [find where list=$AddressList and address=37.242.128.0/17]] = 0) do={ add list=$AddressList comment=AS35819 address=37.242.128.0/17 }
@@ -123,7 +124,6 @@
 :if ([:len [find where list=$AddressList and address=89.237.167.0/24]] = 0) do={ add list=$AddressList comment=AS35819 address=89.237.167.0/24 }
 :if ([:len [find where list=$AddressList and address=89.237.173.0/24]] = 0) do={ add list=$AddressList comment=AS35819 address=89.237.173.0/24 }
 :if ([:len [find where list=$AddressList and address=89.40.26.0/24]] = 0) do={ add list=$AddressList comment=AS35819 address=89.40.26.0/24 }
-:if ([:len [find where list=$AddressList and address=91.212.164.0/24]] = 0) do={ add list=$AddressList comment=AS35819 address=91.212.164.0/24 }
 :if ([:len [find where list=$AddressList and address=91.221.22.0/24]] = 0) do={ add list=$AddressList comment=AS35819 address=91.221.22.0/24 }
 :if ([:len [find where list=$AddressList and address=91.229.220.0/24]] = 0) do={ add list=$AddressList comment=AS35819 address=91.229.220.0/24 }
 :if ([:len [find where list=$AddressList and address=92.48.0.0/18]] = 0) do={ add list=$AddressList comment=AS35819 address=92.48.0.0/18 }

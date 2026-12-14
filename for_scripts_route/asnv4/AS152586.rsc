@@ -3,6 +3,7 @@
 :global GateWay
 /ip route
 :if ([:len [/ip/route/find dst-address=103.244.226.0/24 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=103.244.226.0/24 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=AS152586 }
+:if ([:len [/ip/route/find dst-address=104.234.55.0/24 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=104.234.55.0/24 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=AS152586 }
 :if ([:len [/ip/route/find dst-address=109.69.111.0/24 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=109.69.111.0/24 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=AS152586 }
 :if ([:len [/ip/route/find dst-address=163.52.56.0/23 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=163.52.56.0/23 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=AS152586 }
 :if ([:len [/ip/route/find dst-address=178.239.171.0/24 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=178.239.171.0/24 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=AS152586 }
@@ -24,3 +25,4 @@
 :if ([:len [/ip/route/find dst-address=45.11.230.0/23 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=45.11.230.0/23 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=AS152586 }
 :if ([:len [/ip/route/find dst-address=45.67.84.0/24 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=45.67.84.0/24 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=AS152586 }
 :if ([:len [/ip/route/find dst-address=45.67.87.0/24 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=45.67.87.0/24 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=AS152586 }
+:if ([:len [/ip/route/find dst-address=51.241.8.0/24 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=51.241.8.0/24 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=AS152586 }

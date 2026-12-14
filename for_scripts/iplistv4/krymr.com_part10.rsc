@@ -1,5 +1,9 @@
 :global AddressList
 /ip firewall address-list
+:if ([:len [find where list=$AddressList and address=23.213.161.201]] = 0) do={ add list=$AddressList comment=krymr.com address=23.213.161.201 }
+:if ([:len [find where list=$AddressList and address=23.213.161.202]] = 0) do={ add list=$AddressList comment=krymr.com address=23.213.161.202 }
+:if ([:len [find where list=$AddressList and address=23.213.161.209]] = 0) do={ add list=$AddressList comment=krymr.com address=23.213.161.209 }
+:if ([:len [find where list=$AddressList and address=23.213.161.211]] = 0) do={ add list=$AddressList comment=krymr.com address=23.213.161.211 }
 :if ([:len [find where list=$AddressList and address=23.213.185.74]] = 0) do={ add list=$AddressList comment=krymr.com address=23.213.185.74 }
 :if ([:len [find where list=$AddressList and address=23.213.185.76]] = 0) do={ add list=$AddressList comment=krymr.com address=23.213.185.76 }
 :if ([:len [find where list=$AddressList and address=23.213.192.47]] = 0) do={ add list=$AddressList comment=krymr.com address=23.213.192.47 }
@@ -28,6 +32,10 @@
 :if ([:len [find where list=$AddressList and address=23.215.212.14]] = 0) do={ add list=$AddressList comment=krymr.com address=23.215.212.14 }
 :if ([:len [find where list=$AddressList and address=23.215.212.15]] = 0) do={ add list=$AddressList comment=krymr.com address=23.215.212.15 }
 :if ([:len [find where list=$AddressList and address=23.215.242.100]] = 0) do={ add list=$AddressList comment=krymr.com address=23.215.242.100 }
+:if ([:len [find where list=$AddressList and address=23.215.5.24]] = 0) do={ add list=$AddressList comment=krymr.com address=23.215.5.24 }
+:if ([:len [find where list=$AddressList and address=23.215.5.29]] = 0) do={ add list=$AddressList comment=krymr.com address=23.215.5.29 }
+:if ([:len [find where list=$AddressList and address=23.215.5.34]] = 0) do={ add list=$AddressList comment=krymr.com address=23.215.5.34 }
+:if ([:len [find where list=$AddressList and address=23.215.5.4]] = 0) do={ add list=$AddressList comment=krymr.com address=23.215.5.4 }
 :if ([:len [find where list=$AddressList and address=23.215.9.170]] = 0) do={ add list=$AddressList comment=krymr.com address=23.215.9.170 }
 :if ([:len [find where list=$AddressList and address=23.215.9.175]] = 0) do={ add list=$AddressList comment=krymr.com address=23.215.9.175 }
 :if ([:len [find where list=$AddressList and address=23.216.134.134]] = 0) do={ add list=$AddressList comment=krymr.com address=23.216.134.134 }
@@ -172,11 +180,3 @@
 :if ([:len [find where list=$AddressList and address=23.37.226.88]] = 0) do={ add list=$AddressList comment=krymr.com address=23.37.226.88 }
 :if ([:len [find where list=$AddressList and address=23.37.7.182]] = 0) do={ add list=$AddressList comment=krymr.com address=23.37.7.182 }
 :if ([:len [find where list=$AddressList and address=23.37.92.175]] = 0) do={ add list=$AddressList comment=krymr.com address=23.37.92.175 }
-:if ([:len [find where list=$AddressList and address=23.38.123.169]] = 0) do={ add list=$AddressList comment=krymr.com address=23.38.123.169 }
-:if ([:len [find where list=$AddressList and address=23.38.123.171]] = 0) do={ add list=$AddressList comment=krymr.com address=23.38.123.171 }
-:if ([:len [find where list=$AddressList and address=23.38.123.71]] = 0) do={ add list=$AddressList comment=krymr.com address=23.38.123.71 }
-:if ([:len [find where list=$AddressList and address=23.38.123.72]] = 0) do={ add list=$AddressList comment=krymr.com address=23.38.123.72 }
-:if ([:len [find where list=$AddressList and address=23.38.167.9]] = 0) do={ add list=$AddressList comment=krymr.com address=23.38.167.9 }
-:if ([:len [find where list=$AddressList and address=23.38.212.188]] = 0) do={ add list=$AddressList comment=krymr.com address=23.38.212.188 }
-:if ([:len [find where list=$AddressList and address=23.38.221.247]] = 0) do={ add list=$AddressList comment=krymr.com address=23.38.221.247 }
-:if ([:len [find where list=$AddressList and address=23.38.29.122]] = 0) do={ add list=$AddressList comment=krymr.com address=23.38.29.122 }

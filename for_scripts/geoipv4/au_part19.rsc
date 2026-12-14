@@ -1,5 +1,9 @@
 :global AddressList
 /ip firewall address-list
+:if ([:len [find where list=$AddressList and address=119.27.50.0/23]] = 0) do={ add list=$AddressList comment=au address=119.27.50.0/23 }
+:if ([:len [find where list=$AddressList and address=119.31.169.117/32]] = 0) do={ add list=$AddressList comment=au address=119.31.169.117/32 }
+:if ([:len [find where list=$AddressList and address=119.31.169.118/32]] = 0) do={ add list=$AddressList comment=au address=119.31.169.118/32 }
+:if ([:len [find where list=$AddressList and address=119.31.224.0/21]] = 0) do={ add list=$AddressList comment=au address=119.31.224.0/21 }
 :if ([:len [find where list=$AddressList and address=119.40.104.0/21]] = 0) do={ add list=$AddressList comment=au address=119.40.104.0/21 }
 :if ([:len [find where list=$AddressList and address=119.42.32.0/23]] = 0) do={ add list=$AddressList comment=au address=119.42.32.0/23 }
 :if ([:len [find where list=$AddressList and address=119.42.34.0/24]] = 0) do={ add list=$AddressList comment=au address=119.42.34.0/24 }
@@ -176,7 +180,3 @@
 :if ([:len [find where list=$AddressList and address=122.248.177.34/31]] = 0) do={ add list=$AddressList comment=au address=122.248.177.34/31 }
 :if ([:len [find where list=$AddressList and address=122.248.177.36/30]] = 0) do={ add list=$AddressList comment=au address=122.248.177.36/30 }
 :if ([:len [find where list=$AddressList and address=122.248.177.40/32]] = 0) do={ add list=$AddressList comment=au address=122.248.177.40/32 }
-:if ([:len [find where list=$AddressList and address=122.248.177.42/31]] = 0) do={ add list=$AddressList comment=au address=122.248.177.42/31 }
-:if ([:len [find where list=$AddressList and address=122.248.177.44/30]] = 0) do={ add list=$AddressList comment=au address=122.248.177.44/30 }
-:if ([:len [find where list=$AddressList and address=122.248.177.48/28]] = 0) do={ add list=$AddressList comment=au address=122.248.177.48/28 }
-:if ([:len [find where list=$AddressList and address=122.248.177.64/26]] = 0) do={ add list=$AddressList comment=au address=122.248.177.64/26 }

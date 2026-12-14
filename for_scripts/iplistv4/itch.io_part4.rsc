@@ -1,5 +1,12 @@
 :global AddressList
 /ip firewall address-list
+:if ([:len [find where list=$AddressList and address=2.16.168.212]] = 0) do={ add list=$AddressList comment=itch.io address=2.16.168.212 }
+:if ([:len [find where list=$AddressList and address=2.16.168.213]] = 0) do={ add list=$AddressList comment=itch.io address=2.16.168.213 }
+:if ([:len [find where list=$AddressList and address=2.16.168.215]] = 0) do={ add list=$AddressList comment=itch.io address=2.16.168.215 }
+:if ([:len [find where list=$AddressList and address=2.16.168.216]] = 0) do={ add list=$AddressList comment=itch.io address=2.16.168.216 }
+:if ([:len [find where list=$AddressList and address=2.16.168.217]] = 0) do={ add list=$AddressList comment=itch.io address=2.16.168.217 }
+:if ([:len [find where list=$AddressList and address=2.16.168.218]] = 0) do={ add list=$AddressList comment=itch.io address=2.16.168.218 }
+:if ([:len [find where list=$AddressList and address=2.16.168.220]] = 0) do={ add list=$AddressList comment=itch.io address=2.16.168.220 }
 :if ([:len [find where list=$AddressList and address=2.16.168.221]] = 0) do={ add list=$AddressList comment=itch.io address=2.16.168.221 }
 :if ([:len [find where list=$AddressList and address=2.16.168.4]] = 0) do={ add list=$AddressList comment=itch.io address=2.16.168.4 }
 :if ([:len [find where list=$AddressList and address=2.16.168.41]] = 0) do={ add list=$AddressList comment=itch.io address=2.16.168.41 }
@@ -173,10 +180,3 @@
 :if ([:len [find where list=$AddressList and address=2.17.196.17]] = 0) do={ add list=$AddressList comment=itch.io address=2.17.196.17 }
 :if ([:len [find where list=$AddressList and address=2.17.196.19]] = 0) do={ add list=$AddressList comment=itch.io address=2.17.196.19 }
 :if ([:len [find where list=$AddressList and address=2.17.196.25]] = 0) do={ add list=$AddressList comment=itch.io address=2.17.196.25 }
-:if ([:len [find where list=$AddressList and address=2.17.196.26]] = 0) do={ add list=$AddressList comment=itch.io address=2.17.196.26 }
-:if ([:len [find where list=$AddressList and address=2.17.196.8]] = 0) do={ add list=$AddressList comment=itch.io address=2.17.196.8 }
-:if ([:len [find where list=$AddressList and address=2.17.22.209]] = 0) do={ add list=$AddressList comment=itch.io address=2.17.22.209 }
-:if ([:len [find where list=$AddressList and address=2.17.251.102]] = 0) do={ add list=$AddressList comment=itch.io address=2.17.251.102 }
-:if ([:len [find where list=$AddressList and address=2.17.251.106]] = 0) do={ add list=$AddressList comment=itch.io address=2.17.251.106 }
-:if ([:len [find where list=$AddressList and address=2.17.251.109]] = 0) do={ add list=$AddressList comment=itch.io address=2.17.251.109 }
-:if ([:len [find where list=$AddressList and address=2.17.251.111]] = 0) do={ add list=$AddressList comment=itch.io address=2.17.251.111 }

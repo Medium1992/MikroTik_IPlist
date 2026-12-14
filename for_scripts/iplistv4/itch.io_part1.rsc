@@ -129,8 +129,10 @@
 :if ([:len [find where list=$AddressList and address=104.83.5.163]] = 0) do={ add list=$AddressList comment=itch.io address=104.83.5.163 }
 :if ([:len [find where list=$AddressList and address=104.83.5.178]] = 0) do={ add list=$AddressList comment=itch.io address=104.83.5.178 }
 :if ([:len [find where list=$AddressList and address=104.83.5.186]] = 0) do={ add list=$AddressList comment=itch.io address=104.83.5.186 }
+:if ([:len [find where list=$AddressList and address=104.83.5.32]] = 0) do={ add list=$AddressList comment=itch.io address=104.83.5.32 }
 :if ([:len [find where list=$AddressList and address=104.83.5.50]] = 0) do={ add list=$AddressList comment=itch.io address=104.83.5.50 }
 :if ([:len [find where list=$AddressList and address=104.83.5.65]] = 0) do={ add list=$AddressList comment=itch.io address=104.83.5.65 }
+:if ([:len [find where list=$AddressList and address=104.83.5.82]] = 0) do={ add list=$AddressList comment=itch.io address=104.83.5.82 }
 :if ([:len [find where list=$AddressList and address=104.84.152.66]] = 0) do={ add list=$AddressList comment=itch.io address=104.84.152.66 }
 :if ([:len [find where list=$AddressList and address=104.84.153.177]] = 0) do={ add list=$AddressList comment=itch.io address=104.84.153.177 }
 :if ([:len [find where list=$AddressList and address=104.93.20.18]] = 0) do={ add list=$AddressList comment=itch.io address=104.93.20.18 }
@@ -178,5 +180,3 @@
 :if ([:len [find where list=$AddressList and address=184.24.77.181]] = 0) do={ add list=$AddressList comment=itch.io address=184.24.77.181 }
 :if ([:len [find where list=$AddressList and address=184.24.77.183]] = 0) do={ add list=$AddressList comment=itch.io address=184.24.77.183 }
 :if ([:len [find where list=$AddressList and address=184.24.77.185]] = 0) do={ add list=$AddressList comment=itch.io address=184.24.77.185 }
-:if ([:len [find where list=$AddressList and address=184.24.77.188]] = 0) do={ add list=$AddressList comment=itch.io address=184.24.77.188 }
-:if ([:len [find where list=$AddressList and address=184.24.77.190]] = 0) do={ add list=$AddressList comment=itch.io address=184.24.77.190 }

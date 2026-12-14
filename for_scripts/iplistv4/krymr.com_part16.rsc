@@ -1,5 +1,17 @@
 :global AddressList
 /ip firewall address-list
+:if ([:len [find where list=$AddressList and address=95.100.107.194]] = 0) do={ add list=$AddressList comment=krymr.com address=95.100.107.194 }
+:if ([:len [find where list=$AddressList and address=95.100.107.73]] = 0) do={ add list=$AddressList comment=krymr.com address=95.100.107.73 }
+:if ([:len [find where list=$AddressList and address=95.100.107.80]] = 0) do={ add list=$AddressList comment=krymr.com address=95.100.107.80 }
+:if ([:len [find where list=$AddressList and address=95.100.107.98]] = 0) do={ add list=$AddressList comment=krymr.com address=95.100.107.98 }
+:if ([:len [find where list=$AddressList and address=95.100.110.14]] = 0) do={ add list=$AddressList comment=krymr.com address=95.100.110.14 }
+:if ([:len [find where list=$AddressList and address=95.100.110.20]] = 0) do={ add list=$AddressList comment=krymr.com address=95.100.110.20 }
+:if ([:len [find where list=$AddressList and address=95.100.110.29]] = 0) do={ add list=$AddressList comment=krymr.com address=95.100.110.29 }
+:if ([:len [find where list=$AddressList and address=95.100.110.3]] = 0) do={ add list=$AddressList comment=krymr.com address=95.100.110.3 }
+:if ([:len [find where list=$AddressList and address=95.100.110.32]] = 0) do={ add list=$AddressList comment=krymr.com address=95.100.110.32 }
+:if ([:len [find where list=$AddressList and address=95.100.110.67]] = 0) do={ add list=$AddressList comment=krymr.com address=95.100.110.67 }
+:if ([:len [find where list=$AddressList and address=95.100.110.75]] = 0) do={ add list=$AddressList comment=krymr.com address=95.100.110.75 }
+:if ([:len [find where list=$AddressList and address=95.100.113.87]] = 0) do={ add list=$AddressList comment=krymr.com address=95.100.113.87 }
 :if ([:len [find where list=$AddressList and address=95.100.123.139]] = 0) do={ add list=$AddressList comment=krymr.com address=95.100.123.139 }
 :if ([:len [find where list=$AddressList and address=95.100.125.189]] = 0) do={ add list=$AddressList comment=krymr.com address=95.100.125.189 }
 :if ([:len [find where list=$AddressList and address=95.100.133.24]] = 0) do={ add list=$AddressList comment=krymr.com address=95.100.133.24 }
@@ -168,15 +180,3 @@
 :if ([:len [find where list=$AddressList and address=99.86.182.17]] = 0) do={ add list=$AddressList comment=krymr.com address=99.86.182.17 }
 :if ([:len [find where list=$AddressList and address=99.86.182.33]] = 0) do={ add list=$AddressList comment=krymr.com address=99.86.182.33 }
 :if ([:len [find where list=$AddressList and address=99.86.182.42]] = 0) do={ add list=$AddressList comment=krymr.com address=99.86.182.42 }
-:if ([:len [find where list=$AddressList and address=99.86.182.51]] = 0) do={ add list=$AddressList comment=krymr.com address=99.86.182.51 }
-:if ([:len [find where list=$AddressList and address=99.86.182.62]] = 0) do={ add list=$AddressList comment=krymr.com address=99.86.182.62 }
-:if ([:len [find where list=$AddressList and address=99.86.182.96]] = 0) do={ add list=$AddressList comment=krymr.com address=99.86.182.96 }
-:if ([:len [find where list=$AddressList and address=99.86.240.10]] = 0) do={ add list=$AddressList comment=krymr.com address=99.86.240.10 }
-:if ([:len [find where list=$AddressList and address=99.86.240.106]] = 0) do={ add list=$AddressList comment=krymr.com address=99.86.240.106 }
-:if ([:len [find where list=$AddressList and address=99.86.240.108]] = 0) do={ add list=$AddressList comment=krymr.com address=99.86.240.108 }
-:if ([:len [find where list=$AddressList and address=99.86.240.124]] = 0) do={ add list=$AddressList comment=krymr.com address=99.86.240.124 }
-:if ([:len [find where list=$AddressList and address=99.86.240.125]] = 0) do={ add list=$AddressList comment=krymr.com address=99.86.240.125 }
-:if ([:len [find where list=$AddressList and address=99.86.240.24]] = 0) do={ add list=$AddressList comment=krymr.com address=99.86.240.24 }
-:if ([:len [find where list=$AddressList and address=99.86.240.31]] = 0) do={ add list=$AddressList comment=krymr.com address=99.86.240.31 }
-:if ([:len [find where list=$AddressList and address=99.86.240.54]] = 0) do={ add list=$AddressList comment=krymr.com address=99.86.240.54 }
-:if ([:len [find where list=$AddressList and address=99.86.38.100]] = 0) do={ add list=$AddressList comment=krymr.com address=99.86.38.100 }

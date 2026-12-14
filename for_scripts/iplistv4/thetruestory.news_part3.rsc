@@ -68,6 +68,10 @@
 :if ([:len [find where list=$AddressList and address=13.32.121.63]] = 0) do={ add list=$AddressList comment=thetruestory.news address=13.32.121.63 }
 :if ([:len [find where list=$AddressList and address=13.32.121.69]] = 0) do={ add list=$AddressList comment=thetruestory.news address=13.32.121.69 }
 :if ([:len [find where list=$AddressList and address=13.32.121.79]] = 0) do={ add list=$AddressList comment=thetruestory.news address=13.32.121.79 }
+:if ([:len [find where list=$AddressList and address=13.32.135.108]] = 0) do={ add list=$AddressList comment=thetruestory.news address=13.32.135.108 }
+:if ([:len [find where list=$AddressList and address=13.32.135.119]] = 0) do={ add list=$AddressList comment=thetruestory.news address=13.32.135.119 }
+:if ([:len [find where list=$AddressList and address=13.32.135.41]] = 0) do={ add list=$AddressList comment=thetruestory.news address=13.32.135.41 }
+:if ([:len [find where list=$AddressList and address=13.32.135.62]] = 0) do={ add list=$AddressList comment=thetruestory.news address=13.32.135.62 }
 :if ([:len [find where list=$AddressList and address=13.32.145.103]] = 0) do={ add list=$AddressList comment=thetruestory.news address=13.32.145.103 }
 :if ([:len [find where list=$AddressList and address=13.32.145.109]] = 0) do={ add list=$AddressList comment=thetruestory.news address=13.32.145.109 }
 :if ([:len [find where list=$AddressList and address=13.32.145.28]] = 0) do={ add list=$AddressList comment=thetruestory.news address=13.32.145.28 }
@@ -176,7 +180,3 @@
 :if ([:len [find where list=$AddressList and address=18.154.41.16]] = 0) do={ add list=$AddressList comment=thetruestory.news address=18.154.41.16 }
 :if ([:len [find where list=$AddressList and address=18.154.41.43]] = 0) do={ add list=$AddressList comment=thetruestory.news address=18.154.41.43 }
 :if ([:len [find where list=$AddressList and address=18.154.41.45]] = 0) do={ add list=$AddressList comment=thetruestory.news address=18.154.41.45 }
-:if ([:len [find where list=$AddressList and address=18.154.41.69]] = 0) do={ add list=$AddressList comment=thetruestory.news address=18.154.41.69 }
-:if ([:len [find where list=$AddressList and address=18.154.41.75]] = 0) do={ add list=$AddressList comment=thetruestory.news address=18.154.41.75 }
-:if ([:len [find where list=$AddressList and address=18.154.41.81]] = 0) do={ add list=$AddressList comment=thetruestory.news address=18.154.41.81 }
-:if ([:len [find where list=$AddressList and address=18.154.41.86]] = 0) do={ add list=$AddressList comment=thetruestory.news address=18.154.41.86 }

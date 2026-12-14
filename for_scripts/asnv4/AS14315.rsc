@@ -28,6 +28,7 @@
 :if ([:len [find where list=$AddressList and address=172.98.209.0/24]] = 0) do={ add list=$AddressList comment=AS14315 address=172.98.209.0/24 }
 :if ([:len [find where list=$AddressList and address=173.0.109.0/24]] = 0) do={ add list=$AddressList comment=AS14315 address=173.0.109.0/24 }
 :if ([:len [find where list=$AddressList and address=173.0.110.0/24]] = 0) do={ add list=$AddressList comment=AS14315 address=173.0.110.0/24 }
+:if ([:len [find where list=$AddressList and address=173.0.97.0/24]] = 0) do={ add list=$AddressList comment=AS14315 address=173.0.97.0/24 }
 :if ([:len [find where list=$AddressList and address=177.202.119.0/24]] = 0) do={ add list=$AddressList comment=AS14315 address=177.202.119.0/24 }
 :if ([:len [find where list=$AddressList and address=179.254.92.0/24]] = 0) do={ add list=$AddressList comment=AS14315 address=179.254.92.0/24 }
 :if ([:len [find where list=$AddressList and address=184.174.20.0/24]] = 0) do={ add list=$AddressList comment=AS14315 address=184.174.20.0/24 }
@@ -59,6 +60,7 @@
 :if ([:len [find where list=$AddressList and address=64.205.73.0/24]] = 0) do={ add list=$AddressList comment=AS14315 address=64.205.73.0/24 }
 :if ([:len [find where list=$AddressList and address=64.50.186.0/24]] = 0) do={ add list=$AddressList comment=AS14315 address=64.50.186.0/24 }
 :if ([:len [find where list=$AddressList and address=65.87.27.0/24]] = 0) do={ add list=$AddressList comment=AS14315 address=65.87.27.0/24 }
+:if ([:len [find where list=$AddressList and address=68.68.252.0/24]] = 0) do={ add list=$AddressList comment=AS14315 address=68.68.252.0/24 }
 :if ([:len [find where list=$AddressList and address=72.14.136.0/24]] = 0) do={ add list=$AddressList comment=AS14315 address=72.14.136.0/24 }
 :if ([:len [find where list=$AddressList and address=74.120.121.0/24]] = 0) do={ add list=$AddressList comment=AS14315 address=74.120.121.0/24 }
 :if ([:len [find where list=$AddressList and address=77.67.88.0/24]] = 0) do={ add list=$AddressList comment=AS14315 address=77.67.88.0/24 }

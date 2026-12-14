@@ -1,5 +1,18 @@
 :global AddressList
 /ip firewall address-list
+:if ([:len [find where list=$AddressList and address=57.144.72.5]] = 0) do={ add list=$AddressList comment=instagram.com address=57.144.72.5 }
+:if ([:len [find where list=$AddressList and address=57.144.74.141]] = 0) do={ add list=$AddressList comment=instagram.com address=57.144.74.141 }
+:if ([:len [find where list=$AddressList and address=57.144.74.192]] = 0) do={ add list=$AddressList comment=instagram.com address=57.144.74.192 }
+:if ([:len [find where list=$AddressList and address=57.144.74.5]] = 0) do={ add list=$AddressList comment=instagram.com address=57.144.74.5 }
+:if ([:len [find where list=$AddressList and address=57.144.78.128]] = 0) do={ add list=$AddressList comment=instagram.com address=57.144.78.128 }
+:if ([:len [find where list=$AddressList and address=57.144.78.141]] = 0) do={ add list=$AddressList comment=instagram.com address=57.144.78.141 }
+:if ([:len [find where list=$AddressList and address=57.144.78.144]] = 0) do={ add list=$AddressList comment=instagram.com address=57.144.78.144 }
+:if ([:len [find where list=$AddressList and address=57.144.78.192]] = 0) do={ add list=$AddressList comment=instagram.com address=57.144.78.192 }
+:if ([:len [find where list=$AddressList and address=57.144.78.34]] = 0) do={ add list=$AddressList comment=instagram.com address=57.144.78.34 }
+:if ([:len [find where list=$AddressList and address=57.144.78.36]] = 0) do={ add list=$AddressList comment=instagram.com address=57.144.78.36 }
+:if ([:len [find where list=$AddressList and address=57.144.78.5]] = 0) do={ add list=$AddressList comment=instagram.com address=57.144.78.5 }
+:if ([:len [find where list=$AddressList and address=57.144.8.192]] = 0) do={ add list=$AddressList comment=instagram.com address=57.144.8.192 }
+:if ([:len [find where list=$AddressList and address=57.144.8.5]] = 0) do={ add list=$AddressList comment=instagram.com address=57.144.8.5 }
 :if ([:len [find where list=$AddressList and address=57.144.80.5]] = 0) do={ add list=$AddressList comment=instagram.com address=57.144.80.5 }
 :if ([:len [find where list=$AddressList and address=57.144.82.5]] = 0) do={ add list=$AddressList comment=instagram.com address=57.144.82.5 }
 :if ([:len [find where list=$AddressList and address=57.144.84.5]] = 0) do={ add list=$AddressList comment=instagram.com address=57.144.84.5 }
@@ -22,6 +35,12 @@
 :if ([:len [find where list=$AddressList and address=57.145.24.192]] = 0) do={ add list=$AddressList comment=instagram.com address=57.145.24.192 }
 :if ([:len [find where list=$AddressList and address=57.145.24.5]] = 0) do={ add list=$AddressList comment=instagram.com address=57.145.24.5 }
 :if ([:len [find where list=$AddressList and address=57.145.28.5]] = 0) do={ add list=$AddressList comment=instagram.com address=57.145.28.5 }
+:if ([:len [find where list=$AddressList and address=57.145.30.5]] = 0) do={ add list=$AddressList comment=instagram.com address=57.145.30.5 }
+:if ([:len [find where list=$AddressList and address=57.145.36.192]] = 0) do={ add list=$AddressList comment=instagram.com address=57.145.36.192 }
+:if ([:len [find where list=$AddressList and address=57.145.36.33]] = 0) do={ add list=$AddressList comment=instagram.com address=57.145.36.33 }
+:if ([:len [find where list=$AddressList and address=57.145.36.34]] = 0) do={ add list=$AddressList comment=instagram.com address=57.145.36.34 }
+:if ([:len [find where list=$AddressList and address=57.145.36.35]] = 0) do={ add list=$AddressList comment=instagram.com address=57.145.36.35 }
+:if ([:len [find where list=$AddressList and address=57.145.36.5]] = 0) do={ add list=$AddressList comment=instagram.com address=57.145.36.5 }
 :if ([:len [find where list=$AddressList and address=57.145.4.128]] = 0) do={ add list=$AddressList comment=instagram.com address=57.145.4.128 }
 :if ([:len [find where list=$AddressList and address=57.145.4.141]] = 0) do={ add list=$AddressList comment=instagram.com address=57.145.4.141 }
 :if ([:len [find where list=$AddressList and address=57.145.4.144]] = 0) do={ add list=$AddressList comment=instagram.com address=57.145.4.144 }

@@ -39,6 +39,7 @@
 :if ([:len [find where list=$AddressList and address=171.22.30.0/24]] = 0) do={ add list=$AddressList comment=AS41745 address=171.22.30.0/24 }
 :if ([:len [find where list=$AddressList and address=178.20.211.0/24]] = 0) do={ add list=$AddressList comment=AS41745 address=178.20.211.0/24 }
 :if ([:len [find where list=$AddressList and address=178.251.205.0/24]] = 0) do={ add list=$AddressList comment=AS41745 address=178.251.205.0/24 }
+:if ([:len [find where list=$AddressList and address=178.251.206.0/24]] = 0) do={ add list=$AddressList comment=AS41745 address=178.251.206.0/24 }
 :if ([:len [find where list=$AddressList and address=185.106.97.0/24]] = 0) do={ add list=$AddressList comment=AS41745 address=185.106.97.0/24 }
 :if ([:len [find where list=$AddressList and address=185.106.98.0/23]] = 0) do={ add list=$AddressList comment=AS41745 address=185.106.98.0/23 }
 :if ([:len [find where list=$AddressList and address=185.112.56.0/23]] = 0) do={ add list=$AddressList comment=AS41745 address=185.112.56.0/23 }
@@ -62,6 +63,7 @@
 :if ([:len [find where list=$AddressList and address=185.88.101.0/24]] = 0) do={ add list=$AddressList comment=AS41745 address=185.88.101.0/24 }
 :if ([:len [find where list=$AddressList and address=185.88.36.0/23]] = 0) do={ add list=$AddressList comment=AS41745 address=185.88.36.0/23 }
 :if ([:len [find where list=$AddressList and address=185.95.231.0/24]] = 0) do={ add list=$AddressList comment=AS41745 address=185.95.231.0/24 }
+:if ([:len [find where list=$AddressList and address=187.52.41.0/24]] = 0) do={ add list=$AddressList comment=AS41745 address=187.52.41.0/24 }
 :if ([:len [find where list=$AddressList and address=188.92.28.0/24]] = 0) do={ add list=$AddressList comment=AS41745 address=188.92.28.0/24 }
 :if ([:len [find where list=$AddressList and address=189.12.51.0/24]] = 0) do={ add list=$AddressList comment=AS41745 address=189.12.51.0/24 }
 :if ([:len [find where list=$AddressList and address=189.12.54.0/23]] = 0) do={ add list=$AddressList comment=AS41745 address=189.12.54.0/23 }

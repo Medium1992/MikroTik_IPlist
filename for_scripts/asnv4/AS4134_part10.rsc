@@ -1,5 +1,16 @@
 :global AddressList
 /ip firewall address-list
+:if ([:len [find where list=$AddressList and address=117.25.188.0/22]] = 0) do={ add list=$AddressList comment=AS4134 address=117.25.188.0/22 }
+:if ([:len [find where list=$AddressList and address=117.25.192.0/18]] = 0) do={ add list=$AddressList comment=AS4134 address=117.25.192.0/18 }
+:if ([:len [find where list=$AddressList and address=117.25.64.0/19]] = 0) do={ add list=$AddressList comment=AS4134 address=117.25.64.0/19 }
+:if ([:len [find where list=$AddressList and address=117.25.96.0/21]] = 0) do={ add list=$AddressList comment=AS4134 address=117.25.96.0/21 }
+:if ([:len [find where list=$AddressList and address=117.26.0.0/16]] = 0) do={ add list=$AddressList comment=AS4134 address=117.26.0.0/16 }
+:if ([:len [find where list=$AddressList and address=117.27.0.0/17]] = 0) do={ add list=$AddressList comment=AS4134 address=117.27.0.0/17 }
+:if ([:len [find where list=$AddressList and address=117.27.128.0/22]] = 0) do={ add list=$AddressList comment=AS4134 address=117.27.128.0/22 }
+:if ([:len [find where list=$AddressList and address=117.27.134.0/24]] = 0) do={ add list=$AddressList comment=AS4134 address=117.27.134.0/24 }
+:if ([:len [find where list=$AddressList and address=117.27.160.0/19]] = 0) do={ add list=$AddressList comment=AS4134 address=117.27.160.0/19 }
+:if ([:len [find where list=$AddressList and address=117.27.192.0/19]] = 0) do={ add list=$AddressList comment=AS4134 address=117.27.192.0/19 }
+:if ([:len [find where list=$AddressList and address=117.27.252.0/24]] = 0) do={ add list=$AddressList comment=AS4134 address=117.27.252.0/24 }
 :if ([:len [find where list=$AddressList and address=117.28.0.0/17]] = 0) do={ add list=$AddressList comment=AS4134 address=117.28.0.0/17 }
 :if ([:len [find where list=$AddressList and address=117.28.128.0/18]] = 0) do={ add list=$AddressList comment=AS4134 address=117.28.128.0/18 }
 :if ([:len [find where list=$AddressList and address=117.28.192.0/19]] = 0) do={ add list=$AddressList comment=AS4134 address=117.28.192.0/19 }
@@ -169,14 +180,3 @@
 :if ([:len [find where list=$AddressList and address=117.66.244.0/22]] = 0) do={ add list=$AddressList comment=AS4134 address=117.66.244.0/22 }
 :if ([:len [find where list=$AddressList and address=117.66.248.0/21]] = 0) do={ add list=$AddressList comment=AS4134 address=117.66.248.0/21 }
 :if ([:len [find where list=$AddressList and address=117.66.58.0/23]] = 0) do={ add list=$AddressList comment=AS4134 address=117.66.58.0/23 }
-:if ([:len [find where list=$AddressList and address=117.66.60.0/22]] = 0) do={ add list=$AddressList comment=AS4134 address=117.66.60.0/22 }
-:if ([:len [find where list=$AddressList and address=117.66.64.0/18]] = 0) do={ add list=$AddressList comment=AS4134 address=117.66.64.0/18 }
-:if ([:len [find where list=$AddressList and address=117.67.0.0/16]] = 0) do={ add list=$AddressList comment=AS4134 address=117.67.0.0/16 }
-:if ([:len [find where list=$AddressList and address=117.68.128.0/17]] = 0) do={ add list=$AddressList comment=AS4134 address=117.68.128.0/17 }
-:if ([:len [find where list=$AddressList and address=117.68.40.0/22]] = 0) do={ add list=$AddressList comment=AS4134 address=117.68.40.0/22 }
-:if ([:len [find where list=$AddressList and address=117.68.60.0/22]] = 0) do={ add list=$AddressList comment=AS4134 address=117.68.60.0/22 }
-:if ([:len [find where list=$AddressList and address=117.69.0.0/16]] = 0) do={ add list=$AddressList comment=AS4134 address=117.69.0.0/16 }
-:if ([:len [find where list=$AddressList and address=117.70.0.0/16]] = 0) do={ add list=$AddressList comment=AS4134 address=117.70.0.0/16 }
-:if ([:len [find where list=$AddressList and address=117.71.128.0/17]] = 0) do={ add list=$AddressList comment=AS4134 address=117.71.128.0/17 }
-:if ([:len [find where list=$AddressList and address=117.71.16.0/20]] = 0) do={ add list=$AddressList comment=AS4134 address=117.71.16.0/20 }
-:if ([:len [find where list=$AddressList and address=117.71.32.0/19]] = 0) do={ add list=$AddressList comment=AS4134 address=117.71.32.0/19 }

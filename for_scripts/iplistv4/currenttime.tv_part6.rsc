@@ -1,5 +1,10 @@
 :global AddressList
 /ip firewall address-list
+:if ([:len [find where list=$AddressList and address=18.245.46.103]] = 0) do={ add list=$AddressList comment=currenttime.tv address=18.245.46.103 }
+:if ([:len [find where list=$AddressList and address=18.245.46.31]] = 0) do={ add list=$AddressList comment=currenttime.tv address=18.245.46.31 }
+:if ([:len [find where list=$AddressList and address=18.245.46.35]] = 0) do={ add list=$AddressList comment=currenttime.tv address=18.245.46.35 }
+:if ([:len [find where list=$AddressList and address=18.245.46.59]] = 0) do={ add list=$AddressList comment=currenttime.tv address=18.245.46.59 }
+:if ([:len [find where list=$AddressList and address=18.65.159.118]] = 0) do={ add list=$AddressList comment=currenttime.tv address=18.65.159.118 }
 :if ([:len [find where list=$AddressList and address=18.65.159.128]] = 0) do={ add list=$AddressList comment=currenttime.tv address=18.65.159.128 }
 :if ([:len [find where list=$AddressList and address=18.65.159.29]] = 0) do={ add list=$AddressList comment=currenttime.tv address=18.65.159.29 }
 :if ([:len [find where list=$AddressList and address=18.65.159.5]] = 0) do={ add list=$AddressList comment=currenttime.tv address=18.65.159.5 }
@@ -175,8 +180,3 @@
 :if ([:len [find where list=$AddressList and address=190.98.160.144]] = 0) do={ add list=$AddressList comment=currenttime.tv address=190.98.160.144 }
 :if ([:len [find where list=$AddressList and address=190.98.160.147]] = 0) do={ add list=$AddressList comment=currenttime.tv address=190.98.160.147 }
 :if ([:len [find where list=$AddressList and address=190.98.160.153]] = 0) do={ add list=$AddressList comment=currenttime.tv address=190.98.160.153 }
-:if ([:len [find where list=$AddressList and address=190.98.160.161]] = 0) do={ add list=$AddressList comment=currenttime.tv address=190.98.160.161 }
-:if ([:len [find where list=$AddressList and address=190.98.161.56]] = 0) do={ add list=$AddressList comment=currenttime.tv address=190.98.161.56 }
-:if ([:len [find where list=$AddressList and address=190.98.161.73]] = 0) do={ add list=$AddressList comment=currenttime.tv address=190.98.161.73 }
-:if ([:len [find where list=$AddressList and address=2.16.1.136]] = 0) do={ add list=$AddressList comment=currenttime.tv address=2.16.1.136 }
-:if ([:len [find where list=$AddressList and address=2.16.1.137]] = 0) do={ add list=$AddressList comment=currenttime.tv address=2.16.1.137 }

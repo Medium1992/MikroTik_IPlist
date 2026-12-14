@@ -8,7 +8,6 @@
 :if ([:len [find where list=$AddressList and address=151.243.32.0/24]] = 0) do={ add list=$AddressList comment=AS215607 address=151.243.32.0/24 }
 :if ([:len [find where list=$AddressList and address=151.245.165.0/24]] = 0) do={ add list=$AddressList comment=AS215607 address=151.245.165.0/24 }
 :if ([:len [find where list=$AddressList and address=159.200.206.0/24]] = 0) do={ add list=$AddressList comment=AS215607 address=159.200.206.0/24 }
-:if ([:len [find where list=$AddressList and address=162.141.179.0/24]] = 0) do={ add list=$AddressList comment=AS215607 address=162.141.179.0/24 }
 :if ([:len [find where list=$AddressList and address=167.148.248.0/24]] = 0) do={ add list=$AddressList comment=AS215607 address=167.148.248.0/24 }
 :if ([:len [find where list=$AddressList and address=168.199.154.0/23]] = 0) do={ add list=$AddressList comment=AS215607 address=168.199.154.0/23 }
 :if ([:len [find where list=$AddressList and address=168.222.5.0/24]] = 0) do={ add list=$AddressList comment=AS215607 address=168.222.5.0/24 }
@@ -36,7 +35,6 @@
 :if ([:len [find where list=$AddressList and address=31.58.144.0/24]] = 0) do={ add list=$AddressList comment=AS215607 address=31.58.144.0/24 }
 :if ([:len [find where list=$AddressList and address=37.202.201.0/24]] = 0) do={ add list=$AddressList comment=AS215607 address=37.202.201.0/24 }
 :if ([:len [find where list=$AddressList and address=40.183.144.0/24]] = 0) do={ add list=$AddressList comment=AS215607 address=40.183.144.0/24 }
-:if ([:len [find where list=$AddressList and address=40.27.23.0/24]] = 0) do={ add list=$AddressList comment=AS215607 address=40.27.23.0/24 }
 :if ([:len [find where list=$AddressList and address=45.56.193.0/24]] = 0) do={ add list=$AddressList comment=AS215607 address=45.56.193.0/24 }
 :if ([:len [find where list=$AddressList and address=45.56.200.0/24]] = 0) do={ add list=$AddressList comment=AS215607 address=45.56.200.0/24 }
 :if ([:len [find where list=$AddressList and address=5.175.128.0/24]] = 0) do={ add list=$AddressList comment=AS215607 address=5.175.128.0/24 }

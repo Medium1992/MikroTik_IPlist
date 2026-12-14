@@ -48,6 +48,7 @@
 :if ([:len [find where list=$AddressList and address=104.85.17.209]] = 0) do={ add list=$AddressList comment=netflix.com address=104.85.17.209 }
 :if ([:len [find where list=$AddressList and address=104.85.28.164]] = 0) do={ add list=$AddressList comment=netflix.com address=104.85.28.164 }
 :if ([:len [find where list=$AddressList and address=104.86.33.53]] = 0) do={ add list=$AddressList comment=netflix.com address=104.86.33.53 }
+:if ([:len [find where list=$AddressList and address=104.86.45.41]] = 0) do={ add list=$AddressList comment=netflix.com address=104.86.45.41 }
 :if ([:len [find where list=$AddressList and address=104.87.211.107]] = 0) do={ add list=$AddressList comment=netflix.com address=104.87.211.107 }
 :if ([:len [find where list=$AddressList and address=104.87.219.47]] = 0) do={ add list=$AddressList comment=netflix.com address=104.87.219.47 }
 :if ([:len [find where list=$AddressList and address=104.90.65.184]] = 0) do={ add list=$AddressList comment=netflix.com address=104.90.65.184 }
@@ -179,4 +180,3 @@
 :if ([:len [find where list=$AddressList and address=189.233.247.3]] = 0) do={ add list=$AddressList comment=netflix.com address=189.233.247.3 }
 :if ([:len [find where list=$AddressList and address=189.233.247.5]] = 0) do={ add list=$AddressList comment=netflix.com address=189.233.247.5 }
 :if ([:len [find where list=$AddressList and address=189.233.247.7]] = 0) do={ add list=$AddressList comment=netflix.com address=189.233.247.7 }
-:if ([:len [find where list=$AddressList and address=189.247.0.43]] = 0) do={ add list=$AddressList comment=netflix.com address=189.247.0.43 }

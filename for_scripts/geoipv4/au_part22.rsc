@@ -1,5 +1,9 @@
 :global AddressList
 /ip firewall address-list
+:if ([:len [find where list=$AddressList and address=130.176.212.0/25]] = 0) do={ add list=$AddressList comment=au address=130.176.212.0/25 }
+:if ([:len [find where list=$AddressList and address=130.176.212.128/26]] = 0) do={ add list=$AddressList comment=au address=130.176.212.128/26 }
+:if ([:len [find where list=$AddressList and address=130.194.0.0/16]] = 0) do={ add list=$AddressList comment=au address=130.194.0.0/16 }
+:if ([:len [find where list=$AddressList and address=130.195.224.0/20]] = 0) do={ add list=$AddressList comment=au address=130.195.224.0/20 }
 :if ([:len [find where list=$AddressList and address=130.198.0.0/16]] = 0) do={ add list=$AddressList comment=au address=130.198.0.0/16 }
 :if ([:len [find where list=$AddressList and address=130.220.0.0/16]] = 0) do={ add list=$AddressList comment=au address=130.220.0.0/16 }
 :if ([:len [find where list=$AddressList and address=130.248.118.0/23]] = 0) do={ add list=$AddressList comment=au address=130.248.118.0/23 }
@@ -176,7 +180,3 @@
 :if ([:len [find where list=$AddressList and address=134.159.125.72/29]] = 0) do={ add list=$AddressList comment=au address=134.159.125.72/29 }
 :if ([:len [find where list=$AddressList and address=134.159.125.80/28]] = 0) do={ add list=$AddressList comment=au address=134.159.125.80/28 }
 :if ([:len [find where list=$AddressList and address=134.159.125.96/27]] = 0) do={ add list=$AddressList comment=au address=134.159.125.96/27 }
-:if ([:len [find where list=$AddressList and address=134.159.126.0/23]] = 0) do={ add list=$AddressList comment=au address=134.159.126.0/23 }
-:if ([:len [find where list=$AddressList and address=134.159.130.0/23]] = 0) do={ add list=$AddressList comment=au address=134.159.130.0/23 }
-:if ([:len [find where list=$AddressList and address=134.159.132.0/23]] = 0) do={ add list=$AddressList comment=au address=134.159.132.0/23 }
-:if ([:len [find where list=$AddressList and address=134.159.141.0/24]] = 0) do={ add list=$AddressList comment=au address=134.159.141.0/24 }

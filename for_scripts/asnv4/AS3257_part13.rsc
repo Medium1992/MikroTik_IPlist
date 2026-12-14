@@ -1,5 +1,13 @@
 :global AddressList
 /ip firewall address-list
+:if ([:len [find where list=$AddressList and address=66.234.224.0/22]] = 0) do={ add list=$AddressList comment=AS3257 address=66.234.224.0/22 }
+:if ([:len [find where list=$AddressList and address=66.234.228.0/24]] = 0) do={ add list=$AddressList comment=AS3257 address=66.234.228.0/24 }
+:if ([:len [find where list=$AddressList and address=66.234.232.0/22]] = 0) do={ add list=$AddressList comment=AS3257 address=66.234.232.0/22 }
+:if ([:len [find where list=$AddressList and address=66.234.239.0/24]] = 0) do={ add list=$AddressList comment=AS3257 address=66.234.239.0/24 }
+:if ([:len [find where list=$AddressList and address=66.234.243.0/24]] = 0) do={ add list=$AddressList comment=AS3257 address=66.234.243.0/24 }
+:if ([:len [find where list=$AddressList and address=66.234.245.0/24]] = 0) do={ add list=$AddressList comment=AS3257 address=66.234.245.0/24 }
+:if ([:len [find where list=$AddressList and address=66.234.247.0/24]] = 0) do={ add list=$AddressList comment=AS3257 address=66.234.247.0/24 }
+:if ([:len [find where list=$AddressList and address=66.234.251.0/24]] = 0) do={ add list=$AddressList comment=AS3257 address=66.234.251.0/24 }
 :if ([:len [find where list=$AddressList and address=66.234.252.0/24]] = 0) do={ add list=$AddressList comment=AS3257 address=66.234.252.0/24 }
 :if ([:len [find where list=$AddressList and address=66.234.254.0/24]] = 0) do={ add list=$AddressList comment=AS3257 address=66.234.254.0/24 }
 :if ([:len [find where list=$AddressList and address=66.253.0.0/23]] = 0) do={ add list=$AddressList comment=AS3257 address=66.253.0.0/23 }
@@ -168,15 +176,7 @@
 :if ([:len [find where list=$AddressList and address=68.164.140.0/24]] = 0) do={ add list=$AddressList comment=AS3257 address=68.164.140.0/24 }
 :if ([:len [find where list=$AddressList and address=68.164.142.0/24]] = 0) do={ add list=$AddressList comment=AS3257 address=68.164.142.0/24 }
 :if ([:len [find where list=$AddressList and address=68.164.162.0/23]] = 0) do={ add list=$AddressList comment=AS3257 address=68.164.162.0/23 }
-:if ([:len [find where list=$AddressList and address=68.164.168.0/21]] = 0) do={ add list=$AddressList comment=AS3257 address=68.164.168.0/21 }
-:if ([:len [find where list=$AddressList and address=68.164.184.0/23]] = 0) do={ add list=$AddressList comment=AS3257 address=68.164.184.0/23 }
-:if ([:len [find where list=$AddressList and address=68.164.186.0/24]] = 0) do={ add list=$AddressList comment=AS3257 address=68.164.186.0/24 }
-:if ([:len [find where list=$AddressList and address=68.164.188.0/22]] = 0) do={ add list=$AddressList comment=AS3257 address=68.164.188.0/22 }
+:if ([:len [find where list=$AddressList and address=68.164.172.0/22]] = 0) do={ add list=$AddressList comment=AS3257 address=68.164.172.0/22 }
+:if ([:len [find where list=$AddressList and address=68.164.184.0/21]] = 0) do={ add list=$AddressList comment=AS3257 address=68.164.184.0/21 }
 :if ([:len [find where list=$AddressList and address=68.164.19.0/24]] = 0) do={ add list=$AddressList comment=AS3257 address=68.164.19.0/24 }
 :if ([:len [find where list=$AddressList and address=68.164.210.0/24]] = 0) do={ add list=$AddressList comment=AS3257 address=68.164.210.0/24 }
-:if ([:len [find where list=$AddressList and address=68.164.219.0/24]] = 0) do={ add list=$AddressList comment=AS3257 address=68.164.219.0/24 }
-:if ([:len [find where list=$AddressList and address=68.164.223.0/24]] = 0) do={ add list=$AddressList comment=AS3257 address=68.164.223.0/24 }
-:if ([:len [find where list=$AddressList and address=68.164.24.0/23]] = 0) do={ add list=$AddressList comment=AS3257 address=68.164.24.0/23 }
-:if ([:len [find where list=$AddressList and address=68.164.240.0/22]] = 0) do={ add list=$AddressList comment=AS3257 address=68.164.240.0/22 }
-:if ([:len [find where list=$AddressList and address=68.164.248.0/22]] = 0) do={ add list=$AddressList comment=AS3257 address=68.164.248.0/22 }
-:if ([:len [find where list=$AddressList and address=68.164.28.0/22]] = 0) do={ add list=$AddressList comment=AS3257 address=68.164.28.0/22 }

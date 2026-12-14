@@ -1,5 +1,9 @@
 :global AddressList
 /ip firewall address-list
+:if ([:len [find where list=$AddressList and address=23.217.130.31]] = 0) do={ add list=$AddressList comment=bbc.com address=23.217.130.31 }
+:if ([:len [find where list=$AddressList and address=23.217.230.243]] = 0) do={ add list=$AddressList comment=bbc.com address=23.217.230.243 }
+:if ([:len [find where list=$AddressList and address=23.217.4.164]] = 0) do={ add list=$AddressList comment=bbc.com address=23.217.4.164 }
+:if ([:len [find where list=$AddressList and address=23.217.48.148]] = 0) do={ add list=$AddressList comment=bbc.com address=23.217.48.148 }
 :if ([:len [find where list=$AddressList and address=23.217.48.30]] = 0) do={ add list=$AddressList comment=bbc.com address=23.217.48.30 }
 :if ([:len [find where list=$AddressList and address=23.217.72.188]] = 0) do={ add list=$AddressList comment=bbc.com address=23.217.72.188 }
 :if ([:len [find where list=$AddressList and address=23.217.76.177]] = 0) do={ add list=$AddressList comment=bbc.com address=23.217.76.177 }
@@ -176,7 +180,3 @@
 :if ([:len [find where list=$AddressList and address=23.56.28.176]] = 0) do={ add list=$AddressList comment=bbc.com address=23.56.28.176 }
 :if ([:len [find where list=$AddressList and address=23.57.206.85]] = 0) do={ add list=$AddressList comment=bbc.com address=23.57.206.85 }
 :if ([:len [find where list=$AddressList and address=23.57.4.201]] = 0) do={ add list=$AddressList comment=bbc.com address=23.57.4.201 }
-:if ([:len [find where list=$AddressList and address=23.57.4.36]] = 0) do={ add list=$AddressList comment=bbc.com address=23.57.4.36 }
-:if ([:len [find where list=$AddressList and address=23.57.80.246]] = 0) do={ add list=$AddressList comment=bbc.com address=23.57.80.246 }
-:if ([:len [find where list=$AddressList and address=23.58.100.179]] = 0) do={ add list=$AddressList comment=bbc.com address=23.58.100.179 }
-:if ([:len [find where list=$AddressList and address=23.58.104.176]] = 0) do={ add list=$AddressList comment=bbc.com address=23.58.104.176 }

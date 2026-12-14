@@ -1,5 +1,9 @@
 :global AddressList
 /ip firewall address-list
+:if ([:len [find where list=$AddressList and address=184.25.31.113]] = 0) do={ add list=$AddressList comment=krymr.com address=184.25.31.113 }
+:if ([:len [find where list=$AddressList and address=184.25.5.127]] = 0) do={ add list=$AddressList comment=krymr.com address=184.25.5.127 }
+:if ([:len [find where list=$AddressList and address=184.25.7.196]] = 0) do={ add list=$AddressList comment=krymr.com address=184.25.7.196 }
+:if ([:len [find where list=$AddressList and address=184.26.127.67]] = 0) do={ add list=$AddressList comment=krymr.com address=184.26.127.67 }
 :if ([:len [find where list=$AddressList and address=184.26.127.80]] = 0) do={ add list=$AddressList comment=krymr.com address=184.26.127.80 }
 :if ([:len [find where list=$AddressList and address=184.26.14.118]] = 0) do={ add list=$AddressList comment=krymr.com address=184.26.14.118 }
 :if ([:len [find where list=$AddressList and address=184.27.111.177]] = 0) do={ add list=$AddressList comment=krymr.com address=184.27.111.177 }
@@ -176,7 +180,3 @@
 :if ([:len [find where list=$AddressList and address=2.18.20.136]] = 0) do={ add list=$AddressList comment=krymr.com address=2.18.20.136 }
 :if ([:len [find where list=$AddressList and address=2.18.20.145]] = 0) do={ add list=$AddressList comment=krymr.com address=2.18.20.145 }
 :if ([:len [find where list=$AddressList and address=2.18.220.104]] = 0) do={ add list=$AddressList comment=krymr.com address=2.18.220.104 }
-:if ([:len [find where list=$AddressList and address=2.18.244.15]] = 0) do={ add list=$AddressList comment=krymr.com address=2.18.244.15 }
-:if ([:len [find where list=$AddressList and address=2.18.244.21]] = 0) do={ add list=$AddressList comment=krymr.com address=2.18.244.21 }
-:if ([:len [find where list=$AddressList and address=2.18.244.23]] = 0) do={ add list=$AddressList comment=krymr.com address=2.18.244.23 }
-:if ([:len [find where list=$AddressList and address=2.18.244.24]] = 0) do={ add list=$AddressList comment=krymr.com address=2.18.244.24 }

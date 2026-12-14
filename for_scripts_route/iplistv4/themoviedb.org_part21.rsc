@@ -2,6 +2,10 @@
 :global RouteTab
 :global GateWay
 /ip route
+:if ([:len [/ip/route/find dst-address=3.162.38.113 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=3.162.38.113 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=themoviedb.org }
+:if ([:len [/ip/route/find dst-address=3.162.38.125 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=3.162.38.125 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=themoviedb.org }
+:if ([:len [/ip/route/find dst-address=3.162.38.3 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=3.162.38.3 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=themoviedb.org }
+:if ([:len [/ip/route/find dst-address=3.162.38.31 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=3.162.38.31 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=themoviedb.org }
 :if ([:len [/ip/route/find dst-address=3.162.38.49 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=3.162.38.49 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=themoviedb.org }
 :if ([:len [/ip/route/find dst-address=3.162.38.66 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=3.162.38.66 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=themoviedb.org }
 :if ([:len [/ip/route/find dst-address=3.162.38.96 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=3.162.38.96 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=themoviedb.org }
@@ -98,7 +102,3 @@
 :if ([:len [/ip/route/find dst-address=3.164.92.107 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=3.164.92.107 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=themoviedb.org }
 :if ([:len [/ip/route/find dst-address=3.164.92.46 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=3.164.92.46 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=themoviedb.org }
 :if ([:len [/ip/route/find dst-address=3.164.92.57 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=3.164.92.57 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=themoviedb.org }
-:if ([:len [/ip/route/find dst-address=3.164.92.82 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=3.164.92.82 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=themoviedb.org }
-:if ([:len [/ip/route/find dst-address=3.165.102.121 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=3.165.102.121 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=themoviedb.org }
-:if ([:len [/ip/route/find dst-address=3.165.102.45 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=3.165.102.45 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=themoviedb.org }
-:if ([:len [/ip/route/find dst-address=3.165.102.47 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=3.165.102.47 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=themoviedb.org }

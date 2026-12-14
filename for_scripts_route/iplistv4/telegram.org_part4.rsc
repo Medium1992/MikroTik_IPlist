@@ -2,6 +2,8 @@
 :global RouteTab
 :global GateWay
 /ip route
+:if ([:len [/ip/route/find dst-address=3.69.1.198 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=3.69.1.198 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=telegram.org }
+:if ([:len [/ip/route/find dst-address=3.71.214.142 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=3.71.214.142 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=telegram.org }
 :if ([:len [/ip/route/find dst-address=3.72.148.84 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=3.72.148.84 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=telegram.org }
 :if ([:len [/ip/route/find dst-address=3.72.171.88 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=3.72.171.88 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=telegram.org }
 :if ([:len [/ip/route/find dst-address=3.72.22.14 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=3.72.22.14 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=telegram.org }
@@ -28,6 +30,7 @@
 :if ([:len [/ip/route/find dst-address=52.28.133.13 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=52.28.133.13 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=telegram.org }
 :if ([:len [/ip/route/find dst-address=52.28.161.154 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=52.28.161.154 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=telegram.org }
 :if ([:len [/ip/route/find dst-address=52.28.239.32 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=52.28.239.32 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=telegram.org }
+:if ([:len [/ip/route/find dst-address=52.29.142.106 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=52.29.142.106 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=telegram.org }
 :if ([:len [/ip/route/find dst-address=52.57.114.196 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=52.57.114.196 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=telegram.org }
 :if ([:len [/ip/route/find dst-address=52.57.18.104 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=52.57.18.104 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=telegram.org }
 :if ([:len [/ip/route/find dst-address=52.59.155.110 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=52.59.155.110 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=telegram.org }
@@ -67,6 +70,7 @@
 :if ([:len [/ip/route/find dst-address=63.182.19.208 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=63.182.19.208 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=telegram.org }
 :if ([:len [/ip/route/find dst-address=63.182.25.117 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=63.182.25.117 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=telegram.org }
 :if ([:len [/ip/route/find dst-address=63.182.6.95 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=63.182.6.95 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=telegram.org }
+:if ([:len [/ip/route/find dst-address=63.182.69.199 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=63.182.69.199 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=telegram.org }
 :if ([:len [/ip/route/find dst-address=63.183.127.2 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=63.183.127.2 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=telegram.org }
 :if ([:len [/ip/route/find dst-address=63.183.248.225 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=63.183.248.225 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=telegram.org }
 :if ([:len [/ip/route/find dst-address=63.183.53.48 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=63.183.53.48 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=telegram.org }
@@ -98,7 +102,3 @@
 :if ([:len [/ip/route/find dst-address=63.188.11.126 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=63.188.11.126 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=telegram.org }
 :if ([:len [/ip/route/find dst-address=63.188.127.134 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=63.188.127.134 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=telegram.org }
 :if ([:len [/ip/route/find dst-address=63.188.90.209 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=63.188.90.209 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=telegram.org }
-:if ([:len [/ip/route/find dst-address=63.189.55.160 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=63.189.55.160 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=telegram.org }
-:if ([:len [/ip/route/find dst-address=63.189.89.56 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=63.189.89.56 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=telegram.org }
-:if ([:len [/ip/route/find dst-address=63.190.7.66 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=63.190.7.66 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=telegram.org }
-:if ([:len [/ip/route/find dst-address=64.233.161.121 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=64.233.161.121 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=telegram.org }

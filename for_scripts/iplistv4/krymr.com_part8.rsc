@@ -1,5 +1,9 @@
 :global AddressList
 /ip firewall address-list
+:if ([:len [find where list=$AddressList and address=2.22.129.90]] = 0) do={ add list=$AddressList comment=krymr.com address=2.22.129.90 }
+:if ([:len [find where list=$AddressList and address=2.22.141.139]] = 0) do={ add list=$AddressList comment=krymr.com address=2.22.141.139 }
+:if ([:len [find where list=$AddressList and address=2.22.145.24]] = 0) do={ add list=$AddressList comment=krymr.com address=2.22.145.24 }
+:if ([:len [find where list=$AddressList and address=2.22.145.29]] = 0) do={ add list=$AddressList comment=krymr.com address=2.22.145.29 }
 :if ([:len [find where list=$AddressList and address=2.22.145.4]] = 0) do={ add list=$AddressList comment=krymr.com address=2.22.145.4 }
 :if ([:len [find where list=$AddressList and address=2.22.145.71]] = 0) do={ add list=$AddressList comment=krymr.com address=2.22.145.71 }
 :if ([:len [find where list=$AddressList and address=2.22.145.85]] = 0) do={ add list=$AddressList comment=krymr.com address=2.22.145.85 }
@@ -176,7 +180,3 @@
 :if ([:len [find where list=$AddressList and address=23.194.209.231]] = 0) do={ add list=$AddressList comment=krymr.com address=23.194.209.231 }
 :if ([:len [find where list=$AddressList and address=23.194.24.10]] = 0) do={ add list=$AddressList comment=krymr.com address=23.194.24.10 }
 :if ([:len [find where list=$AddressList and address=23.194.85.126]] = 0) do={ add list=$AddressList comment=krymr.com address=23.194.85.126 }
-:if ([:len [find where list=$AddressList and address=23.194.98.44]] = 0) do={ add list=$AddressList comment=krymr.com address=23.194.98.44 }
-:if ([:len [find where list=$AddressList and address=23.195.71.254]] = 0) do={ add list=$AddressList comment=krymr.com address=23.195.71.254 }
-:if ([:len [find where list=$AddressList and address=23.195.81.160]] = 0) do={ add list=$AddressList comment=krymr.com address=23.195.81.160 }
-:if ([:len [find where list=$AddressList and address=23.195.81.179]] = 0) do={ add list=$AddressList comment=krymr.com address=23.195.81.179 }

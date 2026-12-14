@@ -9,7 +9,6 @@
 :if ([:len [find where list=$AddressList and address=176.53.126.0/23]] = 0) do={ add list=$AddressList comment=AS42926 address=176.53.126.0/23 }
 :if ([:len [find where list=$AddressList and address=176.53.18.0/23]] = 0) do={ add list=$AddressList comment=AS42926 address=176.53.18.0/23 }
 :if ([:len [find where list=$AddressList and address=176.53.20.0/23]] = 0) do={ add list=$AddressList comment=AS42926 address=176.53.20.0/23 }
-:if ([:len [find where list=$AddressList and address=176.53.23.0/24]] = 0) do={ add list=$AddressList comment=AS42926 address=176.53.23.0/24 }
 :if ([:len [find where list=$AddressList and address=176.53.32.0/24]] = 0) do={ add list=$AddressList comment=AS42926 address=176.53.32.0/24 }
 :if ([:len [find where list=$AddressList and address=176.53.34.0/24]] = 0) do={ add list=$AddressList comment=AS42926 address=176.53.34.0/24 }
 :if ([:len [find where list=$AddressList and address=176.53.37.0/24]] = 0) do={ add list=$AddressList comment=AS42926 address=176.53.37.0/24 }
@@ -55,6 +54,7 @@
 :if ([:len [find where list=$AddressList and address=213.128.88.0/24]] = 0) do={ add list=$AddressList comment=AS42926 address=213.128.88.0/24 }
 :if ([:len [find where list=$AddressList and address=213.128.93.0/24]] = 0) do={ add list=$AddressList comment=AS42926 address=213.128.93.0/24 }
 :if ([:len [find where list=$AddressList and address=213.128.94.0/23]] = 0) do={ add list=$AddressList comment=AS42926 address=213.128.94.0/23 }
+:if ([:len [find where list=$AddressList and address=23.252.66.0/24]] = 0) do={ add list=$AddressList comment=AS42926 address=23.252.66.0/24 }
 :if ([:len [find where list=$AddressList and address=31.210.112.0/24]] = 0) do={ add list=$AddressList comment=AS42926 address=31.210.112.0/24 }
 :if ([:len [find where list=$AddressList and address=31.210.64.0/20]] = 0) do={ add list=$AddressList comment=AS42926 address=31.210.64.0/20 }
 :if ([:len [find where list=$AddressList and address=31.210.80.0/21]] = 0) do={ add list=$AddressList comment=AS42926 address=31.210.80.0/21 }

@@ -1,5 +1,9 @@
 :global AddressList
 /ip firewall address-list
+:if ([:len [find where list=$AddressList and address=198.25.3.0/24]] = 0) do={ add list=$AddressList comment=AS721 address=198.25.3.0/24 }
+:if ([:len [find where list=$AddressList and address=198.25.32.0/20]] = 0) do={ add list=$AddressList comment=AS721 address=198.25.32.0/20 }
+:if ([:len [find where list=$AddressList and address=198.25.4.0/22]] = 0) do={ add list=$AddressList comment=AS721 address=198.25.4.0/22 }
+:if ([:len [find where list=$AddressList and address=198.25.48.0/21]] = 0) do={ add list=$AddressList comment=AS721 address=198.25.48.0/21 }
 :if ([:len [find where list=$AddressList and address=198.25.56.0/22]] = 0) do={ add list=$AddressList comment=AS721 address=198.25.56.0/22 }
 :if ([:len [find where list=$AddressList and address=198.25.60.0/23]] = 0) do={ add list=$AddressList comment=AS721 address=198.25.60.0/23 }
 :if ([:len [find where list=$AddressList and address=198.25.62.0/24]] = 0) do={ add list=$AddressList comment=AS721 address=198.25.62.0/24 }
@@ -176,7 +180,3 @@
 :if ([:len [find where list=$AddressList and address=199.225.6.0/23]] = 0) do={ add list=$AddressList comment=AS721 address=199.225.6.0/23 }
 :if ([:len [find where list=$AddressList and address=199.225.8.0/21]] = 0) do={ add list=$AddressList comment=AS721 address=199.225.8.0/21 }
 :if ([:len [find where list=$AddressList and address=199.251.0.0/21]] = 0) do={ add list=$AddressList comment=AS721 address=199.251.0.0/21 }
-:if ([:len [find where list=$AddressList and address=199.251.128.0/20]] = 0) do={ add list=$AddressList comment=AS721 address=199.251.128.0/20 }
-:if ([:len [find where list=$AddressList and address=199.251.144.0/21]] = 0) do={ add list=$AddressList comment=AS721 address=199.251.144.0/21 }
-:if ([:len [find where list=$AddressList and address=199.251.152.0/23]] = 0) do={ add list=$AddressList comment=AS721 address=199.251.152.0/23 }
-:if ([:len [find where list=$AddressList and address=199.251.154.0/24]] = 0) do={ add list=$AddressList comment=AS721 address=199.251.154.0/24 }

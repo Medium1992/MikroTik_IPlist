@@ -51,6 +51,7 @@
 :if ([:len [find where list=$AddressList and address=2.18.112.0/20]] = 0) do={ add list=$AddressList comment=itch.io address=2.18.112.0/20 }
 :if ([:len [find where list=$AddressList and address=2.18.16.0/20]] = 0) do={ add list=$AddressList comment=itch.io address=2.18.16.0/20 }
 :if ([:len [find where list=$AddressList and address=2.18.176.0/20]] = 0) do={ add list=$AddressList comment=itch.io address=2.18.176.0/20 }
+:if ([:len [find where list=$AddressList and address=2.18.192.0/20]] = 0) do={ add list=$AddressList comment=itch.io address=2.18.192.0/20 }
 :if ([:len [find where list=$AddressList and address=2.18.244.0/22]] = 0) do={ add list=$AddressList comment=itch.io address=2.18.244.0/22 }
 :if ([:len [find where list=$AddressList and address=2.18.64.0/20]] = 0) do={ add list=$AddressList comment=itch.io address=2.18.64.0/20 }
 :if ([:len [find where list=$AddressList and address=2.19.0.0/20]] = 0) do={ add list=$AddressList comment=itch.io address=2.19.0.0/20 }
@@ -142,6 +143,7 @@
 :if ([:len [find where list=$AddressList and address=5.178.42.128/25]] = 0) do={ add list=$AddressList comment=itch.io address=5.178.42.128/25 }
 :if ([:len [find where list=$AddressList and address=5.178.43.0/25]] = 0) do={ add list=$AddressList comment=itch.io address=5.178.43.0/25 }
 :if ([:len [find where list=$AddressList and address=62.115.252.0/24]] = 0) do={ add list=$AddressList comment=itch.io address=62.115.252.0/24 }
+:if ([:len [find where list=$AddressList and address=62.115.253.10/32]] = 0) do={ add list=$AddressList comment=itch.io address=62.115.253.10/32 }
 :if ([:len [find where list=$AddressList and address=62.115.253.16/32]] = 0) do={ add list=$AddressList comment=itch.io address=62.115.253.16/32 }
 :if ([:len [find where list=$AddressList and address=62.115.253.18/31]] = 0) do={ add list=$AddressList comment=itch.io address=62.115.253.18/31 }
 :if ([:len [find where list=$AddressList and address=62.115.253.202/32]] = 0) do={ add list=$AddressList comment=itch.io address=62.115.253.202/32 }

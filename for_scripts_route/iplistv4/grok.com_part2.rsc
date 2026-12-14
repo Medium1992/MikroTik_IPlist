@@ -2,8 +2,14 @@
 :global RouteTab
 :global GateWay
 /ip route
+:if ([:len [/ip/route/find dst-address=54.176.87.244 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=54.176.87.244 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=grok.com }
+:if ([:len [/ip/route/find dst-address=54.176.9.131 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=54.176.9.131 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=grok.com }
+:if ([:len [/ip/route/find dst-address=54.177.113.237 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=54.177.113.237 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=grok.com }
+:if ([:len [/ip/route/find dst-address=54.177.143.41 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=54.177.143.41 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=grok.com }
 :if ([:len [/ip/route/find dst-address=54.177.17.115 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=54.177.17.115 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=grok.com }
+:if ([:len [/ip/route/find dst-address=54.177.193.52 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=54.177.193.52 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=grok.com }
 :if ([:len [/ip/route/find dst-address=54.177.2.3 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=54.177.2.3 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=grok.com }
+:if ([:len [/ip/route/find dst-address=54.183.129.99 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=54.183.129.99 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=grok.com }
 :if ([:len [/ip/route/find dst-address=54.183.149.46 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=54.183.149.46 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=grok.com }
 :if ([:len [/ip/route/find dst-address=54.183.206.118 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=54.183.206.118 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=grok.com }
 :if ([:len [/ip/route/find dst-address=54.183.250.214 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=54.183.250.214 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=grok.com }
@@ -36,6 +42,7 @@
 :if ([:len [/ip/route/find dst-address=54.241.123.189 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=54.241.123.189 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=grok.com }
 :if ([:len [/ip/route/find dst-address=54.241.148.16 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=54.241.148.16 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=grok.com }
 :if ([:len [/ip/route/find dst-address=54.241.30.64 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=54.241.30.64 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=grok.com }
+:if ([:len [/ip/route/find dst-address=54.241.33.123 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=54.241.33.123 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=grok.com }
 :if ([:len [/ip/route/find dst-address=54.241.54.19 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=54.241.54.19 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=grok.com }
 :if ([:len [/ip/route/find dst-address=54.241.62.74 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=54.241.62.74 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=grok.com }
 :if ([:len [/ip/route/find dst-address=54.67.35.16 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=54.67.35.16 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=grok.com }

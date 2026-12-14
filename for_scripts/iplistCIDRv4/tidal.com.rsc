@@ -9,6 +9,7 @@
 :if ([:len [find where list=$AddressList and address=108.156.0.0/14]] = 0) do={ add list=$AddressList comment=tidal.com address=108.156.0.0/14 }
 :if ([:len [find where list=$AddressList and address=13.217.65.110/32]] = 0) do={ add list=$AddressList comment=tidal.com address=13.217.65.110/32 }
 :if ([:len [find where list=$AddressList and address=13.219.216.173/32]] = 0) do={ add list=$AddressList comment=tidal.com address=13.219.216.173/32 }
+:if ([:len [find where list=$AddressList and address=13.219.7.181/32]] = 0) do={ add list=$AddressList comment=tidal.com address=13.219.7.181/32 }
 :if ([:len [find where list=$AddressList and address=13.224.0.0/12]] = 0) do={ add list=$AddressList comment=tidal.com address=13.224.0.0/12 }
 :if ([:len [find where list=$AddressList and address=13.249.0.0/16]] = 0) do={ add list=$AddressList comment=tidal.com address=13.249.0.0/16 }
 :if ([:len [find where list=$AddressList and address=13.32.0.0/12]] = 0) do={ add list=$AddressList comment=tidal.com address=13.32.0.0/12 }
@@ -66,6 +67,7 @@
 :if ([:len [find where list=$AddressList and address=3.226.165.125/32]] = 0) do={ add list=$AddressList comment=tidal.com address=3.226.165.125/32 }
 :if ([:len [find where list=$AddressList and address=3.228.76.86/32]] = 0) do={ add list=$AddressList comment=tidal.com address=3.228.76.86/32 }
 :if ([:len [find where list=$AddressList and address=3.229.140.41/32]] = 0) do={ add list=$AddressList comment=tidal.com address=3.229.140.41/32 }
+:if ([:len [find where list=$AddressList and address=3.230.108.64/32]] = 0) do={ add list=$AddressList comment=tidal.com address=3.230.108.64/32 }
 :if ([:len [find where list=$AddressList and address=3.82.184.5/32]] = 0) do={ add list=$AddressList comment=tidal.com address=3.82.184.5/32 }
 :if ([:len [find where list=$AddressList and address=3.90.71.77/32]] = 0) do={ add list=$AddressList comment=tidal.com address=3.90.71.77/32 }
 :if ([:len [find where list=$AddressList and address=3.93.41.164/32]] = 0) do={ add list=$AddressList comment=tidal.com address=3.93.41.164/32 }

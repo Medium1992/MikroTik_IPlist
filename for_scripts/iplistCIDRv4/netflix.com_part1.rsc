@@ -40,6 +40,7 @@
 :if ([:len [find where list=$AddressList and address=104.85.17.209/32]] = 0) do={ add list=$AddressList comment=netflix.com address=104.85.17.209/32 }
 :if ([:len [find where list=$AddressList and address=104.85.28.164/32]] = 0) do={ add list=$AddressList comment=netflix.com address=104.85.28.164/32 }
 :if ([:len [find where list=$AddressList and address=104.86.33.53/32]] = 0) do={ add list=$AddressList comment=netflix.com address=104.86.33.53/32 }
+:if ([:len [find where list=$AddressList and address=104.86.45.41/32]] = 0) do={ add list=$AddressList comment=netflix.com address=104.86.45.41/32 }
 :if ([:len [find where list=$AddressList and address=104.87.211.107/32]] = 0) do={ add list=$AddressList comment=netflix.com address=104.87.211.107/32 }
 :if ([:len [find where list=$AddressList and address=104.87.219.47/32]] = 0) do={ add list=$AddressList comment=netflix.com address=104.87.219.47/32 }
 :if ([:len [find where list=$AddressList and address=104.90.65.184/32]] = 0) do={ add list=$AddressList comment=netflix.com address=104.90.65.184/32 }
@@ -179,4 +180,3 @@
 :if ([:len [find where list=$AddressList and address=3.131.252.91/32]] = 0) do={ add list=$AddressList comment=netflix.com address=3.131.252.91/32 }
 :if ([:len [find where list=$AddressList and address=3.131.81.23/32]] = 0) do={ add list=$AddressList comment=netflix.com address=3.131.81.23/32 }
 :if ([:len [find where list=$AddressList and address=3.132.0.0/16]] = 0) do={ add list=$AddressList comment=netflix.com address=3.132.0.0/16 }
-:if ([:len [find where list=$AddressList and address=3.133.172.165/32]] = 0) do={ add list=$AddressList comment=netflix.com address=3.133.172.165/32 }

@@ -9,6 +9,7 @@
 :if ([:len [find where list=$AddressList and address=104.20.19.247]] = 0) do={ add list=$AddressList comment=grok.com address=104.20.19.247 }
 :if ([:len [find where list=$AddressList and address=13.248.245.245]] = 0) do={ add list=$AddressList comment=grok.com address=13.248.245.245 }
 :if ([:len [find where list=$AddressList and address=13.52.0.118]] = 0) do={ add list=$AddressList comment=grok.com address=13.52.0.118 }
+:if ([:len [find where list=$AddressList and address=13.52.113.115]] = 0) do={ add list=$AddressList comment=grok.com address=13.52.113.115 }
 :if ([:len [find where list=$AddressList and address=13.52.225.90]] = 0) do={ add list=$AddressList comment=grok.com address=13.52.225.90 }
 :if ([:len [find where list=$AddressList and address=13.52.64.161]] = 0) do={ add list=$AddressList comment=grok.com address=13.52.64.161 }
 :if ([:len [find where list=$AddressList and address=13.52.85.43]] = 0) do={ add list=$AddressList comment=grok.com address=13.52.85.43 }
@@ -75,11 +76,13 @@
 :if ([:len [find where list=$AddressList and address=52.8.232.178]] = 0) do={ add list=$AddressList comment=grok.com address=52.8.232.178 }
 :if ([:len [find where list=$AddressList and address=52.8.237.19]] = 0) do={ add list=$AddressList comment=grok.com address=52.8.237.19 }
 :if ([:len [find where list=$AddressList and address=52.8.28.36]] = 0) do={ add list=$AddressList comment=grok.com address=52.8.28.36 }
+:if ([:len [find where list=$AddressList and address=52.8.51.44]] = 0) do={ add list=$AddressList comment=grok.com address=52.8.51.44 }
 :if ([:len [find where list=$AddressList and address=52.8.52.107]] = 0) do={ add list=$AddressList comment=grok.com address=52.8.52.107 }
 :if ([:len [find where list=$AddressList and address=52.8.56.180]] = 0) do={ add list=$AddressList comment=grok.com address=52.8.56.180 }
 :if ([:len [find where list=$AddressList and address=52.8.74.169]] = 0) do={ add list=$AddressList comment=grok.com address=52.8.74.169 }
 :if ([:len [find where list=$AddressList and address=52.8.90.5]] = 0) do={ add list=$AddressList comment=grok.com address=52.8.90.5 }
 :if ([:len [find where list=$AddressList and address=52.8.99.157]] = 0) do={ add list=$AddressList comment=grok.com address=52.8.99.157 }
+:if ([:len [find where list=$AddressList and address=52.9.170.18]] = 0) do={ add list=$AddressList comment=grok.com address=52.9.170.18 }
 :if ([:len [find where list=$AddressList and address=52.9.173.117]] = 0) do={ add list=$AddressList comment=grok.com address=52.9.173.117 }
 :if ([:len [find where list=$AddressList and address=52.9.199.118]] = 0) do={ add list=$AddressList comment=grok.com address=52.9.199.118 }
 :if ([:len [find where list=$AddressList and address=52.9.210.227]] = 0) do={ add list=$AddressList comment=grok.com address=52.9.210.227 }
@@ -100,8 +103,11 @@
 :if ([:len [find where list=$AddressList and address=54.176.87.244]] = 0) do={ add list=$AddressList comment=grok.com address=54.176.87.244 }
 :if ([:len [find where list=$AddressList and address=54.176.9.131]] = 0) do={ add list=$AddressList comment=grok.com address=54.176.9.131 }
 :if ([:len [find where list=$AddressList and address=54.177.113.237]] = 0) do={ add list=$AddressList comment=grok.com address=54.177.113.237 }
+:if ([:len [find where list=$AddressList and address=54.177.143.41]] = 0) do={ add list=$AddressList comment=grok.com address=54.177.143.41 }
 :if ([:len [find where list=$AddressList and address=54.177.17.115]] = 0) do={ add list=$AddressList comment=grok.com address=54.177.17.115 }
+:if ([:len [find where list=$AddressList and address=54.177.193.52]] = 0) do={ add list=$AddressList comment=grok.com address=54.177.193.52 }
 :if ([:len [find where list=$AddressList and address=54.177.2.3]] = 0) do={ add list=$AddressList comment=grok.com address=54.177.2.3 }
+:if ([:len [find where list=$AddressList and address=54.183.129.99]] = 0) do={ add list=$AddressList comment=grok.com address=54.183.129.99 }
 :if ([:len [find where list=$AddressList and address=54.183.149.46]] = 0) do={ add list=$AddressList comment=grok.com address=54.183.149.46 }
 :if ([:len [find where list=$AddressList and address=54.183.206.118]] = 0) do={ add list=$AddressList comment=grok.com address=54.183.206.118 }
 :if ([:len [find where list=$AddressList and address=54.183.250.214]] = 0) do={ add list=$AddressList comment=grok.com address=54.183.250.214 }
@@ -134,6 +140,7 @@
 :if ([:len [find where list=$AddressList and address=54.241.123.189]] = 0) do={ add list=$AddressList comment=grok.com address=54.241.123.189 }
 :if ([:len [find where list=$AddressList and address=54.241.148.16]] = 0) do={ add list=$AddressList comment=grok.com address=54.241.148.16 }
 :if ([:len [find where list=$AddressList and address=54.241.30.64]] = 0) do={ add list=$AddressList comment=grok.com address=54.241.30.64 }
+:if ([:len [find where list=$AddressList and address=54.241.33.123]] = 0) do={ add list=$AddressList comment=grok.com address=54.241.33.123 }
 :if ([:len [find where list=$AddressList and address=54.241.54.19]] = 0) do={ add list=$AddressList comment=grok.com address=54.241.54.19 }
 :if ([:len [find where list=$AddressList and address=54.241.62.74]] = 0) do={ add list=$AddressList comment=grok.com address=54.241.62.74 }
 :if ([:len [find where list=$AddressList and address=54.67.35.16]] = 0) do={ add list=$AddressList comment=grok.com address=54.67.35.16 }

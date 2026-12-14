@@ -57,6 +57,7 @@
 :if ([:len [find where list=$AddressList and address=166.88.198.0/24]] = 0) do={ add list=$AddressList comment=AS149440 address=166.88.198.0/24 }
 :if ([:len [find where list=$AddressList and address=166.88.2.0/24]] = 0) do={ add list=$AddressList comment=AS149440 address=166.88.2.0/24 }
 :if ([:len [find where list=$AddressList and address=166.88.209.0/24]] = 0) do={ add list=$AddressList comment=AS149440 address=166.88.209.0/24 }
+:if ([:len [find where list=$AddressList and address=166.88.22.0/24]] = 0) do={ add list=$AddressList comment=AS149440 address=166.88.22.0/24 }
 :if ([:len [find where list=$AddressList and address=166.88.35.0/24]] = 0) do={ add list=$AddressList comment=AS149440 address=166.88.35.0/24 }
 :if ([:len [find where list=$AddressList and address=166.88.4.0/24]] = 0) do={ add list=$AddressList comment=AS149440 address=166.88.4.0/24 }
 :if ([:len [find where list=$AddressList and address=166.88.54.0/23]] = 0) do={ add list=$AddressList comment=AS149440 address=166.88.54.0/23 }
@@ -103,6 +104,7 @@
 :if ([:len [find where list=$AddressList and address=23.27.124.0/23]] = 0) do={ add list=$AddressList comment=AS149440 address=23.27.124.0/23 }
 :if ([:len [find where list=$AddressList and address=23.27.126.0/24]] = 0) do={ add list=$AddressList comment=AS149440 address=23.27.126.0/24 }
 :if ([:len [find where list=$AddressList and address=23.27.140.0/22]] = 0) do={ add list=$AddressList comment=AS149440 address=23.27.140.0/22 }
+:if ([:len [find where list=$AddressList and address=23.27.151.0/24]] = 0) do={ add list=$AddressList comment=AS149440 address=23.27.151.0/24 }
 :if ([:len [find where list=$AddressList and address=23.27.163.0/24]] = 0) do={ add list=$AddressList comment=AS149440 address=23.27.163.0/24 }
 :if ([:len [find where list=$AddressList and address=23.27.164.0/24]] = 0) do={ add list=$AddressList comment=AS149440 address=23.27.164.0/24 }
 :if ([:len [find where list=$AddressList and address=23.27.168.0/23]] = 0) do={ add list=$AddressList comment=AS149440 address=23.27.168.0/23 }

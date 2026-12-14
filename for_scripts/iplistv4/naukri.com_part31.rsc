@@ -1,5 +1,16 @@
 :global AddressList
 /ip firewall address-list
+:if ([:len [find where list=$AddressList and address=3.173.161.127]] = 0) do={ add list=$AddressList comment=naukri.com address=3.173.161.127 }
+:if ([:len [find where list=$AddressList and address=3.173.161.21]] = 0) do={ add list=$AddressList comment=naukri.com address=3.173.161.21 }
+:if ([:len [find where list=$AddressList and address=3.173.161.45]] = 0) do={ add list=$AddressList comment=naukri.com address=3.173.161.45 }
+:if ([:len [find where list=$AddressList and address=3.173.161.49]] = 0) do={ add list=$AddressList comment=naukri.com address=3.173.161.49 }
+:if ([:len [find where list=$AddressList and address=3.173.161.54]] = 0) do={ add list=$AddressList comment=naukri.com address=3.173.161.54 }
+:if ([:len [find where list=$AddressList and address=3.173.161.7]] = 0) do={ add list=$AddressList comment=naukri.com address=3.173.161.7 }
+:if ([:len [find where list=$AddressList and address=3.173.161.78]] = 0) do={ add list=$AddressList comment=naukri.com address=3.173.161.78 }
+:if ([:len [find where list=$AddressList and address=3.173.161.84]] = 0) do={ add list=$AddressList comment=naukri.com address=3.173.161.84 }
+:if ([:len [find where list=$AddressList and address=3.173.161.93]] = 0) do={ add list=$AddressList comment=naukri.com address=3.173.161.93 }
+:if ([:len [find where list=$AddressList and address=3.173.182.10]] = 0) do={ add list=$AddressList comment=naukri.com address=3.173.182.10 }
+:if ([:len [find where list=$AddressList and address=3.173.182.128]] = 0) do={ add list=$AddressList comment=naukri.com address=3.173.182.128 }
 :if ([:len [find where list=$AddressList and address=3.173.182.38]] = 0) do={ add list=$AddressList comment=naukri.com address=3.173.182.38 }
 :if ([:len [find where list=$AddressList and address=3.173.182.47]] = 0) do={ add list=$AddressList comment=naukri.com address=3.173.182.47 }
 :if ([:len [find where list=$AddressList and address=3.173.182.54]] = 0) do={ add list=$AddressList comment=naukri.com address=3.173.182.54 }
@@ -169,14 +180,3 @@
 :if ([:len [find where list=$AddressList and address=3.175.179.105]] = 0) do={ add list=$AddressList comment=naukri.com address=3.175.179.105 }
 :if ([:len [find where list=$AddressList and address=3.175.179.108]] = 0) do={ add list=$AddressList comment=naukri.com address=3.175.179.108 }
 :if ([:len [find where list=$AddressList and address=3.175.179.19]] = 0) do={ add list=$AddressList comment=naukri.com address=3.175.179.19 }
-:if ([:len [find where list=$AddressList and address=3.175.179.85]] = 0) do={ add list=$AddressList comment=naukri.com address=3.175.179.85 }
-:if ([:len [find where list=$AddressList and address=3.175.196.103]] = 0) do={ add list=$AddressList comment=naukri.com address=3.175.196.103 }
-:if ([:len [find where list=$AddressList and address=3.175.196.109]] = 0) do={ add list=$AddressList comment=naukri.com address=3.175.196.109 }
-:if ([:len [find where list=$AddressList and address=3.175.196.120]] = 0) do={ add list=$AddressList comment=naukri.com address=3.175.196.120 }
-:if ([:len [find where list=$AddressList and address=3.175.196.18]] = 0) do={ add list=$AddressList comment=naukri.com address=3.175.196.18 }
-:if ([:len [find where list=$AddressList and address=3.175.196.36]] = 0) do={ add list=$AddressList comment=naukri.com address=3.175.196.36 }
-:if ([:len [find where list=$AddressList and address=3.175.196.39]] = 0) do={ add list=$AddressList comment=naukri.com address=3.175.196.39 }
-:if ([:len [find where list=$AddressList and address=3.175.196.43]] = 0) do={ add list=$AddressList comment=naukri.com address=3.175.196.43 }
-:if ([:len [find where list=$AddressList and address=3.175.196.80]] = 0) do={ add list=$AddressList comment=naukri.com address=3.175.196.80 }
-:if ([:len [find where list=$AddressList and address=3.175.207.112]] = 0) do={ add list=$AddressList comment=naukri.com address=3.175.207.112 }
-:if ([:len [find where list=$AddressList and address=3.175.207.116]] = 0) do={ add list=$AddressList comment=naukri.com address=3.175.207.116 }

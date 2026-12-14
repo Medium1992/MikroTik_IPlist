@@ -1,5 +1,9 @@
 :global AddressList
 /ip firewall address-list
+:if ([:len [find where list=$AddressList and address=122.248.177.42/31]] = 0) do={ add list=$AddressList comment=au address=122.248.177.42/31 }
+:if ([:len [find where list=$AddressList and address=122.248.177.44/30]] = 0) do={ add list=$AddressList comment=au address=122.248.177.44/30 }
+:if ([:len [find where list=$AddressList and address=122.248.177.48/28]] = 0) do={ add list=$AddressList comment=au address=122.248.177.48/28 }
+:if ([:len [find where list=$AddressList and address=122.248.177.64/26]] = 0) do={ add list=$AddressList comment=au address=122.248.177.64/26 }
 :if ([:len [find where list=$AddressList and address=122.248.177.8/29]] = 0) do={ add list=$AddressList comment=au address=122.248.177.8/29 }
 :if ([:len [find where list=$AddressList and address=122.248.178.0/26]] = 0) do={ add list=$AddressList comment=au address=122.248.178.0/26 }
 :if ([:len [find where list=$AddressList and address=122.248.178.128/26]] = 0) do={ add list=$AddressList comment=au address=122.248.178.128/26 }
@@ -176,7 +180,3 @@
 :if ([:len [find where list=$AddressList and address=128.77.83.0/25]] = 0) do={ add list=$AddressList comment=au address=128.77.83.0/25 }
 :if ([:len [find where list=$AddressList and address=128.94.24.0/23]] = 0) do={ add list=$AddressList comment=au address=128.94.24.0/23 }
 :if ([:len [find where list=$AddressList and address=128.94.26.0/25]] = 0) do={ add list=$AddressList comment=au address=128.94.26.0/25 }
-:if ([:len [find where list=$AddressList and address=128.94.26.128/26]] = 0) do={ add list=$AddressList comment=au address=128.94.26.128/26 }
-:if ([:len [find where list=$AddressList and address=128.94.27.0/24]] = 0) do={ add list=$AddressList comment=au address=128.94.27.0/24 }
-:if ([:len [find where list=$AddressList and address=128.94.28.0/22]] = 0) do={ add list=$AddressList comment=au address=128.94.28.0/22 }
-:if ([:len [find where list=$AddressList and address=128.94.3.128/25]] = 0) do={ add list=$AddressList comment=au address=128.94.3.128/25 }

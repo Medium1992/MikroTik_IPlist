@@ -1,5 +1,10 @@
 :global AddressList
 /ip firewall address-list
+:if ([:len [find where list=$AddressList and address=2.16.16.176]] = 0) do={ add list=$AddressList comment=radiosvoboda.org address=2.16.16.176 }
+:if ([:len [find where list=$AddressList and address=2.16.16.178]] = 0) do={ add list=$AddressList comment=radiosvoboda.org address=2.16.16.178 }
+:if ([:len [find where list=$AddressList and address=2.16.16.184]] = 0) do={ add list=$AddressList comment=radiosvoboda.org address=2.16.16.184 }
+:if ([:len [find where list=$AddressList and address=2.16.16.186]] = 0) do={ add list=$AddressList comment=radiosvoboda.org address=2.16.16.186 }
+:if ([:len [find where list=$AddressList and address=2.16.16.216]] = 0) do={ add list=$AddressList comment=radiosvoboda.org address=2.16.16.216 }
 :if ([:len [find where list=$AddressList and address=2.16.16.221]] = 0) do={ add list=$AddressList comment=radiosvoboda.org address=2.16.16.221 }
 :if ([:len [find where list=$AddressList and address=2.16.165.107]] = 0) do={ add list=$AddressList comment=radiosvoboda.org address=2.16.165.107 }
 :if ([:len [find where list=$AddressList and address=2.16.165.149]] = 0) do={ add list=$AddressList comment=radiosvoboda.org address=2.16.165.149 }
@@ -175,8 +180,3 @@
 :if ([:len [find where list=$AddressList and address=2.19.176.218]] = 0) do={ add list=$AddressList comment=radiosvoboda.org address=2.19.176.218 }
 :if ([:len [find where list=$AddressList and address=2.19.176.43]] = 0) do={ add list=$AddressList comment=radiosvoboda.org address=2.19.176.43 }
 :if ([:len [find where list=$AddressList and address=2.19.176.50]] = 0) do={ add list=$AddressList comment=radiosvoboda.org address=2.19.176.50 }
-:if ([:len [find where list=$AddressList and address=2.19.176.56]] = 0) do={ add list=$AddressList comment=radiosvoboda.org address=2.19.176.56 }
-:if ([:len [find where list=$AddressList and address=2.19.183.10]] = 0) do={ add list=$AddressList comment=radiosvoboda.org address=2.19.183.10 }
-:if ([:len [find where list=$AddressList and address=2.19.183.11]] = 0) do={ add list=$AddressList comment=radiosvoboda.org address=2.19.183.11 }
-:if ([:len [find where list=$AddressList and address=2.19.183.12]] = 0) do={ add list=$AddressList comment=radiosvoboda.org address=2.19.183.12 }
-:if ([:len [find where list=$AddressList and address=2.19.183.13]] = 0) do={ add list=$AddressList comment=radiosvoboda.org address=2.19.183.13 }

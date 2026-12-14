@@ -19,6 +19,7 @@
 :if ([:len [find where list=$AddressList and address=163.182.162.0/23]] = 0) do={ add list=$AddressList comment=AS62642 address=163.182.162.0/23 }
 :if ([:len [find where list=$AddressList and address=163.182.167.0/24]] = 0) do={ add list=$AddressList comment=AS62642 address=163.182.167.0/24 }
 :if ([:len [find where list=$AddressList and address=165.125.110.0/24]] = 0) do={ add list=$AddressList comment=AS62642 address=165.125.110.0/24 }
+:if ([:len [find where list=$AddressList and address=165.140.53.0/24]] = 0) do={ add list=$AddressList comment=AS62642 address=165.140.53.0/24 }
 :if ([:len [find where list=$AddressList and address=167.224.96.0/19]] = 0) do={ add list=$AddressList comment=AS62642 address=167.224.96.0/19 }
 :if ([:len [find where list=$AddressList and address=168.220.96.0/19]] = 0) do={ add list=$AddressList comment=AS62642 address=168.220.96.0/19 }
 :if ([:len [find where list=$AddressList and address=170.199.232.0/22]] = 0) do={ add list=$AddressList comment=AS62642 address=170.199.232.0/22 }
@@ -53,6 +54,7 @@
 :if ([:len [find where list=$AddressList and address=216.174.23.0/24]] = 0) do={ add list=$AddressList comment=AS62642 address=216.174.23.0/24 }
 :if ([:len [find where list=$AddressList and address=216.49.161.0/24]] = 0) do={ add list=$AddressList comment=AS62642 address=216.49.161.0/24 }
 :if ([:len [find where list=$AddressList and address=216.75.240.0/20]] = 0) do={ add list=$AddressList comment=AS62642 address=216.75.240.0/20 }
+:if ([:len [find where list=$AddressList and address=23.128.216.0/24]] = 0) do={ add list=$AddressList comment=AS62642 address=23.128.216.0/24 }
 :if ([:len [find where list=$AddressList and address=23.144.64.0/24]] = 0) do={ add list=$AddressList comment=AS62642 address=23.144.64.0/24 }
 :if ([:len [find where list=$AddressList and address=23.166.140.0/24]] = 0) do={ add list=$AddressList comment=AS62642 address=23.166.140.0/24 }
 :if ([:len [find where list=$AddressList and address=52.129.38.0/23]] = 0) do={ add list=$AddressList comment=AS62642 address=52.129.38.0/23 }

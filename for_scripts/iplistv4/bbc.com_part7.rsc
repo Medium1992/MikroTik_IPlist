@@ -1,5 +1,9 @@
 :global AddressList
 /ip firewall address-list
+:if ([:len [find where list=$AddressList and address=18.245.162.94]] = 0) do={ add list=$AddressList comment=bbc.com address=18.245.162.94 }
+:if ([:len [find where list=$AddressList and address=18.245.162.96]] = 0) do={ add list=$AddressList comment=bbc.com address=18.245.162.96 }
+:if ([:len [find where list=$AddressList and address=18.245.185.230]] = 0) do={ add list=$AddressList comment=bbc.com address=18.245.185.230 }
+:if ([:len [find where list=$AddressList and address=18.245.209.122]] = 0) do={ add list=$AddressList comment=bbc.com address=18.245.209.122 }
 :if ([:len [find where list=$AddressList and address=18.245.253.123]] = 0) do={ add list=$AddressList comment=bbc.com address=18.245.253.123 }
 :if ([:len [find where list=$AddressList and address=18.245.253.13]] = 0) do={ add list=$AddressList comment=bbc.com address=18.245.253.13 }
 :if ([:len [find where list=$AddressList and address=18.245.253.71]] = 0) do={ add list=$AddressList comment=bbc.com address=18.245.253.71 }
@@ -176,7 +180,3 @@
 :if ([:len [find where list=$AddressList and address=199.232.172.81]] = 0) do={ add list=$AddressList comment=bbc.com address=199.232.172.81 }
 :if ([:len [find where list=$AddressList and address=199.232.188.81]] = 0) do={ add list=$AddressList comment=bbc.com address=199.232.188.81 }
 :if ([:len [find where list=$AddressList and address=199.232.208.81]] = 0) do={ add list=$AddressList comment=bbc.com address=199.232.208.81 }
-:if ([:len [find where list=$AddressList and address=199.232.212.81]] = 0) do={ add list=$AddressList comment=bbc.com address=199.232.212.81 }
-:if ([:len [find where list=$AddressList and address=199.232.36.81]] = 0) do={ add list=$AddressList comment=bbc.com address=199.232.36.81 }
-:if ([:len [find where list=$AddressList and address=199.232.40.81]] = 0) do={ add list=$AddressList comment=bbc.com address=199.232.40.81 }
-:if ([:len [find where list=$AddressList and address=199.232.80.81]] = 0) do={ add list=$AddressList comment=bbc.com address=199.232.80.81 }

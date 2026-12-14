@@ -1,5 +1,10 @@
 :global AddressList
 /ip firewall address-list
+:if ([:len [find where list=$AddressList and address=23.217.104.133]] = 0) do={ add list=$AddressList comment=currenttime.tv address=23.217.104.133 }
+:if ([:len [find where list=$AddressList and address=23.217.104.138]] = 0) do={ add list=$AddressList comment=currenttime.tv address=23.217.104.138 }
+:if ([:len [find where list=$AddressList and address=23.218.225.16]] = 0) do={ add list=$AddressList comment=currenttime.tv address=23.218.225.16 }
+:if ([:len [find where list=$AddressList and address=23.218.225.8]] = 0) do={ add list=$AddressList comment=currenttime.tv address=23.218.225.8 }
+:if ([:len [find where list=$AddressList and address=23.218.92.121]] = 0) do={ add list=$AddressList comment=currenttime.tv address=23.218.92.121 }
 :if ([:len [find where list=$AddressList and address=23.218.92.97]] = 0) do={ add list=$AddressList comment=currenttime.tv address=23.218.92.97 }
 :if ([:len [find where list=$AddressList and address=23.218.92.99]] = 0) do={ add list=$AddressList comment=currenttime.tv address=23.218.92.99 }
 :if ([:len [find where list=$AddressList and address=23.218.93.80]] = 0) do={ add list=$AddressList comment=currenttime.tv address=23.218.93.80 }
@@ -68,7 +73,9 @@
 :if ([:len [find where list=$AddressList and address=23.222.237.208]] = 0) do={ add list=$AddressList comment=currenttime.tv address=23.222.237.208 }
 :if ([:len [find where list=$AddressList and address=23.222.237.211]] = 0) do={ add list=$AddressList comment=currenttime.tv address=23.222.237.211 }
 :if ([:len [find where list=$AddressList and address=23.222.250.236]] = 0) do={ add list=$AddressList comment=currenttime.tv address=23.222.250.236 }
+:if ([:len [find where list=$AddressList and address=23.222.250.24]] = 0) do={ add list=$AddressList comment=currenttime.tv address=23.222.250.24 }
 :if ([:len [find where list=$AddressList and address=23.222.250.245]] = 0) do={ add list=$AddressList comment=currenttime.tv address=23.222.250.245 }
+:if ([:len [find where list=$AddressList and address=23.222.250.9]] = 0) do={ add list=$AddressList comment=currenttime.tv address=23.222.250.9 }
 :if ([:len [find where list=$AddressList and address=23.223.194.141]] = 0) do={ add list=$AddressList comment=currenttime.tv address=23.223.194.141 }
 :if ([:len [find where list=$AddressList and address=23.223.194.147]] = 0) do={ add list=$AddressList comment=currenttime.tv address=23.223.194.147 }
 :if ([:len [find where list=$AddressList and address=23.223.245.104]] = 0) do={ add list=$AddressList comment=currenttime.tv address=23.223.245.104 }
@@ -173,10 +180,3 @@
 :if ([:len [find where list=$AddressList and address=23.38.108.165]] = 0) do={ add list=$AddressList comment=currenttime.tv address=23.38.108.165 }
 :if ([:len [find where list=$AddressList and address=23.38.123.150]] = 0) do={ add list=$AddressList comment=currenttime.tv address=23.38.123.150 }
 :if ([:len [find where list=$AddressList and address=23.38.123.160]] = 0) do={ add list=$AddressList comment=currenttime.tv address=23.38.123.160 }
-:if ([:len [find where list=$AddressList and address=23.38.167.11]] = 0) do={ add list=$AddressList comment=currenttime.tv address=23.38.167.11 }
-:if ([:len [find where list=$AddressList and address=23.38.167.8]] = 0) do={ add list=$AddressList comment=currenttime.tv address=23.38.167.8 }
-:if ([:len [find where list=$AddressList and address=23.39.229.73]] = 0) do={ add list=$AddressList comment=currenttime.tv address=23.39.229.73 }
-:if ([:len [find where list=$AddressList and address=23.39.229.97]] = 0) do={ add list=$AddressList comment=currenttime.tv address=23.39.229.97 }
-:if ([:len [find where list=$AddressList and address=23.41.178.113]] = 0) do={ add list=$AddressList comment=currenttime.tv address=23.41.178.113 }
-:if ([:len [find where list=$AddressList and address=23.41.178.34]] = 0) do={ add list=$AddressList comment=currenttime.tv address=23.41.178.34 }
-:if ([:len [find where list=$AddressList and address=23.43.51.101]] = 0) do={ add list=$AddressList comment=currenttime.tv address=23.43.51.101 }

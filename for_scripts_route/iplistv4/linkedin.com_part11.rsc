@@ -2,6 +2,16 @@
 :global RouteTab
 :global GateWay
 /ip route
+:if ([:len [/ip/route/find dst-address=23.203.61.23 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=23.203.61.23 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=linkedin.com }
+:if ([:len [/ip/route/find dst-address=23.203.61.29 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=23.203.61.29 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=linkedin.com }
+:if ([:len [/ip/route/find dst-address=23.203.61.5 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=23.203.61.5 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=linkedin.com }
+:if ([:len [/ip/route/find dst-address=23.204.115.200 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=23.204.115.200 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=linkedin.com }
+:if ([:len [/ip/route/find dst-address=23.204.115.205 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=23.204.115.205 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=linkedin.com }
+:if ([:len [/ip/route/find dst-address=23.206.171.131 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=23.206.171.131 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=linkedin.com }
+:if ([:len [/ip/route/find dst-address=23.206.171.133 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=23.206.171.133 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=linkedin.com }
+:if ([:len [/ip/route/find dst-address=23.206.171.135 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=23.206.171.135 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=linkedin.com }
+:if ([:len [/ip/route/find dst-address=23.206.171.138 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=23.206.171.138 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=linkedin.com }
+:if ([:len [/ip/route/find dst-address=23.206.171.139 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=23.206.171.139 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=linkedin.com }
 :if ([:len [/ip/route/find dst-address=23.206.171.142 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=23.206.171.142 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=linkedin.com }
 :if ([:len [/ip/route/find dst-address=23.206.171.144 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=23.206.171.144 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=linkedin.com }
 :if ([:len [/ip/route/find dst-address=23.206.251.48 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=23.206.251.48 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=linkedin.com }
@@ -92,13 +102,3 @@
 :if ([:len [/ip/route/find dst-address=23.218.218.138 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=23.218.218.138 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=linkedin.com }
 :if ([:len [/ip/route/find dst-address=23.218.218.139 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=23.218.218.139 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=linkedin.com }
 :if ([:len [/ip/route/find dst-address=23.218.218.142 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=23.218.218.142 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=linkedin.com }
-:if ([:len [/ip/route/find dst-address=23.218.218.143 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=23.218.218.143 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=linkedin.com }
-:if ([:len [/ip/route/find dst-address=23.218.218.145 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=23.218.218.145 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=linkedin.com }
-:if ([:len [/ip/route/find dst-address=23.218.218.147 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=23.218.218.147 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=linkedin.com }
-:if ([:len [/ip/route/find dst-address=23.218.218.148 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=23.218.218.148 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=linkedin.com }
-:if ([:len [/ip/route/find dst-address=23.218.218.149 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=23.218.218.149 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=linkedin.com }
-:if ([:len [/ip/route/find dst-address=23.218.218.150 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=23.218.218.150 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=linkedin.com }
-:if ([:len [/ip/route/find dst-address=23.218.218.152 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=23.218.218.152 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=linkedin.com }
-:if ([:len [/ip/route/find dst-address=23.218.218.155 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=23.218.218.155 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=linkedin.com }
-:if ([:len [/ip/route/find dst-address=23.218.218.157 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=23.218.218.157 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=linkedin.com }
-:if ([:len [/ip/route/find dst-address=23.218.218.159 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=23.218.218.159 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=linkedin.com }

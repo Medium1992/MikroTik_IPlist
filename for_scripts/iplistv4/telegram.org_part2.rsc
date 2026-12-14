@@ -1,5 +1,7 @@
 :global AddressList
 /ip firewall address-list
+:if ([:len [find where list=$AddressList and address=18.239.208.30]] = 0) do={ add list=$AddressList comment=telegram.org address=18.239.208.30 }
+:if ([:len [find where list=$AddressList and address=18.239.208.41]] = 0) do={ add list=$AddressList comment=telegram.org address=18.239.208.41 }
 :if ([:len [find where list=$AddressList and address=18.239.208.61]] = 0) do={ add list=$AddressList comment=telegram.org address=18.239.208.61 }
 :if ([:len [find where list=$AddressList and address=18.239.208.63]] = 0) do={ add list=$AddressList comment=telegram.org address=18.239.208.63 }
 :if ([:len [find where list=$AddressList and address=18.239.208.64]] = 0) do={ add list=$AddressList comment=telegram.org address=18.239.208.64 }
@@ -146,6 +148,7 @@
 :if ([:len [find where list=$AddressList and address=52.28.133.13]] = 0) do={ add list=$AddressList comment=telegram.org address=52.28.133.13 }
 :if ([:len [find where list=$AddressList and address=52.28.161.154]] = 0) do={ add list=$AddressList comment=telegram.org address=52.28.161.154 }
 :if ([:len [find where list=$AddressList and address=52.28.239.32]] = 0) do={ add list=$AddressList comment=telegram.org address=52.28.239.32 }
+:if ([:len [find where list=$AddressList and address=52.29.142.106]] = 0) do={ add list=$AddressList comment=telegram.org address=52.29.142.106 }
 :if ([:len [find where list=$AddressList and address=52.57.114.196]] = 0) do={ add list=$AddressList comment=telegram.org address=52.57.114.196 }
 :if ([:len [find where list=$AddressList and address=52.57.18.104]] = 0) do={ add list=$AddressList comment=telegram.org address=52.57.18.104 }
 :if ([:len [find where list=$AddressList and address=52.59.155.110]] = 0) do={ add list=$AddressList comment=telegram.org address=52.59.155.110 }
@@ -177,6 +180,3 @@
 :if ([:len [find where list=$AddressList and address=63.181.122.202]] = 0) do={ add list=$AddressList comment=telegram.org address=63.181.122.202 }
 :if ([:len [find where list=$AddressList and address=63.181.130.96]] = 0) do={ add list=$AddressList comment=telegram.org address=63.181.130.96 }
 :if ([:len [find where list=$AddressList and address=63.181.136.187]] = 0) do={ add list=$AddressList comment=telegram.org address=63.181.136.187 }
-:if ([:len [find where list=$AddressList and address=63.181.84.68]] = 0) do={ add list=$AddressList comment=telegram.org address=63.181.84.68 }
-:if ([:len [find where list=$AddressList and address=63.182.115.215]] = 0) do={ add list=$AddressList comment=telegram.org address=63.182.115.215 }
-:if ([:len [find where list=$AddressList and address=63.182.128.88]] = 0) do={ add list=$AddressList comment=telegram.org address=63.182.128.88 }

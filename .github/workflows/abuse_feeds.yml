@@ -25,7 +25,7 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v6
 
-      - name: Generate CINS, Spamhaus DROP and government-network fragments
+      - name: Generate CINS, Spamhaus DROP, government and antiscanner fragments
         run: |
           set -euo pipefail
           MAX="${{ env.MAX_ABUSE_ENTRIES_PER_FILE }}"
@@ -86,11 +86,23 @@ jobs:
             > government-networks-ipv4.txt
           write_parts 'gov' 'gov' government-networks-ipv4.txt
 
+          # Known scanner sources (mostly the GRCHC ranges) for the
+          # ANTISCANNER raw drop on the nodes; IPv4 only, normalized likewise.
+          OUTPUT_DIR="for_scripts/antiscannerv4"
+          mkdir -p "$OUTPUT_DIR"
+          curl --fail --silent --show-error --location \
+            'https://raw.githubusercontent.com/shadow-netlab/traffic-guard-lists/main/public/antiscanner.list' \
+            -o antiscanner.list
+          grep -E '^([0-9]{1,3}\.){3}[0-9]{1,3}/[0-9]{1,2}$' antiscanner.list \
+            | python3 -c 'import ipaddress, sys; print("\n".join(sorted({str(ipaddress.ip_network(l.strip(), strict=False)) for l in sys.stdin if l.strip()})))' \
+            > antiscanner-ipv4.txt
+          write_parts 'antiscanner' 'antiscanner' antiscanner-ipv4.txt
+
       - name: Commit changed abuse fragments
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email 'github-actions[bot]@users.noreply.github.com'
-          git add for_scripts/abusev4/ for_scripts/govv4/
+          git add for_scripts/abusev4/ for_scripts/govv4/ for_scripts/antiscannerv4/
           if git diff --staged --quiet; then
             echo 'No abuse-feed changes'
             exit 0

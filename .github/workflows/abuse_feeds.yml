@@ -25,7 +25,7 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v6
 
-      - name: Generate CINS and Spamhaus DROP fragments
+      - name: Generate CINS, Spamhaus DROP and government-network fragments
         run: |
           set -euo pipefail
           MAX="${{ env.MAX_ABUSE_ENTRIES_PER_FILE }}"
@@ -72,11 +72,25 @@ jobs:
             | sort -u > spamhaus-drop-ipv4.txt
           write_parts 'spamhaus-drop' 'spamhaus-drop' spamhaus-drop-ipv4.txt
 
+          # Government networks for the GOV_NETWORKS forward drop on the nodes.
+          # The source mixes IPv4 and IPv6 CIDRs with comment lines; keep IPv4.
+          OUTPUT_DIR="for_scripts/govv4"
+          mkdir -p "$OUTPUT_DIR"
+          curl --fail --silent --show-error --location \
+            'https://raw.githubusercontent.com/shadow-netlab/traffic-guard-lists/main/public/government_networks.list' \
+            -o government-networks.list
+          # RouterOS stores a CIDR by its network address; normalize the same
+          # way so duplicates cannot break the loader's entry-count check.
+          grep -E '^([0-9]{1,3}\.){3}[0-9]{1,3}/[0-9]{1,2}$' government-networks.list \
+            | python3 -c 'import ipaddress, sys; print("\n".join(sorted({str(ipaddress.ip_network(l.strip(), strict=False)) for l in sys.stdin if l.strip()})))' \
+            > government-networks-ipv4.txt
+          write_parts 'gov' 'gov' government-networks-ipv4.txt
+
       - name: Commit changed abuse fragments
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email 'github-actions[bot]@users.noreply.github.com'
-          git add for_scripts/abusev4/
+          git add for_scripts/abusev4/ for_scripts/govv4/
           if git diff --staged --quiet; then
             echo 'No abuse-feed changes'
             exit 0

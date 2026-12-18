@@ -1,5 +1,7 @@
 :global AddressList
 /ip firewall address-list
+:do { add dynamic=yes list=$AddressList comment=spamhaus-drop address=190.185.108.0/22 } on-error={}
+:do { add dynamic=yes list=$AddressList comment=spamhaus-drop address=190.196.253.0/24 } on-error={}
 :do { add dynamic=yes list=$AddressList comment=spamhaus-drop address=192.100.88.0/24 } on-error={}
 :do { add dynamic=yes list=$AddressList comment=spamhaus-drop address=192.101.181.0/24 } on-error={}
 :do { add dynamic=yes list=$AddressList comment=spamhaus-drop address=192.101.187.0/24 } on-error={}
@@ -95,6 +97,7 @@
 :do { add dynamic=yes list=$AddressList comment=spamhaus-drop address=193.3.164.0/24 } on-error={}
 :do { add dynamic=yes list=$AddressList comment=spamhaus-drop address=193.30.144.0/20 } on-error={}
 :do { add dynamic=yes list=$AddressList comment=spamhaus-drop address=193.30.241.0/24 } on-error={}
+:do { add dynamic=yes list=$AddressList comment=spamhaus-drop address=193.31.6.0/24 } on-error={}
 :do { add dynamic=yes list=$AddressList comment=spamhaus-drop address=193.32.162.0/24 } on-error={}
 :do { add dynamic=yes list=$AddressList comment=spamhaus-drop address=193.32.66.0/23 } on-error={}
 :do { add dynamic=yes list=$AddressList comment=spamhaus-drop address=193.46.255.0/24 } on-error={}
@@ -111,6 +114,7 @@
 :do { add dynamic=yes list=$AddressList comment=spamhaus-drop address=194.38.21.0/24 } on-error={}
 :do { add dynamic=yes list=$AddressList comment=spamhaus-drop address=194.38.22.0/24 } on-error={}
 :do { add dynamic=yes list=$AddressList comment=spamhaus-drop address=194.41.60.0/23 } on-error={}
+:do { add dynamic=yes list=$AddressList comment=spamhaus-drop address=194.60.248.0/24 } on-error={}
 :do { add dynamic=yes list=$AddressList comment=spamhaus-drop address=194.62.244.0/22 } on-error={}
 :do { add dynamic=yes list=$AddressList comment=spamhaus-drop address=194.85.250.0/24 } on-error={}
 :do { add dynamic=yes list=$AddressList comment=spamhaus-drop address=195.133.16.0/24 } on-error={}
@@ -296,7 +300,3 @@
 :do { add dynamic=yes list=$AddressList comment=spamhaus-drop address=199.201.239.0/24 } on-error={}
 :do { add dynamic=yes list=$AddressList comment=spamhaus-drop address=199.223.0.0/20 } on-error={}
 :do { add dynamic=yes list=$AddressList comment=spamhaus-drop address=199.230.64.0/19 } on-error={}
-:do { add dynamic=yes list=$AddressList comment=spamhaus-drop address=199.231.8.0/21 } on-error={}
-:do { add dynamic=yes list=$AddressList comment=spamhaus-drop address=199.233.85.0/24 } on-error={}
-:do { add dynamic=yes list=$AddressList comment=spamhaus-drop address=199.233.96.0/24 } on-error={}
-:do { add dynamic=yes list=$AddressList comment=spamhaus-drop address=199.241.0.0/21 } on-error={}

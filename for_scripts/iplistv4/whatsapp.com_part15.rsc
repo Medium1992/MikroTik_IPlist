@@ -1,5 +1,12 @@
 :global AddressList
 /ip firewall address-list
+:if ([:len [find where list=$AddressList and address=57.145.5.150]] = 0) do={ add list=$AddressList comment=whatsapp.com address=57.145.5.150 }
+:if ([:len [find where list=$AddressList and address=57.145.5.32]] = 0) do={ add list=$AddressList comment=whatsapp.com address=57.145.5.32 }
+:if ([:len [find where list=$AddressList and address=57.145.5.33]] = 0) do={ add list=$AddressList comment=whatsapp.com address=57.145.5.33 }
+:if ([:len [find where list=$AddressList and address=57.145.7.32]] = 0) do={ add list=$AddressList comment=whatsapp.com address=57.145.7.32 }
+:if ([:len [find where list=$AddressList and address=57.145.9.32]] = 0) do={ add list=$AddressList comment=whatsapp.com address=57.145.9.32 }
+:if ([:len [find where list=$AddressList and address=58.145.190.96]] = 0) do={ add list=$AddressList comment=whatsapp.com address=58.145.190.96 }
+:if ([:len [find where list=$AddressList and address=58.27.171.35]] = 0) do={ add list=$AddressList comment=whatsapp.com address=58.27.171.35 }
 :if ([:len [find where list=$AddressList and address=59.153.126.98]] = 0) do={ add list=$AddressList comment=whatsapp.com address=59.153.126.98 }
 :if ([:len [find where list=$AddressList and address=59.153.221.226]] = 0) do={ add list=$AddressList comment=whatsapp.com address=59.153.221.226 }
 :if ([:len [find where list=$AddressList and address=59.190.152.161]] = 0) do={ add list=$AddressList comment=whatsapp.com address=59.190.152.161 }

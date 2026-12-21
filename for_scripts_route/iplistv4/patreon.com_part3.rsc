@@ -37,6 +37,8 @@
 :if ([:len [/ip/route/find dst-address=128.242.250.148 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=128.242.250.148 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=patreon.com }
 :if ([:len [/ip/route/find dst-address=128.242.250.155 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=128.242.250.155 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=patreon.com }
 :if ([:len [/ip/route/find dst-address=128.242.250.157 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=128.242.250.157 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=patreon.com }
+:if ([:len [/ip/route/find dst-address=13.107.219.44 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=13.107.219.44 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=patreon.com }
+:if ([:len [/ip/route/find dst-address=13.107.219.45 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=13.107.219.45 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=patreon.com }
 :if ([:len [/ip/route/find dst-address=13.107.219.60 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=13.107.219.60 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=patreon.com }
 :if ([:len [/ip/route/find dst-address=13.107.228.21 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=13.107.228.21 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=patreon.com }
 :if ([:len [/ip/route/find dst-address=13.107.228.25 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=13.107.228.25 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=patreon.com }
@@ -100,5 +102,3 @@
 :if ([:len [/ip/route/find dst-address=13.33.243.125 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=13.33.243.125 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=patreon.com }
 :if ([:len [/ip/route/find dst-address=13.33.243.129 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=13.33.243.129 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=patreon.com }
 :if ([:len [/ip/route/find dst-address=13.33.243.48 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=13.33.243.48 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=patreon.com }
-:if ([:len [/ip/route/find dst-address=13.33.243.64 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=13.33.243.64 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=patreon.com }
-:if ([:len [/ip/route/find dst-address=13.33.82.26 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=13.33.82.26 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=patreon.com }

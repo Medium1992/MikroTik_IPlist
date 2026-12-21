@@ -1,5 +1,9 @@
 :global AddressList
 /ip firewall address-list
+:if ([:len [find where list=$AddressList and address=3.163.158.113]] = 0) do={ add list=$AddressList comment=krymr.com address=3.163.158.113 }
+:if ([:len [find where list=$AddressList and address=3.163.158.16]] = 0) do={ add list=$AddressList comment=krymr.com address=3.163.158.16 }
+:if ([:len [find where list=$AddressList and address=3.163.158.40]] = 0) do={ add list=$AddressList comment=krymr.com address=3.163.158.40 }
+:if ([:len [find where list=$AddressList and address=3.163.158.6]] = 0) do={ add list=$AddressList comment=krymr.com address=3.163.158.6 }
 :if ([:len [find where list=$AddressList and address=3.164.195.11]] = 0) do={ add list=$AddressList comment=krymr.com address=3.164.195.11 }
 :if ([:len [find where list=$AddressList and address=3.164.195.20]] = 0) do={ add list=$AddressList comment=krymr.com address=3.164.195.20 }
 :if ([:len [find where list=$AddressList and address=3.164.195.39]] = 0) do={ add list=$AddressList comment=krymr.com address=3.164.195.39 }
@@ -176,7 +180,3 @@
 :if ([:len [find where list=$AddressList and address=3.175.14.102]] = 0) do={ add list=$AddressList comment=krymr.com address=3.175.14.102 }
 :if ([:len [find where list=$AddressList and address=3.175.14.111]] = 0) do={ add list=$AddressList comment=krymr.com address=3.175.14.111 }
 :if ([:len [find where list=$AddressList and address=3.175.14.125]] = 0) do={ add list=$AddressList comment=krymr.com address=3.175.14.125 }
-:if ([:len [find where list=$AddressList and address=3.175.14.95]] = 0) do={ add list=$AddressList comment=krymr.com address=3.175.14.95 }
-:if ([:len [find where list=$AddressList and address=3.175.164.18]] = 0) do={ add list=$AddressList comment=krymr.com address=3.175.164.18 }
-:if ([:len [find where list=$AddressList and address=3.175.164.41]] = 0) do={ add list=$AddressList comment=krymr.com address=3.175.164.41 }
-:if ([:len [find where list=$AddressList and address=3.175.164.52]] = 0) do={ add list=$AddressList comment=krymr.com address=3.175.164.52 }

@@ -1,5 +1,7 @@
 :global AddressList
 /ip firewall address-list
+:if ([:len [find where list=$AddressList and address=65.9.106.119]] = 0) do={ add list=$AddressList comment=make.com address=65.9.106.119 }
+:if ([:len [find where list=$AddressList and address=65.9.106.26]] = 0) do={ add list=$AddressList comment=make.com address=65.9.106.26 }
 :if ([:len [find where list=$AddressList and address=65.9.106.29]] = 0) do={ add list=$AddressList comment=make.com address=65.9.106.29 }
 :if ([:len [find where list=$AddressList and address=65.9.106.47]] = 0) do={ add list=$AddressList comment=make.com address=65.9.106.47 }
 :if ([:len [find where list=$AddressList and address=65.9.187.113]] = 0) do={ add list=$AddressList comment=make.com address=65.9.187.113 }
@@ -178,5 +180,3 @@
 :if ([:len [find where list=$AddressList and address=99.84.9.90]] = 0) do={ add list=$AddressList comment=make.com address=99.84.9.90 }
 :if ([:len [find where list=$AddressList and address=99.84.9.93]] = 0) do={ add list=$AddressList comment=make.com address=99.84.9.93 }
 :if ([:len [find where list=$AddressList and address=99.84.91.102]] = 0) do={ add list=$AddressList comment=make.com address=99.84.91.102 }
-:if ([:len [find where list=$AddressList and address=99.84.91.109]] = 0) do={ add list=$AddressList comment=make.com address=99.84.91.109 }
-:if ([:len [find where list=$AddressList and address=99.84.91.111]] = 0) do={ add list=$AddressList comment=make.com address=99.84.91.111 }

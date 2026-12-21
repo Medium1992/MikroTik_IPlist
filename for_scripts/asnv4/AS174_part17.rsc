@@ -1,13 +1,5 @@
 :global AddressList
 /ip firewall address-list
-:if ([:len [find where list=$AddressList and address=207.42.136.0/21]] = 0) do={ add list=$AddressList comment=AS174 address=207.42.136.0/21 }
-:if ([:len [find where list=$AddressList and address=207.42.144.0/20]] = 0) do={ add list=$AddressList comment=AS174 address=207.42.144.0/20 }
-:if ([:len [find where list=$AddressList and address=207.42.16.0/22]] = 0) do={ add list=$AddressList comment=AS174 address=207.42.16.0/22 }
-:if ([:len [find where list=$AddressList and address=207.42.160.0/19]] = 0) do={ add list=$AddressList comment=AS174 address=207.42.160.0/19 }
-:if ([:len [find where list=$AddressList and address=207.42.21.0/24]] = 0) do={ add list=$AddressList comment=AS174 address=207.42.21.0/24 }
-:if ([:len [find where list=$AddressList and address=207.42.22.0/23]] = 0) do={ add list=$AddressList comment=AS174 address=207.42.22.0/23 }
-:if ([:len [find where list=$AddressList and address=207.42.224.0/24]] = 0) do={ add list=$AddressList comment=AS174 address=207.42.224.0/24 }
-:if ([:len [find where list=$AddressList and address=207.42.226.0/24]] = 0) do={ add list=$AddressList comment=AS174 address=207.42.226.0/24 }
 :if ([:len [find where list=$AddressList and address=207.42.228.0/22]] = 0) do={ add list=$AddressList comment=AS174 address=207.42.228.0/22 }
 :if ([:len [find where list=$AddressList and address=207.42.232.0/21]] = 0) do={ add list=$AddressList comment=AS174 address=207.42.232.0/21 }
 :if ([:len [find where list=$AddressList and address=207.42.24.0/21]] = 0) do={ add list=$AddressList comment=AS174 address=207.42.24.0/21 }
@@ -125,6 +117,7 @@
 :if ([:len [find where list=$AddressList and address=208.14.183.0/24]] = 0) do={ add list=$AddressList comment=AS174 address=208.14.183.0/24 }
 :if ([:len [find where list=$AddressList and address=208.14.184.0/21]] = 0) do={ add list=$AddressList comment=AS174 address=208.14.184.0/21 }
 :if ([:len [find where list=$AddressList and address=208.14.192.0/19]] = 0) do={ add list=$AddressList comment=AS174 address=208.14.192.0/19 }
+:if ([:len [find where list=$AddressList and address=208.14.32.0/19]] = 0) do={ add list=$AddressList comment=AS174 address=208.14.32.0/19 }
 :if ([:len [find where list=$AddressList and address=208.14.96.0/19]] = 0) do={ add list=$AddressList comment=AS174 address=208.14.96.0/19 }
 :if ([:len [find where list=$AddressList and address=208.15.0.0/20]] = 0) do={ add list=$AddressList comment=AS174 address=208.15.0.0/20 }
 :if ([:len [find where list=$AddressList and address=208.15.128.0/19]] = 0) do={ add list=$AddressList comment=AS174 address=208.15.128.0/19 }
@@ -180,3 +173,10 @@
 :if ([:len [find where list=$AddressList and address=208.18.128.0/19]] = 0) do={ add list=$AddressList comment=AS174 address=208.18.128.0/19 }
 :if ([:len [find where list=$AddressList and address=208.18.14.0/24]] = 0) do={ add list=$AddressList comment=AS174 address=208.18.14.0/24 }
 :if ([:len [find where list=$AddressList and address=208.18.16.0/20]] = 0) do={ add list=$AddressList comment=AS174 address=208.18.16.0/20 }
+:if ([:len [find where list=$AddressList and address=208.18.224.0/19]] = 0) do={ add list=$AddressList comment=AS174 address=208.18.224.0/19 }
+:if ([:len [find where list=$AddressList and address=208.18.32.0/19]] = 0) do={ add list=$AddressList comment=AS174 address=208.18.32.0/19 }
+:if ([:len [find where list=$AddressList and address=208.18.64.0/20]] = 0) do={ add list=$AddressList comment=AS174 address=208.18.64.0/20 }
+:if ([:len [find where list=$AddressList and address=208.18.8.0/22]] = 0) do={ add list=$AddressList comment=AS174 address=208.18.8.0/22 }
+:if ([:len [find where list=$AddressList and address=208.18.80.0/22]] = 0) do={ add list=$AddressList comment=AS174 address=208.18.80.0/22 }
+:if ([:len [find where list=$AddressList and address=208.18.85.0/24]] = 0) do={ add list=$AddressList comment=AS174 address=208.18.85.0/24 }
+:if ([:len [find where list=$AddressList and address=208.18.86.0/23]] = 0) do={ add list=$AddressList comment=AS174 address=208.18.86.0/23 }

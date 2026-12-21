@@ -1,5 +1,9 @@
 :global AddressList
 /ip firewall address-list
+:if ([:len [find where list=$AddressList and address=181.119.30.128/25]] = 0) do={ add list=$AddressList comment=ar address=181.119.30.128/25 }
+:if ([:len [find where list=$AddressList and address=181.119.31.0/24]] = 0) do={ add list=$AddressList comment=ar address=181.119.31.0/24 }
+:if ([:len [find where list=$AddressList and address=181.119.32.0/19]] = 0) do={ add list=$AddressList comment=ar address=181.119.32.0/19 }
+:if ([:len [find where list=$AddressList and address=181.119.71.0/24]] = 0) do={ add list=$AddressList comment=ar address=181.119.71.0/24 }
 :if ([:len [find where list=$AddressList and address=181.119.72.0/21]] = 0) do={ add list=$AddressList comment=ar address=181.119.72.0/21 }
 :if ([:len [find where list=$AddressList and address=181.119.80.0/23]] = 0) do={ add list=$AddressList comment=ar address=181.119.80.0/23 }
 :if ([:len [find where list=$AddressList and address=181.16.0.0/16]] = 0) do={ add list=$AddressList comment=ar address=181.16.0.0/16 }
@@ -176,7 +180,3 @@
 :if ([:len [find where list=$AddressList and address=186.13.128.0/19]] = 0) do={ add list=$AddressList comment=ar address=186.13.128.0/19 }
 :if ([:len [find where list=$AddressList and address=186.13.176.0/20]] = 0) do={ add list=$AddressList comment=ar address=186.13.176.0/20 }
 :if ([:len [find where list=$AddressList and address=186.13.208.0/21]] = 0) do={ add list=$AddressList comment=ar address=186.13.208.0/21 }
-:if ([:len [find where list=$AddressList and address=186.13.224.0/20]] = 0) do={ add list=$AddressList comment=ar address=186.13.224.0/20 }
-:if ([:len [find where list=$AddressList and address=186.13.240.0/21]] = 0) do={ add list=$AddressList comment=ar address=186.13.240.0/21 }
-:if ([:len [find where list=$AddressList and address=186.13.248.0/22]] = 0) do={ add list=$AddressList comment=ar address=186.13.248.0/22 }
-:if ([:len [find where list=$AddressList and address=186.13.253.0/24]] = 0) do={ add list=$AddressList comment=ar address=186.13.253.0/24 }

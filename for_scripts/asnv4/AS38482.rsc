@@ -10,7 +10,6 @@
 :if ([:len [find where list=$AddressList and address=117.102.101.0/24]] = 0) do={ add list=$AddressList comment=AS38482 address=117.102.101.0/24 }
 :if ([:len [find where list=$AddressList and address=117.102.103.0/24]] = 0) do={ add list=$AddressList comment=AS38482 address=117.102.103.0/24 }
 :if ([:len [find where list=$AddressList and address=117.102.107.0/24]] = 0) do={ add list=$AddressList comment=AS38482 address=117.102.107.0/24 }
-:if ([:len [find where list=$AddressList and address=117.102.109.0/24]] = 0) do={ add list=$AddressList comment=AS38482 address=117.102.109.0/24 }
 :if ([:len [find where list=$AddressList and address=117.102.113.0/24]] = 0) do={ add list=$AddressList comment=AS38482 address=117.102.113.0/24 }
 :if ([:len [find where list=$AddressList and address=117.102.116.0/24]] = 0) do={ add list=$AddressList comment=AS38482 address=117.102.116.0/24 }
 :if ([:len [find where list=$AddressList and address=117.102.122.0/24]] = 0) do={ add list=$AddressList comment=AS38482 address=117.102.122.0/24 }
@@ -31,7 +30,6 @@
 :if ([:len [find where list=$AddressList and address=182.253.195.0/24]] = 0) do={ add list=$AddressList comment=AS38482 address=182.253.195.0/24 }
 :if ([:len [find where list=$AddressList and address=182.253.201.0/24]] = 0) do={ add list=$AddressList comment=AS38482 address=182.253.201.0/24 }
 :if ([:len [find where list=$AddressList and address=182.253.204.0/23]] = 0) do={ add list=$AddressList comment=AS38482 address=182.253.204.0/23 }
-:if ([:len [find where list=$AddressList and address=182.253.219.0/24]] = 0) do={ add list=$AddressList comment=AS38482 address=182.253.219.0/24 }
 :if ([:len [find where list=$AddressList and address=182.253.221.0/24]] = 0) do={ add list=$AddressList comment=AS38482 address=182.253.221.0/24 }
 :if ([:len [find where list=$AddressList and address=182.253.225.0/24]] = 0) do={ add list=$AddressList comment=AS38482 address=182.253.225.0/24 }
 :if ([:len [find where list=$AddressList and address=182.253.23.0/24]] = 0) do={ add list=$AddressList comment=AS38482 address=182.253.23.0/24 }

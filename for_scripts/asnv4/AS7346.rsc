@@ -29,6 +29,7 @@
 :if ([:len [find where list=$AddressList and address=178.95.132.0/24]] = 0) do={ add list=$AddressList comment=AS7346 address=178.95.132.0/24 }
 :if ([:len [find where list=$AddressList and address=178.95.16.0/22]] = 0) do={ add list=$AddressList comment=AS7346 address=178.95.16.0/22 }
 :if ([:len [find where list=$AddressList and address=178.95.37.0/24]] = 0) do={ add list=$AddressList comment=AS7346 address=178.95.37.0/24 }
+:if ([:len [find where list=$AddressList and address=178.95.58.0/24]] = 0) do={ add list=$AddressList comment=AS7346 address=178.95.58.0/24 }
 :if ([:len [find where list=$AddressList and address=181.214.199.0/24]] = 0) do={ add list=$AddressList comment=AS7346 address=181.214.199.0/24 }
 :if ([:len [find where list=$AddressList and address=186.241.163.0/24]] = 0) do={ add list=$AddressList comment=AS7346 address=186.241.163.0/24 }
 :if ([:len [find where list=$AddressList and address=194.50.5.0/24]] = 0) do={ add list=$AddressList comment=AS7346 address=194.50.5.0/24 }
@@ -56,6 +57,7 @@
 :if ([:len [find where list=$AddressList and address=70.39.238.0/24]] = 0) do={ add list=$AddressList comment=AS7346 address=70.39.238.0/24 }
 :if ([:len [find where list=$AddressList and address=80.245.44.0/23]] = 0) do={ add list=$AddressList comment=AS7346 address=80.245.44.0/23 }
 :if ([:len [find where list=$AddressList and address=82.152.248.0/24]] = 0) do={ add list=$AddressList comment=AS7346 address=82.152.248.0/24 }
+:if ([:len [find where list=$AddressList and address=82.22.205.0/24]] = 0) do={ add list=$AddressList comment=AS7346 address=82.22.205.0/24 }
 :if ([:len [find where list=$AddressList and address=91.124.216.0/24]] = 0) do={ add list=$AddressList comment=AS7346 address=91.124.216.0/24 }
 :if ([:len [find where list=$AddressList and address=91.225.227.0/24]] = 0) do={ add list=$AddressList comment=AS7346 address=91.225.227.0/24 }
 :if ([:len [find where list=$AddressList and address=92.52.214.0/24]] = 0) do={ add list=$AddressList comment=AS7346 address=92.52.214.0/24 }

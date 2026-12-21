@@ -2,6 +2,8 @@
 :global RouteTab
 :global GateWay
 /ip route
+:if ([:len [/ip/route/find dst-address=2.21.176.147 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=2.21.176.147 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=bbc.com }
+:if ([:len [/ip/route/find dst-address=2.21.176.170 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=2.21.176.170 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=bbc.com }
 :if ([:len [/ip/route/find dst-address=2.21.188.152 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=2.21.188.152 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=bbc.com }
 :if ([:len [/ip/route/find dst-address=2.21.188.31 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=2.21.188.31 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=bbc.com }
 :if ([:len [/ip/route/find dst-address=2.21.224.167 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=2.21.224.167 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=bbc.com }
@@ -100,5 +102,3 @@
 :if ([:len [/ip/route/find dst-address=23.11.192.170 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=23.11.192.170 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=bbc.com }
 :if ([:len [/ip/route/find dst-address=23.12.111.248 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=23.12.111.248 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=bbc.com }
 :if ([:len [/ip/route/find dst-address=23.12.148.173 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=23.12.148.173 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=bbc.com }
-:if ([:len [/ip/route/find dst-address=23.12.156.208 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=23.12.156.208 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=bbc.com }
-:if ([:len [/ip/route/find dst-address=23.14.136.152 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=23.14.136.152 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=bbc.com }

@@ -19,10 +19,10 @@
 :if ([:len [find where list=$AddressList and address=141.171.208.0/22]] = 0) do={ add list=$AddressList comment=AS272096 address=141.171.208.0/22 }
 :if ([:len [find where list=$AddressList and address=141.171.212.0/24]] = 0) do={ add list=$AddressList comment=AS272096 address=141.171.212.0/24 }
 :if ([:len [find where list=$AddressList and address=141.171.216.0/23]] = 0) do={ add list=$AddressList comment=AS272096 address=141.171.216.0/23 }
-:if ([:len [find where list=$AddressList and address=141.171.222.0/24]] = 0) do={ add list=$AddressList comment=AS272096 address=141.171.222.0/24 }
-:if ([:len [find where list=$AddressList and address=141.171.228.0/23]] = 0) do={ add list=$AddressList comment=AS272096 address=141.171.228.0/23 }
-:if ([:len [find where list=$AddressList and address=141.171.232.0/22]] = 0) do={ add list=$AddressList comment=AS272096 address=141.171.232.0/22 }
-:if ([:len [find where list=$AddressList and address=141.171.236.0/23]] = 0) do={ add list=$AddressList comment=AS272096 address=141.171.236.0/23 }
+:if ([:len [find where list=$AddressList and address=141.171.222.0/23]] = 0) do={ add list=$AddressList comment=AS272096 address=141.171.222.0/23 }
+:if ([:len [find where list=$AddressList and address=141.171.224.0/24]] = 0) do={ add list=$AddressList comment=AS272096 address=141.171.224.0/24 }
+:if ([:len [find where list=$AddressList and address=141.171.228.0/22]] = 0) do={ add list=$AddressList comment=AS272096 address=141.171.228.0/22 }
+:if ([:len [find where list=$AddressList and address=141.171.232.0/21]] = 0) do={ add list=$AddressList comment=AS272096 address=141.171.232.0/21 }
 :if ([:len [find where list=$AddressList and address=141.171.240.0/21]] = 0) do={ add list=$AddressList comment=AS272096 address=141.171.240.0/21 }
 :if ([:len [find where list=$AddressList and address=141.171.248.0/24]] = 0) do={ add list=$AddressList comment=AS272096 address=141.171.248.0/24 }
 :if ([:len [find where list=$AddressList and address=149.174.0.0/18]] = 0) do={ add list=$AddressList comment=AS272096 address=149.174.0.0/18 }

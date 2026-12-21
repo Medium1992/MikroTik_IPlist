@@ -35,7 +35,13 @@
 :if ([:len [find where list=$AddressList and address=199.96.121.0/24]] = 0) do={ add list=$AddressList comment=AS11550 address=199.96.121.0/24 }
 :if ([:len [find where list=$AddressList and address=199.96.122.0/24]] = 0) do={ add list=$AddressList comment=AS11550 address=199.96.122.0/24 }
 :if ([:len [find where list=$AddressList and address=199.96.123.0/26]] = 0) do={ add list=$AddressList comment=AS11550 address=199.96.123.0/26 }
-:if ([:len [find where list=$AddressList and address=199.96.123.128/25]] = 0) do={ add list=$AddressList comment=AS11550 address=199.96.123.128/25 }
+:if ([:len [find where list=$AddressList and address=199.96.123.128/28]] = 0) do={ add list=$AddressList comment=AS11550 address=199.96.123.128/28 }
+:if ([:len [find where list=$AddressList and address=199.96.123.144/29]] = 0) do={ add list=$AddressList comment=AS11550 address=199.96.123.144/29 }
+:if ([:len [find where list=$AddressList and address=199.96.123.152/30]] = 0) do={ add list=$AddressList comment=AS11550 address=199.96.123.152/30 }
+:if ([:len [find where list=$AddressList and address=199.96.123.156/32]] = 0) do={ add list=$AddressList comment=AS11550 address=199.96.123.156/32 }
+:if ([:len [find where list=$AddressList and address=199.96.123.158/31]] = 0) do={ add list=$AddressList comment=AS11550 address=199.96.123.158/31 }
+:if ([:len [find where list=$AddressList and address=199.96.123.160/27]] = 0) do={ add list=$AddressList comment=AS11550 address=199.96.123.160/27 }
+:if ([:len [find where list=$AddressList and address=199.96.123.192/26]] = 0) do={ add list=$AddressList comment=AS11550 address=199.96.123.192/26 }
 :if ([:len [find where list=$AddressList and address=199.96.123.64/28]] = 0) do={ add list=$AddressList comment=AS11550 address=199.96.123.64/28 }
 :if ([:len [find where list=$AddressList and address=199.96.123.80/30]] = 0) do={ add list=$AddressList comment=AS11550 address=199.96.123.80/30 }
 :if ([:len [find where list=$AddressList and address=199.96.123.84/32]] = 0) do={ add list=$AddressList comment=AS11550 address=199.96.123.84/32 }

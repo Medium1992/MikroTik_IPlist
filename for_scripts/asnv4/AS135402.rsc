@@ -17,7 +17,6 @@
 :if ([:len [find where list=$AddressList and address=178.208.189.0/24]] = 0) do={ add list=$AddressList comment=AS135402 address=178.208.189.0/24 }
 :if ([:len [find where list=$AddressList and address=178.208.191.0/24]] = 0) do={ add list=$AddressList comment=AS135402 address=178.208.191.0/24 }
 :if ([:len [find where list=$AddressList and address=178.83.101.0/24]] = 0) do={ add list=$AddressList comment=AS135402 address=178.83.101.0/24 }
-:if ([:len [find where list=$AddressList and address=178.83.195.0/24]] = 0) do={ add list=$AddressList comment=AS135402 address=178.83.195.0/24 }
 :if ([:len [find where list=$AddressList and address=185.128.226.0/24]] = 0) do={ add list=$AddressList comment=AS135402 address=185.128.226.0/24 }
 :if ([:len [find where list=$AddressList and address=185.139.24.0/24]] = 0) do={ add list=$AddressList comment=AS135402 address=185.139.24.0/24 }
 :if ([:len [find where list=$AddressList and address=185.250.27.0/24]] = 0) do={ add list=$AddressList comment=AS135402 address=185.250.27.0/24 }
@@ -31,6 +30,7 @@
 :if ([:len [find where list=$AddressList and address=213.145.67.0/24]] = 0) do={ add list=$AddressList comment=AS135402 address=213.145.67.0/24 }
 :if ([:len [find where list=$AddressList and address=213.189.24.0/24]] = 0) do={ add list=$AddressList comment=AS135402 address=213.189.24.0/24 }
 :if ([:len [find where list=$AddressList and address=213.210.42.0/24]] = 0) do={ add list=$AddressList comment=AS135402 address=213.210.42.0/24 }
+:if ([:len [find where list=$AddressList and address=216.75.141.0/24]] = 0) do={ add list=$AddressList comment=AS135402 address=216.75.141.0/24 }
 :if ([:len [find where list=$AddressList and address=217.144.147.0/24]] = 0) do={ add list=$AddressList comment=AS135402 address=217.144.147.0/24 }
 :if ([:len [find where list=$AddressList and address=31.56.123.0/24]] = 0) do={ add list=$AddressList comment=AS135402 address=31.56.123.0/24 }
 :if ([:len [find where list=$AddressList and address=31.57.182.0/24]] = 0) do={ add list=$AddressList comment=AS135402 address=31.57.182.0/24 }

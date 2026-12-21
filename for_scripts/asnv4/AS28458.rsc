@@ -28,6 +28,7 @@
 :if ([:len [find where list=$AddressList and address=170.239.148.0/22]] = 0) do={ add list=$AddressList comment=AS28458 address=170.239.148.0/22 }
 :if ([:len [find where list=$AddressList and address=187.251.64.0/22]] = 0) do={ add list=$AddressList comment=AS28458 address=187.251.64.0/22 }
 :if ([:len [find where list=$AddressList and address=187.251.68.0/23]] = 0) do={ add list=$AddressList comment=AS28458 address=187.251.68.0/23 }
+:if ([:len [find where list=$AddressList and address=187.251.70.0/24]] = 0) do={ add list=$AddressList comment=AS28458 address=187.251.70.0/24 }
 :if ([:len [find where list=$AddressList and address=187.251.92.0/22]] = 0) do={ add list=$AddressList comment=AS28458 address=187.251.92.0/22 }
 :if ([:len [find where list=$AddressList and address=200.106.164.0/22]] = 0) do={ add list=$AddressList comment=AS28458 address=200.106.164.0/22 }
 :if ([:len [find where list=$AddressList and address=206.135.0.0/18]] = 0) do={ add list=$AddressList comment=AS28458 address=206.135.0.0/18 }
@@ -37,6 +38,7 @@
 :if ([:len [find where list=$AddressList and address=206.135.82.0/23]] = 0) do={ add list=$AddressList comment=AS28458 address=206.135.82.0/23 }
 :if ([:len [find where list=$AddressList and address=206.135.84.0/22]] = 0) do={ add list=$AddressList comment=AS28458 address=206.135.84.0/22 }
 :if ([:len [find where list=$AddressList and address=206.135.88.0/22]] = 0) do={ add list=$AddressList comment=AS28458 address=206.135.88.0/22 }
+:if ([:len [find where list=$AddressList and address=206.135.92.0/24]] = 0) do={ add list=$AddressList comment=AS28458 address=206.135.92.0/24 }
 :if ([:len [find where list=$AddressList and address=38.19.39.0/24]] = 0) do={ add list=$AddressList comment=AS28458 address=38.19.39.0/24 }
 :if ([:len [find where list=$AddressList and address=38.194.224.0/24]] = 0) do={ add list=$AddressList comment=AS28458 address=38.194.224.0/24 }
 :if ([:len [find where list=$AddressList and address=38.194.226.0/23]] = 0) do={ add list=$AddressList comment=AS28458 address=38.194.226.0/23 }

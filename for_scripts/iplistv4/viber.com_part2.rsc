@@ -1,5 +1,6 @@
 :global AddressList
 /ip firewall address-list
+:if ([:len [find where list=$AddressList and address=100.49.104.189]] = 0) do={ add list=$AddressList comment=viber.com address=100.49.104.189 }
 :if ([:len [find where list=$AddressList and address=100.49.108.251]] = 0) do={ add list=$AddressList comment=viber.com address=100.49.108.251 }
 :if ([:len [find where list=$AddressList and address=100.49.121.138]] = 0) do={ add list=$AddressList comment=viber.com address=100.49.121.138 }
 :if ([:len [find where list=$AddressList and address=100.49.124.119]] = 0) do={ add list=$AddressList comment=viber.com address=100.49.124.119 }
@@ -179,4 +180,3 @@
 :if ([:len [find where list=$AddressList and address=100.56.187.170]] = 0) do={ add list=$AddressList comment=viber.com address=100.56.187.170 }
 :if ([:len [find where list=$AddressList and address=100.56.206.78]] = 0) do={ add list=$AddressList comment=viber.com address=100.56.206.78 }
 :if ([:len [find where list=$AddressList and address=100.56.219.172]] = 0) do={ add list=$AddressList comment=viber.com address=100.56.219.172 }
-:if ([:len [find where list=$AddressList and address=100.56.22.216]] = 0) do={ add list=$AddressList comment=viber.com address=100.56.22.216 }

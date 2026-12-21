@@ -2,6 +2,9 @@
 :global RouteTab
 :global GateWay
 /ip route
+:if ([:len [/ip/route/find dst-address=111.7.66.153 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=111.7.66.153 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=tiktok.com }
+:if ([:len [/ip/route/find dst-address=111.7.66.154 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=111.7.66.154 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=tiktok.com }
+:if ([:len [/ip/route/find dst-address=111.7.66.155 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=111.7.66.155 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=tiktok.com }
 :if ([:len [/ip/route/find dst-address=112.83.75.85 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=112.83.75.85 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=tiktok.com }
 :if ([:len [/ip/route/find dst-address=112.83.75.87 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=112.83.75.87 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=tiktok.com }
 :if ([:len [/ip/route/find dst-address=112.92.61.26 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=112.92.61.26 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=tiktok.com }
@@ -99,6 +102,3 @@
 :if ([:len [/ip/route/find dst-address=113.96.147.108 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=113.96.147.108 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=tiktok.com }
 :if ([:len [/ip/route/find dst-address=113.96.147.109 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=113.96.147.109 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=tiktok.com }
 :if ([:len [/ip/route/find dst-address=113.96.147.111 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=113.96.147.111 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=tiktok.com }
-:if ([:len [/ip/route/find dst-address=113.96.147.112 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=113.96.147.112 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=tiktok.com }
-:if ([:len [/ip/route/find dst-address=113.96.147.113 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=113.96.147.113 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=tiktok.com }
-:if ([:len [/ip/route/find dst-address=113.96.147.117 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=113.96.147.117 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=tiktok.com }

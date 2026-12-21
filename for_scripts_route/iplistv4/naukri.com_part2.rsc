@@ -2,6 +2,12 @@
 :global RouteTab
 :global GateWay
 /ip route
+:if ([:len [/ip/route/find dst-address=104.127.28.36 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=104.127.28.36 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=naukri.com }
+:if ([:len [/ip/route/find dst-address=104.69.222.40 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=104.69.222.40 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=naukri.com }
+:if ([:len [/ip/route/find dst-address=104.69.222.41 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=104.69.222.41 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=naukri.com }
+:if ([:len [/ip/route/find dst-address=104.70.124.5 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=104.70.124.5 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=naukri.com }
+:if ([:len [/ip/route/find dst-address=104.72.158.115 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=104.72.158.115 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=naukri.com }
+:if ([:len [/ip/route/find dst-address=104.72.72.6 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=104.72.72.6 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=naukri.com }
 :if ([:len [/ip/route/find dst-address=104.72.73.72 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=104.72.73.72 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=naukri.com }
 :if ([:len [/ip/route/find dst-address=104.73.168.7 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=104.73.168.7 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=naukri.com }
 :if ([:len [/ip/route/find dst-address=104.73.170.141 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=104.73.170.141 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=naukri.com }
@@ -96,9 +102,3 @@
 :if ([:len [/ip/route/find dst-address=104.97.14.211 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=104.97.14.211 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=naukri.com }
 :if ([:len [/ip/route/find dst-address=104.97.14.219 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=104.97.14.219 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=naukri.com }
 :if ([:len [/ip/route/find dst-address=104.97.14.234 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=104.97.14.234 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=naukri.com }
-:if ([:len [/ip/route/find dst-address=104.97.14.24 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=104.97.14.24 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=naukri.com }
-:if ([:len [/ip/route/find dst-address=104.97.14.240 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=104.97.14.240 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=naukri.com }
-:if ([:len [/ip/route/find dst-address=104.97.14.57 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=104.97.14.57 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=naukri.com }
-:if ([:len [/ip/route/find dst-address=104.97.14.59 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=104.97.14.59 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=naukri.com }
-:if ([:len [/ip/route/find dst-address=104.97.14.73 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=104.97.14.73 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=naukri.com }
-:if ([:len [/ip/route/find dst-address=104.97.14.83 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=104.97.14.83 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=naukri.com }

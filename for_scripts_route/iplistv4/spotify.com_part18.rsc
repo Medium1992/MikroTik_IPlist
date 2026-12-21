@@ -2,12 +2,24 @@
 :global RouteTab
 :global GateWay
 /ip route
+:if ([:len [/ip/route/find dst-address=2.21.23.70 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=2.21.23.70 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=spotify.com }
+:if ([:len [/ip/route/find dst-address=2.21.23.71 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=2.21.23.71 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=spotify.com }
+:if ([:len [/ip/route/find dst-address=2.21.23.75 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=2.21.23.75 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=spotify.com }
+:if ([:len [/ip/route/find dst-address=2.21.23.76 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=2.21.23.76 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=spotify.com }
+:if ([:len [/ip/route/find dst-address=2.21.23.78 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=2.21.23.78 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=spotify.com }
+:if ([:len [/ip/route/find dst-address=2.21.23.79 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=2.21.23.79 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=spotify.com }
+:if ([:len [/ip/route/find dst-address=2.21.23.8 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=2.21.23.8 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=spotify.com }
+:if ([:len [/ip/route/find dst-address=2.21.23.81 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=2.21.23.81 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=spotify.com }
+:if ([:len [/ip/route/find dst-address=2.21.23.82 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=2.21.23.82 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=spotify.com }
+:if ([:len [/ip/route/find dst-address=2.21.23.83 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=2.21.23.83 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=spotify.com }
 :if ([:len [/ip/route/find dst-address=2.21.23.84 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=2.21.23.84 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=spotify.com }
 :if ([:len [/ip/route/find dst-address=2.21.23.86 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=2.21.23.86 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=spotify.com }
 :if ([:len [/ip/route/find dst-address=2.21.23.87 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=2.21.23.87 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=spotify.com }
 :if ([:len [/ip/route/find dst-address=2.21.23.88 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=2.21.23.88 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=spotify.com }
+:if ([:len [/ip/route/find dst-address=2.21.23.90 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=2.21.23.90 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=spotify.com }
 :if ([:len [/ip/route/find dst-address=2.21.23.91 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=2.21.23.91 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=spotify.com }
 :if ([:len [/ip/route/find dst-address=2.21.23.92 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=2.21.23.92 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=spotify.com }
+:if ([:len [/ip/route/find dst-address=2.21.23.94 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=2.21.23.94 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=spotify.com }
 :if ([:len [/ip/route/find dst-address=2.21.23.96 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=2.21.23.96 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=spotify.com }
 :if ([:len [/ip/route/find dst-address=2.21.23.98 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=2.21.23.98 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=spotify.com }
 :if ([:len [/ip/route/find dst-address=2.21.23.99 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=2.21.23.99 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=spotify.com }
@@ -90,15 +102,3 @@
 :if ([:len [/ip/route/find dst-address=2.21.64.175 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=2.21.64.175 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=spotify.com }
 :if ([:len [/ip/route/find dst-address=2.21.64.176 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=2.21.64.176 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=spotify.com }
 :if ([:len [/ip/route/find dst-address=2.21.64.177 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=2.21.64.177 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=spotify.com }
-:if ([:len [/ip/route/find dst-address=2.21.64.180 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=2.21.64.180 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=spotify.com }
-:if ([:len [/ip/route/find dst-address=2.21.64.181 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=2.21.64.181 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=spotify.com }
-:if ([:len [/ip/route/find dst-address=2.21.64.183 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=2.21.64.183 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=spotify.com }
-:if ([:len [/ip/route/find dst-address=2.21.64.184 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=2.21.64.184 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=spotify.com }
-:if ([:len [/ip/route/find dst-address=2.21.64.186 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=2.21.64.186 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=spotify.com }
-:if ([:len [/ip/route/find dst-address=2.21.64.189 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=2.21.64.189 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=spotify.com }
-:if ([:len [/ip/route/find dst-address=2.21.69.17 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=2.21.69.17 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=spotify.com }
-:if ([:len [/ip/route/find dst-address=2.21.69.18 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=2.21.69.18 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=spotify.com }
-:if ([:len [/ip/route/find dst-address=2.21.69.8 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=2.21.69.8 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=spotify.com }
-:if ([:len [/ip/route/find dst-address=2.21.69.9 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=2.21.69.9 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=spotify.com }
-:if ([:len [/ip/route/find dst-address=2.21.72.133 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=2.21.72.133 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=spotify.com }
-:if ([:len [/ip/route/find dst-address=2.21.72.149 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=2.21.72.149 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=spotify.com }

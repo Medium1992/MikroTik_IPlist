@@ -1,5 +1,17 @@
 :global AddressList
 /ip firewall address-list
+:if ([:len [find where list=$AddressList and address=99.80.175.61]] = 0) do={ add list=$AddressList comment=bbc.com address=99.80.175.61 }
+:if ([:len [find where list=$AddressList and address=99.80.176.39]] = 0) do={ add list=$AddressList comment=bbc.com address=99.80.176.39 }
+:if ([:len [find where list=$AddressList and address=99.80.18.117]] = 0) do={ add list=$AddressList comment=bbc.com address=99.80.18.117 }
+:if ([:len [find where list=$AddressList and address=99.80.181.6]] = 0) do={ add list=$AddressList comment=bbc.com address=99.80.181.6 }
+:if ([:len [find where list=$AddressList and address=99.80.188.173]] = 0) do={ add list=$AddressList comment=bbc.com address=99.80.188.173 }
+:if ([:len [find where list=$AddressList and address=99.80.194.254]] = 0) do={ add list=$AddressList comment=bbc.com address=99.80.194.254 }
+:if ([:len [find where list=$AddressList and address=99.80.197.181]] = 0) do={ add list=$AddressList comment=bbc.com address=99.80.197.181 }
+:if ([:len [find where list=$AddressList and address=99.80.204.173]] = 0) do={ add list=$AddressList comment=bbc.com address=99.80.204.173 }
+:if ([:len [find where list=$AddressList and address=99.80.209.171]] = 0) do={ add list=$AddressList comment=bbc.com address=99.80.209.171 }
+:if ([:len [find where list=$AddressList and address=99.80.212.134]] = 0) do={ add list=$AddressList comment=bbc.com address=99.80.212.134 }
+:if ([:len [find where list=$AddressList and address=99.80.214.147]] = 0) do={ add list=$AddressList comment=bbc.com address=99.80.214.147 }
+:if ([:len [find where list=$AddressList and address=99.80.223.19]] = 0) do={ add list=$AddressList comment=bbc.com address=99.80.223.19 }
 :if ([:len [find where list=$AddressList and address=99.80.227.223]] = 0) do={ add list=$AddressList comment=bbc.com address=99.80.227.223 }
 :if ([:len [find where list=$AddressList and address=99.80.243.174]] = 0) do={ add list=$AddressList comment=bbc.com address=99.80.243.174 }
 :if ([:len [find where list=$AddressList and address=99.80.244.206]] = 0) do={ add list=$AddressList comment=bbc.com address=99.80.244.206 }

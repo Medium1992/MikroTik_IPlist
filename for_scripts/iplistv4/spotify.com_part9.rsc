@@ -1,5 +1,9 @@
 :global AddressList
 /ip firewall address-list
+:if ([:len [find where list=$AddressList and address=2.19.204.25]] = 0) do={ add list=$AddressList comment=spotify.com address=2.19.204.25 }
+:if ([:len [find where list=$AddressList and address=2.19.204.251]] = 0) do={ add list=$AddressList comment=spotify.com address=2.19.204.251 }
+:if ([:len [find where list=$AddressList and address=2.19.204.26]] = 0) do={ add list=$AddressList comment=spotify.com address=2.19.204.26 }
+:if ([:len [find where list=$AddressList and address=2.19.204.33]] = 0) do={ add list=$AddressList comment=spotify.com address=2.19.204.33 }
 :if ([:len [find where list=$AddressList and address=2.19.204.34]] = 0) do={ add list=$AddressList comment=spotify.com address=2.19.204.34 }
 :if ([:len [find where list=$AddressList and address=2.19.204.35]] = 0) do={ add list=$AddressList comment=spotify.com address=2.19.204.35 }
 :if ([:len [find where list=$AddressList and address=2.19.204.41]] = 0) do={ add list=$AddressList comment=spotify.com address=2.19.204.41 }
@@ -176,7 +180,3 @@
 :if ([:len [find where list=$AddressList and address=2.21.15.193]] = 0) do={ add list=$AddressList comment=spotify.com address=2.21.15.193 }
 :if ([:len [find where list=$AddressList and address=2.21.15.195]] = 0) do={ add list=$AddressList comment=spotify.com address=2.21.15.195 }
 :if ([:len [find where list=$AddressList and address=2.21.15.200]] = 0) do={ add list=$AddressList comment=spotify.com address=2.21.15.200 }
-:if ([:len [find where list=$AddressList and address=2.21.15.203]] = 0) do={ add list=$AddressList comment=spotify.com address=2.21.15.203 }
-:if ([:len [find where list=$AddressList and address=2.21.15.208]] = 0) do={ add list=$AddressList comment=spotify.com address=2.21.15.208 }
-:if ([:len [find where list=$AddressList and address=2.21.15.209]] = 0) do={ add list=$AddressList comment=spotify.com address=2.21.15.209 }
-:if ([:len [find where list=$AddressList and address=2.21.15.211]] = 0) do={ add list=$AddressList comment=spotify.com address=2.21.15.211 }

@@ -24,6 +24,7 @@
 :if ([:len [find where list=$AddressList and address=188.95.70.0/24]] = 0) do={ add list=$AddressList comment=AS3214 address=188.95.70.0/24 }
 :if ([:len [find where list=$AddressList and address=192.109.228.0/24]] = 0) do={ add list=$AddressList comment=AS3214 address=192.109.228.0/24 }
 :if ([:len [find where list=$AddressList and address=193.111.90.0/23]] = 0) do={ add list=$AddressList comment=AS3214 address=193.111.90.0/23 }
+:if ([:len [find where list=$AddressList and address=193.177.221.0/24]] = 0) do={ add list=$AddressList comment=AS3214 address=193.177.221.0/24 }
 :if ([:len [find where list=$AddressList and address=193.8.124.0/23]] = 0) do={ add list=$AddressList comment=AS3214 address=193.8.124.0/23 }
 :if ([:len [find where list=$AddressList and address=193.8.168.0/23]] = 0) do={ add list=$AddressList comment=AS3214 address=193.8.168.0/23 }
 :if ([:len [find where list=$AddressList and address=194.124.213.0/24]] = 0) do={ add list=$AddressList comment=AS3214 address=194.124.213.0/24 }
@@ -33,6 +34,7 @@
 :if ([:len [find where list=$AddressList and address=194.169.180.0/23]] = 0) do={ add list=$AddressList comment=AS3214 address=194.169.180.0/23 }
 :if ([:len [find where list=$AddressList and address=194.169.54.0/24]] = 0) do={ add list=$AddressList comment=AS3214 address=194.169.54.0/24 }
 :if ([:len [find where list=$AddressList and address=194.36.222.0/23]] = 0) do={ add list=$AddressList comment=AS3214 address=194.36.222.0/23 }
+:if ([:len [find where list=$AddressList and address=194.36.26.0/24]] = 0) do={ add list=$AddressList comment=AS3214 address=194.36.26.0/24 }
 :if ([:len [find where list=$AddressList and address=201.4.45.0/24]] = 0) do={ add list=$AddressList comment=AS3214 address=201.4.45.0/24 }
 :if ([:len [find where list=$AddressList and address=201.4.56.0/21]] = 0) do={ add list=$AddressList comment=AS3214 address=201.4.56.0/21 }
 :if ([:len [find where list=$AddressList and address=201.50.44.0/23]] = 0) do={ add list=$AddressList comment=AS3214 address=201.50.44.0/23 }

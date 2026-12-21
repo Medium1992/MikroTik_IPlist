@@ -1,5 +1,9 @@
 :global AddressList
 /ip firewall address-list
+:if ([:len [find where list=$AddressList and address=65.8.202.102]] = 0) do={ add list=$AddressList comment=zello.com address=65.8.202.102 }
+:if ([:len [find where list=$AddressList and address=65.8.202.120]] = 0) do={ add list=$AddressList comment=zello.com address=65.8.202.120 }
+:if ([:len [find where list=$AddressList and address=65.8.202.49]] = 0) do={ add list=$AddressList comment=zello.com address=65.8.202.49 }
+:if ([:len [find where list=$AddressList and address=65.8.202.80]] = 0) do={ add list=$AddressList comment=zello.com address=65.8.202.80 }
 :if ([:len [find where list=$AddressList and address=65.9.189.103]] = 0) do={ add list=$AddressList comment=zello.com address=65.9.189.103 }
 :if ([:len [find where list=$AddressList and address=65.9.189.113]] = 0) do={ add list=$AddressList comment=zello.com address=65.9.189.113 }
 :if ([:len [find where list=$AddressList and address=65.9.189.6]] = 0) do={ add list=$AddressList comment=zello.com address=65.9.189.6 }
@@ -32,6 +36,7 @@
 :if ([:len [find where list=$AddressList and address=98.86.24.79]] = 0) do={ add list=$AddressList comment=zello.com address=98.86.24.79 }
 :if ([:len [find where list=$AddressList and address=98.87.102.172]] = 0) do={ add list=$AddressList comment=zello.com address=98.87.102.172 }
 :if ([:len [find where list=$AddressList and address=98.88.165.43]] = 0) do={ add list=$AddressList comment=zello.com address=98.88.165.43 }
+:if ([:len [find where list=$AddressList and address=98.89.132.5]] = 0) do={ add list=$AddressList comment=zello.com address=98.89.132.5 }
 :if ([:len [find where list=$AddressList and address=98.89.192.130]] = 0) do={ add list=$AddressList comment=zello.com address=98.89.192.130 }
 :if ([:len [find where list=$AddressList and address=98.89.52.138]] = 0) do={ add list=$AddressList comment=zello.com address=98.89.52.138 }
 :if ([:len [find where list=$AddressList and address=98.90.169.234]] = 0) do={ add list=$AddressList comment=zello.com address=98.90.169.234 }

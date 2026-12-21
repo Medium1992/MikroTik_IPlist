@@ -94,10 +94,14 @@
 :if ([:len [find where list=$AddressList and address=142.251.39.83]] = 0) do={ add list=$AddressList comment=sentry.io address=142.251.39.83 }
 :if ([:len [find where list=$AddressList and address=149.28.63.197]] = 0) do={ add list=$AddressList comment=sentry.io address=149.28.63.197 }
 :if ([:len [find where list=$AddressList and address=151.101.1.195]] = 0) do={ add list=$AddressList comment=sentry.io address=151.101.1.195 }
+:if ([:len [find where list=$AddressList and address=151.101.130.132]] = 0) do={ add list=$AddressList comment=sentry.io address=151.101.130.132 }
 :if ([:len [find where list=$AddressList and address=151.101.130.217]] = 0) do={ add list=$AddressList comment=sentry.io address=151.101.130.217 }
+:if ([:len [find where list=$AddressList and address=151.101.194.132]] = 0) do={ add list=$AddressList comment=sentry.io address=151.101.194.132 }
 :if ([:len [find where list=$AddressList and address=151.101.194.217]] = 0) do={ add list=$AddressList comment=sentry.io address=151.101.194.217 }
+:if ([:len [find where list=$AddressList and address=151.101.2.132]] = 0) do={ add list=$AddressList comment=sentry.io address=151.101.2.132 }
 :if ([:len [find where list=$AddressList and address=151.101.2.217]] = 0) do={ add list=$AddressList comment=sentry.io address=151.101.2.217 }
 :if ([:len [find where list=$AddressList and address=151.101.65.195]] = 0) do={ add list=$AddressList comment=sentry.io address=151.101.65.195 }
+:if ([:len [find where list=$AddressList and address=151.101.66.132]] = 0) do={ add list=$AddressList comment=sentry.io address=151.101.66.132 }
 :if ([:len [find where list=$AddressList and address=151.101.66.217]] = 0) do={ add list=$AddressList comment=sentry.io address=151.101.66.217 }
 :if ([:len [find where list=$AddressList and address=172.217.16.147]] = 0) do={ add list=$AddressList comment=sentry.io address=172.217.16.147 }
 :if ([:len [find where list=$AddressList and address=172.217.16.179]] = 0) do={ add list=$AddressList comment=sentry.io address=172.217.16.179 }
@@ -176,7 +180,3 @@
 :if ([:len [find where list=$AddressList and address=188.114.97.12]] = 0) do={ add list=$AddressList comment=sentry.io address=188.114.97.12 }
 :if ([:len [find where list=$AddressList and address=188.114.97.2]] = 0) do={ add list=$AddressList comment=sentry.io address=188.114.97.2 }
 :if ([:len [find where list=$AddressList and address=188.114.97.3]] = 0) do={ add list=$AddressList comment=sentry.io address=188.114.97.3 }
-:if ([:len [find where list=$AddressList and address=188.114.97.4]] = 0) do={ add list=$AddressList comment=sentry.io address=188.114.97.4 }
-:if ([:len [find where list=$AddressList and address=188.114.97.7]] = 0) do={ add list=$AddressList comment=sentry.io address=188.114.97.7 }
-:if ([:len [find where list=$AddressList and address=188.114.97.9]] = 0) do={ add list=$AddressList comment=sentry.io address=188.114.97.9 }
-:if ([:len [find where list=$AddressList and address=192.178.170.121]] = 0) do={ add list=$AddressList comment=sentry.io address=192.178.170.121 }

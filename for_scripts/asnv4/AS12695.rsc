@@ -15,6 +15,7 @@
 :if ([:len [find where list=$AddressList and address=213.219.248.0/22]] = 0) do={ add list=$AddressList comment=AS12695 address=213.219.248.0/22 }
 :if ([:len [find where list=$AddressList and address=213.248.0.0/18]] = 0) do={ add list=$AddressList comment=AS12695 address=213.248.0.0/18 }
 :if ([:len [find where list=$AddressList and address=217.78.233.0/24]] = 0) do={ add list=$AddressList comment=AS12695 address=217.78.233.0/24 }
+:if ([:len [find where list=$AddressList and address=5.175.227.0/24]] = 0) do={ add list=$AddressList comment=AS12695 address=5.175.227.0/24 }
 :if ([:len [find where list=$AddressList and address=79.137.144.0/22]] = 0) do={ add list=$AddressList comment=AS12695 address=79.137.144.0/22 }
 :if ([:len [find where list=$AddressList and address=79.137.148.0/24]] = 0) do={ add list=$AddressList comment=AS12695 address=79.137.148.0/24 }
 :if ([:len [find where list=$AddressList and address=79.137.150.0/24]] = 0) do={ add list=$AddressList comment=AS12695 address=79.137.150.0/24 }
@@ -59,7 +60,6 @@
 :if ([:len [find where list=$AddressList and address=89.208.184.0/22]] = 0) do={ add list=$AddressList comment=AS12695 address=89.208.184.0/22 }
 :if ([:len [find where list=$AddressList and address=89.208.188.0/23]] = 0) do={ add list=$AddressList comment=AS12695 address=89.208.188.0/23 }
 :if ([:len [find where list=$AddressList and address=89.208.193.0/24]] = 0) do={ add list=$AddressList comment=AS12695 address=89.208.193.0/24 }
-:if ([:len [find where list=$AddressList and address=89.208.200.0/24]] = 0) do={ add list=$AddressList comment=AS12695 address=89.208.200.0/24 }
 :if ([:len [find where list=$AddressList and address=89.208.202.0/23]] = 0) do={ add list=$AddressList comment=AS12695 address=89.208.202.0/23 }
 :if ([:len [find where list=$AddressList and address=89.208.204.0/22]] = 0) do={ add list=$AddressList comment=AS12695 address=89.208.204.0/22 }
 :if ([:len [find where list=$AddressList and address=89.208.212.0/22]] = 0) do={ add list=$AddressList comment=AS12695 address=89.208.212.0/22 }

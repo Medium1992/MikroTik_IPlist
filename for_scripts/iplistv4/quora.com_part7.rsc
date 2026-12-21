@@ -1,5 +1,12 @@
 :global AddressList
 /ip firewall address-list
+:if ([:len [find where list=$AddressList and address=52.202.98.66]] = 0) do={ add list=$AddressList comment=quora.com address=52.202.98.66 }
+:if ([:len [find where list=$AddressList and address=52.203.136.22]] = 0) do={ add list=$AddressList comment=quora.com address=52.203.136.22 }
+:if ([:len [find where list=$AddressList and address=52.203.163.85]] = 0) do={ add list=$AddressList comment=quora.com address=52.203.163.85 }
+:if ([:len [find where list=$AddressList and address=52.203.202.198]] = 0) do={ add list=$AddressList comment=quora.com address=52.203.202.198 }
+:if ([:len [find where list=$AddressList and address=52.203.237.163]] = 0) do={ add list=$AddressList comment=quora.com address=52.203.237.163 }
+:if ([:len [find where list=$AddressList and address=52.203.240.147]] = 0) do={ add list=$AddressList comment=quora.com address=52.203.240.147 }
+:if ([:len [find where list=$AddressList and address=52.203.67.231]] = 0) do={ add list=$AddressList comment=quora.com address=52.203.67.231 }
 :if ([:len [find where list=$AddressList and address=52.203.72.6]] = 0) do={ add list=$AddressList comment=quora.com address=52.203.72.6 }
 :if ([:len [find where list=$AddressList and address=52.204.179.138]] = 0) do={ add list=$AddressList comment=quora.com address=52.204.179.138 }
 :if ([:len [find where list=$AddressList and address=52.204.183.72]] = 0) do={ add list=$AddressList comment=quora.com address=52.204.183.72 }
@@ -43,6 +50,7 @@
 :if ([:len [find where list=$AddressList and address=52.22.188.158]] = 0) do={ add list=$AddressList comment=quora.com address=52.22.188.158 }
 :if ([:len [find where list=$AddressList and address=52.22.19.61]] = 0) do={ add list=$AddressList comment=quora.com address=52.22.19.61 }
 :if ([:len [find where list=$AddressList and address=52.22.204.30]] = 0) do={ add list=$AddressList comment=quora.com address=52.22.204.30 }
+:if ([:len [find where list=$AddressList and address=52.22.214.49]] = 0) do={ add list=$AddressList comment=quora.com address=52.22.214.49 }
 :if ([:len [find where list=$AddressList and address=52.22.54.208]] = 0) do={ add list=$AddressList comment=quora.com address=52.22.54.208 }
 :if ([:len [find where list=$AddressList and address=52.22.6.70]] = 0) do={ add list=$AddressList comment=quora.com address=52.22.6.70 }
 :if ([:len [find where list=$AddressList and address=52.22.82.188]] = 0) do={ add list=$AddressList comment=quora.com address=52.22.82.188 }
@@ -172,11 +180,3 @@
 :if ([:len [find where list=$AddressList and address=52.72.104.36]] = 0) do={ add list=$AddressList comment=quora.com address=52.72.104.36 }
 :if ([:len [find where list=$AddressList and address=52.72.109.110]] = 0) do={ add list=$AddressList comment=quora.com address=52.72.109.110 }
 :if ([:len [find where list=$AddressList and address=52.72.125.152]] = 0) do={ add list=$AddressList comment=quora.com address=52.72.125.152 }
-:if ([:len [find where list=$AddressList and address=52.72.125.156]] = 0) do={ add list=$AddressList comment=quora.com address=52.72.125.156 }
-:if ([:len [find where list=$AddressList and address=52.72.141.78]] = 0) do={ add list=$AddressList comment=quora.com address=52.72.141.78 }
-:if ([:len [find where list=$AddressList and address=52.72.172.97]] = 0) do={ add list=$AddressList comment=quora.com address=52.72.172.97 }
-:if ([:len [find where list=$AddressList and address=52.72.180.18]] = 0) do={ add list=$AddressList comment=quora.com address=52.72.180.18 }
-:if ([:len [find where list=$AddressList and address=52.72.191.182]] = 0) do={ add list=$AddressList comment=quora.com address=52.72.191.182 }
-:if ([:len [find where list=$AddressList and address=52.72.202.147]] = 0) do={ add list=$AddressList comment=quora.com address=52.72.202.147 }
-:if ([:len [find where list=$AddressList and address=52.72.242.185]] = 0) do={ add list=$AddressList comment=quora.com address=52.72.242.185 }
-:if ([:len [find where list=$AddressList and address=52.72.255.252]] = 0) do={ add list=$AddressList comment=quora.com address=52.72.255.252 }

@@ -1,5 +1,9 @@
 :global AddressList
 /ip firewall address-list
+:if ([:len [find where list=$AddressList and address=184.24.4.118]] = 0) do={ add list=$AddressList comment=krymr.com address=184.24.4.118 }
+:if ([:len [find where list=$AddressList and address=184.24.93.84]] = 0) do={ add list=$AddressList comment=krymr.com address=184.24.93.84 }
+:if ([:len [find where list=$AddressList and address=184.24.95.117]] = 0) do={ add list=$AddressList comment=krymr.com address=184.24.95.117 }
+:if ([:len [find where list=$AddressList and address=184.25.18.24]] = 0) do={ add list=$AddressList comment=krymr.com address=184.25.18.24 }
 :if ([:len [find where list=$AddressList and address=184.25.31.113]] = 0) do={ add list=$AddressList comment=krymr.com address=184.25.31.113 }
 :if ([:len [find where list=$AddressList and address=184.25.5.127]] = 0) do={ add list=$AddressList comment=krymr.com address=184.25.5.127 }
 :if ([:len [find where list=$AddressList and address=184.25.7.196]] = 0) do={ add list=$AddressList comment=krymr.com address=184.25.7.196 }
@@ -176,7 +180,3 @@
 :if ([:len [find where list=$AddressList and address=2.17.69.87]] = 0) do={ add list=$AddressList comment=krymr.com address=2.17.69.87 }
 :if ([:len [find where list=$AddressList and address=2.18.139.30]] = 0) do={ add list=$AddressList comment=krymr.com address=2.18.139.30 }
 :if ([:len [find where list=$AddressList and address=2.18.150.57]] = 0) do={ add list=$AddressList comment=krymr.com address=2.18.150.57 }
-:if ([:len [find where list=$AddressList and address=2.18.199.250]] = 0) do={ add list=$AddressList comment=krymr.com address=2.18.199.250 }
-:if ([:len [find where list=$AddressList and address=2.18.20.136]] = 0) do={ add list=$AddressList comment=krymr.com address=2.18.20.136 }
-:if ([:len [find where list=$AddressList and address=2.18.20.145]] = 0) do={ add list=$AddressList comment=krymr.com address=2.18.20.145 }
-:if ([:len [find where list=$AddressList and address=2.18.220.104]] = 0) do={ add list=$AddressList comment=krymr.com address=2.18.220.104 }

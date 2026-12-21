@@ -1,5 +1,8 @@
 :global AddressList
 /ip firewall address-list
+:if ([:len [find where list=$AddressList and address=104.90.6.106]] = 0) do={ add list=$AddressList comment=tiktok.com address=104.90.6.106 }
+:if ([:len [find where list=$AddressList and address=104.90.6.107]] = 0) do={ add list=$AddressList comment=tiktok.com address=104.90.6.107 }
+:if ([:len [find where list=$AddressList and address=104.90.6.128]] = 0) do={ add list=$AddressList comment=tiktok.com address=104.90.6.128 }
 :if ([:len [find where list=$AddressList and address=104.90.6.130]] = 0) do={ add list=$AddressList comment=tiktok.com address=104.90.6.130 }
 :if ([:len [find where list=$AddressList and address=104.90.6.131]] = 0) do={ add list=$AddressList comment=tiktok.com address=104.90.6.131 }
 :if ([:len [find where list=$AddressList and address=104.90.6.136]] = 0) do={ add list=$AddressList comment=tiktok.com address=104.90.6.136 }
@@ -177,6 +180,3 @@
 :if ([:len [find where list=$AddressList and address=104.94.100.139]] = 0) do={ add list=$AddressList comment=tiktok.com address=104.94.100.139 }
 :if ([:len [find where list=$AddressList and address=104.94.100.144]] = 0) do={ add list=$AddressList comment=tiktok.com address=104.94.100.144 }
 :if ([:len [find where list=$AddressList and address=104.94.100.145]] = 0) do={ add list=$AddressList comment=tiktok.com address=104.94.100.145 }
-:if ([:len [find where list=$AddressList and address=104.94.100.146]] = 0) do={ add list=$AddressList comment=tiktok.com address=104.94.100.146 }
-:if ([:len [find where list=$AddressList and address=104.94.100.147]] = 0) do={ add list=$AddressList comment=tiktok.com address=104.94.100.147 }
-:if ([:len [find where list=$AddressList and address=104.94.100.152]] = 0) do={ add list=$AddressList comment=tiktok.com address=104.94.100.152 }

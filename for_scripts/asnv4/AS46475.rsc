@@ -75,6 +75,7 @@
 :if ([:len [find where list=$AddressList and address=38.67.216.0/24]] = 0) do={ add list=$AddressList comment=AS46475 address=38.67.216.0/24 }
 :if ([:len [find where list=$AddressList and address=38.69.225.0/24]] = 0) do={ add list=$AddressList comment=AS46475 address=38.69.225.0/24 }
 :if ([:len [find where list=$AddressList and address=38.86.174.0/24]] = 0) do={ add list=$AddressList comment=AS46475 address=38.86.174.0/24 }
+:if ([:len [find where list=$AddressList and address=38.86.18.0/24]] = 0) do={ add list=$AddressList comment=AS46475 address=38.86.18.0/24 }
 :if ([:len [find where list=$AddressList and address=38.86.228.0/23]] = 0) do={ add list=$AddressList comment=AS46475 address=38.86.228.0/23 }
 :if ([:len [find where list=$AddressList and address=38.86.91.0/24]] = 0) do={ add list=$AddressList comment=AS46475 address=38.86.91.0/24 }
 :if ([:len [find where list=$AddressList and address=38.92.61.0/24]] = 0) do={ add list=$AddressList comment=AS46475 address=38.92.61.0/24 }
@@ -150,6 +151,7 @@
 :if ([:len [find where list=$AddressList and address=89.117.85.0/24]] = 0) do={ add list=$AddressList comment=AS46475 address=89.117.85.0/24 }
 :if ([:len [find where list=$AddressList and address=89.117.94.0/24]] = 0) do={ add list=$AddressList comment=AS46475 address=89.117.94.0/24 }
 :if ([:len [find where list=$AddressList and address=89.117.96.0/24]] = 0) do={ add list=$AddressList comment=AS46475 address=89.117.96.0/24 }
+:if ([:len [find where list=$AddressList and address=91.124.104.0/24]] = 0) do={ add list=$AddressList comment=AS46475 address=91.124.104.0/24 }
 :if ([:len [find where list=$AddressList and address=91.124.237.0/24]] = 0) do={ add list=$AddressList comment=AS46475 address=91.124.237.0/24 }
 :if ([:len [find where list=$AddressList and address=91.246.51.0/24]] = 0) do={ add list=$AddressList comment=AS46475 address=91.246.51.0/24 }
 :if ([:len [find where list=$AddressList and address=91.247.163.0/24]] = 0) do={ add list=$AddressList comment=AS46475 address=91.247.163.0/24 }

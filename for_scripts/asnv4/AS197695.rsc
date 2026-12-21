@@ -76,10 +76,14 @@
 :if ([:len [find where list=$AddressList and address=195.208.2.0/23]] = 0) do={ add list=$AddressList comment=AS197695 address=195.208.2.0/23 }
 :if ([:len [find where list=$AddressList and address=195.208.39.0/24]] = 0) do={ add list=$AddressList comment=AS197695 address=195.208.39.0/24 }
 :if ([:len [find where list=$AddressList and address=195.208.56.0/24]] = 0) do={ add list=$AddressList comment=AS197695 address=195.208.56.0/24 }
+:if ([:len [find where list=$AddressList and address=195.209.188.0/24]] = 0) do={ add list=$AddressList comment=AS197695 address=195.209.188.0/24 }
 :if ([:len [find where list=$AddressList and address=195.24.70.0/23]] = 0) do={ add list=$AddressList comment=AS197695 address=195.24.70.0/23 }
 :if ([:len [find where list=$AddressList and address=212.158.160.0/21]] = 0) do={ add list=$AddressList comment=AS197695 address=212.158.160.0/21 }
 :if ([:len [find where list=$AddressList and address=212.158.169.0/24]] = 0) do={ add list=$AddressList comment=AS197695 address=212.158.169.0/24 }
 :if ([:len [find where list=$AddressList and address=212.158.172.0/24]] = 0) do={ add list=$AddressList comment=AS197695 address=212.158.172.0/24 }
+:if ([:len [find where list=$AddressList and address=212.193.162.0/24]] = 0) do={ add list=$AddressList comment=AS197695 address=212.193.162.0/24 }
+:if ([:len [find where list=$AddressList and address=212.193.164.0/24]] = 0) do={ add list=$AddressList comment=AS197695 address=212.193.164.0/24 }
+:if ([:len [find where list=$AddressList and address=212.193.186.0/24]] = 0) do={ add list=$AddressList comment=AS197695 address=212.193.186.0/24 }
 :if ([:len [find where list=$AddressList and address=212.24.32.0/23]] = 0) do={ add list=$AddressList comment=AS197695 address=212.24.32.0/23 }
 :if ([:len [find where list=$AddressList and address=212.24.35.0/24]] = 0) do={ add list=$AddressList comment=AS197695 address=212.24.35.0/24 }
 :if ([:len [find where list=$AddressList and address=212.24.36.0/24]] = 0) do={ add list=$AddressList comment=AS197695 address=212.24.36.0/24 }

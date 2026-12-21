@@ -1,5 +1,9 @@
 :global AddressList
 /ip firewall address-list
+:if ([:len [find where list=$AddressList and address=23.55.66.22]] = 0) do={ add list=$AddressList comment=krymr.com address=23.55.66.22 }
+:if ([:len [find where list=$AddressList and address=23.55.79.106]] = 0) do={ add list=$AddressList comment=krymr.com address=23.55.79.106 }
+:if ([:len [find where list=$AddressList and address=23.56.0.17]] = 0) do={ add list=$AddressList comment=krymr.com address=23.56.0.17 }
+:if ([:len [find where list=$AddressList and address=23.56.0.20]] = 0) do={ add list=$AddressList comment=krymr.com address=23.56.0.20 }
 :if ([:len [find where list=$AddressList and address=23.56.225.254]] = 0) do={ add list=$AddressList comment=krymr.com address=23.56.225.254 }
 :if ([:len [find where list=$AddressList and address=23.57.151.197]] = 0) do={ add list=$AddressList comment=krymr.com address=23.57.151.197 }
 :if ([:len [find where list=$AddressList and address=23.57.181.116]] = 0) do={ add list=$AddressList comment=krymr.com address=23.57.181.116 }
@@ -176,7 +180,3 @@
 :if ([:len [find where list=$AddressList and address=3.162.66.28]] = 0) do={ add list=$AddressList comment=krymr.com address=3.162.66.28 }
 :if ([:len [find where list=$AddressList and address=3.162.66.43]] = 0) do={ add list=$AddressList comment=krymr.com address=3.162.66.43 }
 :if ([:len [find where list=$AddressList and address=3.162.66.97]] = 0) do={ add list=$AddressList comment=krymr.com address=3.162.66.97 }
-:if ([:len [find where list=$AddressList and address=3.163.158.113]] = 0) do={ add list=$AddressList comment=krymr.com address=3.163.158.113 }
-:if ([:len [find where list=$AddressList and address=3.163.158.16]] = 0) do={ add list=$AddressList comment=krymr.com address=3.163.158.16 }
-:if ([:len [find where list=$AddressList and address=3.163.158.40]] = 0) do={ add list=$AddressList comment=krymr.com address=3.163.158.40 }
-:if ([:len [find where list=$AddressList and address=3.163.158.6]] = 0) do={ add list=$AddressList comment=krymr.com address=3.163.158.6 }

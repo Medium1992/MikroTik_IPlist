@@ -25,7 +25,6 @@
 :if ([:len [find where list=$AddressList and address=139.241.96.0/21]] = 0) do={ add list=$AddressList comment=AS27064 address=139.241.96.0/21 }
 :if ([:len [find where list=$AddressList and address=139.242.1.0/24]] = 0) do={ add list=$AddressList comment=AS27064 address=139.242.1.0/24 }
 :if ([:len [find where list=$AddressList and address=139.242.112.0/21]] = 0) do={ add list=$AddressList comment=AS27064 address=139.242.112.0/21 }
-:if ([:len [find where list=$AddressList and address=139.242.124.0/24]] = 0) do={ add list=$AddressList comment=AS27064 address=139.242.124.0/24 }
 :if ([:len [find where list=$AddressList and address=139.242.200.0/22]] = 0) do={ add list=$AddressList comment=AS27064 address=139.242.200.0/22 }
 :if ([:len [find where list=$AddressList and address=139.242.38.0/23]] = 0) do={ add list=$AddressList comment=AS27064 address=139.242.38.0/23 }
 :if ([:len [find where list=$AddressList and address=139.242.40.0/23]] = 0) do={ add list=$AddressList comment=AS27064 address=139.242.40.0/23 }
@@ -38,6 +37,7 @@
 :if ([:len [find where list=$AddressList and address=139.243.3.0/24]] = 0) do={ add list=$AddressList comment=AS27064 address=139.243.3.0/24 }
 :if ([:len [find where list=$AddressList and address=139.243.64.0/24]] = 0) do={ add list=$AddressList comment=AS27064 address=139.243.64.0/24 }
 :if ([:len [find where list=$AddressList and address=139.244.64.0/23]] = 0) do={ add list=$AddressList comment=AS27064 address=139.244.64.0/23 }
+:if ([:len [find where list=$AddressList and address=139.244.66.0/24]] = 0) do={ add list=$AddressList comment=AS27064 address=139.244.66.0/24 }
 :if ([:len [find where list=$AddressList and address=139.247.8.0/23]] = 0) do={ add list=$AddressList comment=AS27064 address=139.247.8.0/23 }
 :if ([:len [find where list=$AddressList and address=139.252.0.0/17]] = 0) do={ add list=$AddressList comment=AS27064 address=139.252.0.0/17 }
 :if ([:len [find where list=$AddressList and address=139.253.0.0/16]] = 0) do={ add list=$AddressList comment=AS27064 address=139.253.0.0/16 }

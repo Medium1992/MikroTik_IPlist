@@ -1,5 +1,16 @@
 :global AddressList
 /ip firewall address-list
+:if ([:len [find where list=$AddressList and address=13.249.8.22]] = 0) do={ add list=$AddressList comment=duolingo.com address=13.249.8.22 }
+:if ([:len [find where list=$AddressList and address=13.249.8.24]] = 0) do={ add list=$AddressList comment=duolingo.com address=13.249.8.24 }
+:if ([:len [find where list=$AddressList and address=13.249.8.29]] = 0) do={ add list=$AddressList comment=duolingo.com address=13.249.8.29 }
+:if ([:len [find where list=$AddressList and address=13.249.8.31]] = 0) do={ add list=$AddressList comment=duolingo.com address=13.249.8.31 }
+:if ([:len [find where list=$AddressList and address=13.249.8.34]] = 0) do={ add list=$AddressList comment=duolingo.com address=13.249.8.34 }
+:if ([:len [find where list=$AddressList and address=13.249.8.36]] = 0) do={ add list=$AddressList comment=duolingo.com address=13.249.8.36 }
+:if ([:len [find where list=$AddressList and address=13.249.8.40]] = 0) do={ add list=$AddressList comment=duolingo.com address=13.249.8.40 }
+:if ([:len [find where list=$AddressList and address=13.249.8.41]] = 0) do={ add list=$AddressList comment=duolingo.com address=13.249.8.41 }
+:if ([:len [find where list=$AddressList and address=13.249.8.42]] = 0) do={ add list=$AddressList comment=duolingo.com address=13.249.8.42 }
+:if ([:len [find where list=$AddressList and address=13.249.8.54]] = 0) do={ add list=$AddressList comment=duolingo.com address=13.249.8.54 }
+:if ([:len [find where list=$AddressList and address=13.249.8.58]] = 0) do={ add list=$AddressList comment=duolingo.com address=13.249.8.58 }
 :if ([:len [find where list=$AddressList and address=13.249.8.68]] = 0) do={ add list=$AddressList comment=duolingo.com address=13.249.8.68 }
 :if ([:len [find where list=$AddressList and address=13.249.8.70]] = 0) do={ add list=$AddressList comment=duolingo.com address=13.249.8.70 }
 :if ([:len [find where list=$AddressList and address=13.249.8.71]] = 0) do={ add list=$AddressList comment=duolingo.com address=13.249.8.71 }
@@ -169,14 +180,3 @@
 :if ([:len [find where list=$AddressList and address=13.33.187.81]] = 0) do={ add list=$AddressList comment=duolingo.com address=13.33.187.81 }
 :if ([:len [find where list=$AddressList and address=13.33.235.106]] = 0) do={ add list=$AddressList comment=duolingo.com address=13.33.235.106 }
 :if ([:len [find where list=$AddressList and address=13.33.235.113]] = 0) do={ add list=$AddressList comment=duolingo.com address=13.33.235.113 }
-:if ([:len [find where list=$AddressList and address=13.33.235.123]] = 0) do={ add list=$AddressList comment=duolingo.com address=13.33.235.123 }
-:if ([:len [find where list=$AddressList and address=13.33.235.127]] = 0) do={ add list=$AddressList comment=duolingo.com address=13.33.235.127 }
-:if ([:len [find where list=$AddressList and address=13.33.235.128]] = 0) do={ add list=$AddressList comment=duolingo.com address=13.33.235.128 }
-:if ([:len [find where list=$AddressList and address=13.33.235.14]] = 0) do={ add list=$AddressList comment=duolingo.com address=13.33.235.14 }
-:if ([:len [find where list=$AddressList and address=13.33.235.18]] = 0) do={ add list=$AddressList comment=duolingo.com address=13.33.235.18 }
-:if ([:len [find where list=$AddressList and address=13.33.235.2]] = 0) do={ add list=$AddressList comment=duolingo.com address=13.33.235.2 }
-:if ([:len [find where list=$AddressList and address=13.33.235.22]] = 0) do={ add list=$AddressList comment=duolingo.com address=13.33.235.22 }
-:if ([:len [find where list=$AddressList and address=13.33.235.29]] = 0) do={ add list=$AddressList comment=duolingo.com address=13.33.235.29 }
-:if ([:len [find where list=$AddressList and address=13.33.235.34]] = 0) do={ add list=$AddressList comment=duolingo.com address=13.33.235.34 }
-:if ([:len [find where list=$AddressList and address=13.33.235.35]] = 0) do={ add list=$AddressList comment=duolingo.com address=13.33.235.35 }
-:if ([:len [find where list=$AddressList and address=13.33.235.36]] = 0) do={ add list=$AddressList comment=duolingo.com address=13.33.235.36 }

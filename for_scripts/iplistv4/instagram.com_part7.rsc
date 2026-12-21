@@ -165,7 +165,9 @@
 :if ([:len [find where list=$AddressList and address=57.144.62.144]] = 0) do={ add list=$AddressList comment=instagram.com address=57.144.62.144 }
 :if ([:len [find where list=$AddressList and address=57.144.62.145]] = 0) do={ add list=$AddressList comment=instagram.com address=57.144.62.145 }
 :if ([:len [find where list=$AddressList and address=57.144.62.192]] = 0) do={ add list=$AddressList comment=instagram.com address=57.144.62.192 }
+:if ([:len [find where list=$AddressList and address=57.144.62.196]] = 0) do={ add list=$AddressList comment=instagram.com address=57.144.62.196 }
 :if ([:len [find where list=$AddressList and address=57.144.62.34]] = 0) do={ add list=$AddressList comment=instagram.com address=57.144.62.34 }
+:if ([:len [find where list=$AddressList and address=57.144.62.36]] = 0) do={ add list=$AddressList comment=instagram.com address=57.144.62.36 }
 :if ([:len [find where list=$AddressList and address=57.144.62.5]] = 0) do={ add list=$AddressList comment=instagram.com address=57.144.62.5 }
 :if ([:len [find where list=$AddressList and address=57.144.64.5]] = 0) do={ add list=$AddressList comment=instagram.com address=57.144.64.5 }
 :if ([:len [find where list=$AddressList and address=57.144.66.192]] = 0) do={ add list=$AddressList comment=instagram.com address=57.144.66.192 }
@@ -178,5 +180,3 @@
 :if ([:len [find where list=$AddressList and address=57.144.68.196]] = 0) do={ add list=$AddressList comment=instagram.com address=57.144.68.196 }
 :if ([:len [find where list=$AddressList and address=57.144.68.34]] = 0) do={ add list=$AddressList comment=instagram.com address=57.144.68.34 }
 :if ([:len [find where list=$AddressList and address=57.144.68.36]] = 0) do={ add list=$AddressList comment=instagram.com address=57.144.68.36 }
-:if ([:len [find where list=$AddressList and address=57.144.68.5]] = 0) do={ add list=$AddressList comment=instagram.com address=57.144.68.5 }
-:if ([:len [find where list=$AddressList and address=57.144.70.5]] = 0) do={ add list=$AddressList comment=instagram.com address=57.144.70.5 }

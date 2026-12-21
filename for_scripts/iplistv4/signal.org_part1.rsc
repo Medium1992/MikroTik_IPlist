@@ -30,6 +30,7 @@
 :if ([:len [find where list=$AddressList and address=100.50.121.217]] = 0) do={ add list=$AddressList comment=signal.org address=100.50.121.217 }
 :if ([:len [find where list=$AddressList and address=100.50.173.163]] = 0) do={ add list=$AddressList comment=signal.org address=100.50.173.163 }
 :if ([:len [find where list=$AddressList and address=100.50.199.106]] = 0) do={ add list=$AddressList comment=signal.org address=100.50.199.106 }
+:if ([:len [find where list=$AddressList and address=100.50.47.30]] = 0) do={ add list=$AddressList comment=signal.org address=100.50.47.30 }
 :if ([:len [find where list=$AddressList and address=100.51.249.92]] = 0) do={ add list=$AddressList comment=signal.org address=100.51.249.92 }
 :if ([:len [find where list=$AddressList and address=100.51.43.201]] = 0) do={ add list=$AddressList comment=signal.org address=100.51.43.201 }
 :if ([:len [find where list=$AddressList and address=100.52.1.186]] = 0) do={ add list=$AddressList comment=signal.org address=100.52.1.186 }
@@ -179,4 +180,3 @@
 :if ([:len [find where list=$AddressList and address=13.216.168.27]] = 0) do={ add list=$AddressList comment=signal.org address=13.216.168.27 }
 :if ([:len [find where list=$AddressList and address=13.216.179.31]] = 0) do={ add list=$AddressList comment=signal.org address=13.216.179.31 }
 :if ([:len [find where list=$AddressList and address=13.217.140.137]] = 0) do={ add list=$AddressList comment=signal.org address=13.217.140.137 }
-:if ([:len [find where list=$AddressList and address=13.217.70.124]] = 0) do={ add list=$AddressList comment=signal.org address=13.217.70.124 }

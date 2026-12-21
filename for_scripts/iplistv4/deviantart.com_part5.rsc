@@ -1,5 +1,9 @@
 :global AddressList
 /ip firewall address-list
+:if ([:len [find where list=$AddressList and address=3.175.34.107]] = 0) do={ add list=$AddressList comment=deviantart.com address=3.175.34.107 }
+:if ([:len [find where list=$AddressList and address=3.175.34.11]] = 0) do={ add list=$AddressList comment=deviantart.com address=3.175.34.11 }
+:if ([:len [find where list=$AddressList and address=3.175.34.126]] = 0) do={ add list=$AddressList comment=deviantart.com address=3.175.34.126 }
+:if ([:len [find where list=$AddressList and address=3.175.34.2]] = 0) do={ add list=$AddressList comment=deviantart.com address=3.175.34.2 }
 :if ([:len [find where list=$AddressList and address=3.175.34.33]] = 0) do={ add list=$AddressList comment=deviantart.com address=3.175.34.33 }
 :if ([:len [find where list=$AddressList and address=3.175.34.34]] = 0) do={ add list=$AddressList comment=deviantart.com address=3.175.34.34 }
 :if ([:len [find where list=$AddressList and address=3.175.34.49]] = 0) do={ add list=$AddressList comment=deviantart.com address=3.175.34.49 }
@@ -176,7 +180,3 @@
 :if ([:len [find where list=$AddressList and address=99.84.152.109]] = 0) do={ add list=$AddressList comment=deviantart.com address=99.84.152.109 }
 :if ([:len [find where list=$AddressList and address=99.84.152.119]] = 0) do={ add list=$AddressList comment=deviantart.com address=99.84.152.119 }
 :if ([:len [find where list=$AddressList and address=99.84.152.121]] = 0) do={ add list=$AddressList comment=deviantart.com address=99.84.152.121 }
-:if ([:len [find where list=$AddressList and address=99.84.152.126]] = 0) do={ add list=$AddressList comment=deviantart.com address=99.84.152.126 }
-:if ([:len [find where list=$AddressList and address=99.84.152.2]] = 0) do={ add list=$AddressList comment=deviantart.com address=99.84.152.2 }
-:if ([:len [find where list=$AddressList and address=99.84.152.27]] = 0) do={ add list=$AddressList comment=deviantart.com address=99.84.152.27 }
-:if ([:len [find where list=$AddressList and address=99.84.152.50]] = 0) do={ add list=$AddressList comment=deviantart.com address=99.84.152.50 }

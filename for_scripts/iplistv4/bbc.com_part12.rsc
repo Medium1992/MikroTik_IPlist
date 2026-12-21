@@ -1,5 +1,8 @@
 :global AddressList
 /ip firewall address-list
+:if ([:len [find where list=$AddressList and address=3.164.64.205]] = 0) do={ add list=$AddressList comment=bbc.com address=3.164.64.205 }
+:if ([:len [find where list=$AddressList and address=3.164.65.11]] = 0) do={ add list=$AddressList comment=bbc.com address=3.164.65.11 }
+:if ([:len [find where list=$AddressList and address=3.164.68.108]] = 0) do={ add list=$AddressList comment=bbc.com address=3.164.68.108 }
 :if ([:len [find where list=$AddressList and address=3.164.68.14]] = 0) do={ add list=$AddressList comment=bbc.com address=3.164.68.14 }
 :if ([:len [find where list=$AddressList and address=3.164.68.73]] = 0) do={ add list=$AddressList comment=bbc.com address=3.164.68.73 }
 :if ([:len [find where list=$AddressList and address=3.164.68.85]] = 0) do={ add list=$AddressList comment=bbc.com address=3.164.68.85 }
@@ -177,6 +180,3 @@
 :if ([:len [find where list=$AddressList and address=3.175.36.157]] = 0) do={ add list=$AddressList comment=bbc.com address=3.175.36.157 }
 :if ([:len [find where list=$AddressList and address=3.175.63.82]] = 0) do={ add list=$AddressList comment=bbc.com address=3.175.63.82 }
 :if ([:len [find where list=$AddressList and address=3.175.7.82]] = 0) do={ add list=$AddressList comment=bbc.com address=3.175.7.82 }
-:if ([:len [find where list=$AddressList and address=3.175.77.83]] = 0) do={ add list=$AddressList comment=bbc.com address=3.175.77.83 }
-:if ([:len [find where list=$AddressList and address=3.175.83.216]] = 0) do={ add list=$AddressList comment=bbc.com address=3.175.83.216 }
-:if ([:len [find where list=$AddressList and address=3.175.86.112]] = 0) do={ add list=$AddressList comment=bbc.com address=3.175.86.112 }

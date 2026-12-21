@@ -23,13 +23,12 @@
 :if ([:len [find where list=$AddressList and address=103.59.193.0/24]] = 0) do={ add list=$AddressList comment=AS133275 address=103.59.193.0/24 }
 :if ([:len [find where list=$AddressList and address=103.59.194.0/23]] = 0) do={ add list=$AddressList comment=AS133275 address=103.59.194.0/23 }
 :if ([:len [find where list=$AddressList and address=103.59.196.0/22]] = 0) do={ add list=$AddressList comment=AS133275 address=103.59.196.0/22 }
-:if ([:len [find where list=$AddressList and address=103.86.41.0/24]] = 0) do={ add list=$AddressList comment=AS133275 address=103.86.41.0/24 }
+:if ([:len [find where list=$AddressList and address=103.86.40.0/23]] = 0) do={ add list=$AddressList comment=AS133275 address=103.86.40.0/23 }
 :if ([:len [find where list=$AddressList and address=103.95.120.0/22]] = 0) do={ add list=$AddressList comment=AS133275 address=103.95.120.0/22 }
 :if ([:len [find where list=$AddressList and address=137.59.240.0/22]] = 0) do={ add list=$AddressList comment=AS133275 address=137.59.240.0/22 }
 :if ([:len [find where list=$AddressList and address=157.119.125.0/24]] = 0) do={ add list=$AddressList comment=AS133275 address=157.119.125.0/24 }
 :if ([:len [find where list=$AddressList and address=157.119.126.0/23]] = 0) do={ add list=$AddressList comment=AS133275 address=157.119.126.0/23 }
 :if ([:len [find where list=$AddressList and address=157.119.216.0/22]] = 0) do={ add list=$AddressList comment=AS133275 address=157.119.216.0/22 }
-:if ([:len [find where list=$AddressList and address=165.99.134.0/24]] = 0) do={ add list=$AddressList comment=AS133275 address=165.99.134.0/24 }
 :if ([:len [find where list=$AddressList and address=175.111.132.0/22]] = 0) do={ add list=$AddressList comment=AS133275 address=175.111.132.0/22 }
 :if ([:len [find where list=$AddressList and address=210.16.81.0/24]] = 0) do={ add list=$AddressList comment=AS133275 address=210.16.81.0/24 }
 :if ([:len [find where list=$AddressList and address=210.16.82.0/23]] = 0) do={ add list=$AddressList comment=AS133275 address=210.16.82.0/23 }

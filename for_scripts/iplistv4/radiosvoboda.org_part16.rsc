@@ -1,5 +1,22 @@
 :global AddressList
 /ip firewall address-list
+:if ([:len [find where list=$AddressList and address=54.239.168.115]] = 0) do={ add list=$AddressList comment=radiosvoboda.org address=54.239.168.115 }
+:if ([:len [find where list=$AddressList and address=54.239.168.120]] = 0) do={ add list=$AddressList comment=radiosvoboda.org address=54.239.168.120 }
+:if ([:len [find where list=$AddressList and address=54.239.168.29]] = 0) do={ add list=$AddressList comment=radiosvoboda.org address=54.239.168.29 }
+:if ([:len [find where list=$AddressList and address=54.239.168.73]] = 0) do={ add list=$AddressList comment=radiosvoboda.org address=54.239.168.73 }
+:if ([:len [find where list=$AddressList and address=54.239.195.106]] = 0) do={ add list=$AddressList comment=radiosvoboda.org address=54.239.195.106 }
+:if ([:len [find where list=$AddressList and address=54.239.195.117]] = 0) do={ add list=$AddressList comment=radiosvoboda.org address=54.239.195.117 }
+:if ([:len [find where list=$AddressList and address=54.239.195.49]] = 0) do={ add list=$AddressList comment=radiosvoboda.org address=54.239.195.49 }
+:if ([:len [find where list=$AddressList and address=54.239.195.98]] = 0) do={ add list=$AddressList comment=radiosvoboda.org address=54.239.195.98 }
+:if ([:len [find where list=$AddressList and address=54.240.174.100]] = 0) do={ add list=$AddressList comment=radiosvoboda.org address=54.240.174.100 }
+:if ([:len [find where list=$AddressList and address=54.240.174.103]] = 0) do={ add list=$AddressList comment=radiosvoboda.org address=54.240.174.103 }
+:if ([:len [find where list=$AddressList and address=54.240.174.107]] = 0) do={ add list=$AddressList comment=radiosvoboda.org address=54.240.174.107 }
+:if ([:len [find where list=$AddressList and address=54.240.174.129]] = 0) do={ add list=$AddressList comment=radiosvoboda.org address=54.240.174.129 }
+:if ([:len [find where list=$AddressList and address=54.240.174.24]] = 0) do={ add list=$AddressList comment=radiosvoboda.org address=54.240.174.24 }
+:if ([:len [find where list=$AddressList and address=54.240.174.36]] = 0) do={ add list=$AddressList comment=radiosvoboda.org address=54.240.174.36 }
+:if ([:len [find where list=$AddressList and address=54.240.174.97]] = 0) do={ add list=$AddressList comment=radiosvoboda.org address=54.240.174.97 }
+:if ([:len [find where list=$AddressList and address=62.115.252.11]] = 0) do={ add list=$AddressList comment=radiosvoboda.org address=62.115.252.11 }
+:if ([:len [find where list=$AddressList and address=62.115.252.18]] = 0) do={ add list=$AddressList comment=radiosvoboda.org address=62.115.252.18 }
 :if ([:len [find where list=$AddressList and address=62.115.252.32]] = 0) do={ add list=$AddressList comment=radiosvoboda.org address=62.115.252.32 }
 :if ([:len [find where list=$AddressList and address=62.115.252.40]] = 0) do={ add list=$AddressList comment=radiosvoboda.org address=62.115.252.40 }
 :if ([:len [find where list=$AddressList and address=62.115.252.41]] = 0) do={ add list=$AddressList comment=radiosvoboda.org address=62.115.252.41 }
@@ -163,20 +180,3 @@
 :if ([:len [find where list=$AddressList and address=80.239.254.33]] = 0) do={ add list=$AddressList comment=radiosvoboda.org address=80.239.254.33 }
 :if ([:len [find where list=$AddressList and address=80.239.254.34]] = 0) do={ add list=$AddressList comment=radiosvoboda.org address=80.239.254.34 }
 :if ([:len [find where list=$AddressList and address=80.239.254.36]] = 0) do={ add list=$AddressList comment=radiosvoboda.org address=80.239.254.36 }
-:if ([:len [find where list=$AddressList and address=80.239.254.37]] = 0) do={ add list=$AddressList comment=radiosvoboda.org address=80.239.254.37 }
-:if ([:len [find where list=$AddressList and address=80.239.254.38]] = 0) do={ add list=$AddressList comment=radiosvoboda.org address=80.239.254.38 }
-:if ([:len [find where list=$AddressList and address=80.239.254.39]] = 0) do={ add list=$AddressList comment=radiosvoboda.org address=80.239.254.39 }
-:if ([:len [find where list=$AddressList and address=80.239.254.40]] = 0) do={ add list=$AddressList comment=radiosvoboda.org address=80.239.254.40 }
-:if ([:len [find where list=$AddressList and address=80.239.254.44]] = 0) do={ add list=$AddressList comment=radiosvoboda.org address=80.239.254.44 }
-:if ([:len [find where list=$AddressList and address=80.67.82.25]] = 0) do={ add list=$AddressList comment=radiosvoboda.org address=80.67.82.25 }
-:if ([:len [find where list=$AddressList and address=80.67.82.9]] = 0) do={ add list=$AddressList comment=radiosvoboda.org address=80.67.82.9 }
-:if ([:len [find where list=$AddressList and address=84.53.132.209]] = 0) do={ add list=$AddressList comment=radiosvoboda.org address=84.53.132.209 }
-:if ([:len [find where list=$AddressList and address=84.53.132.211]] = 0) do={ add list=$AddressList comment=radiosvoboda.org address=84.53.132.211 }
-:if ([:len [find where list=$AddressList and address=84.53.133.168]] = 0) do={ add list=$AddressList comment=radiosvoboda.org address=84.53.133.168 }
-:if ([:len [find where list=$AddressList and address=84.53.133.176]] = 0) do={ add list=$AddressList comment=radiosvoboda.org address=84.53.133.176 }
-:if ([:len [find where list=$AddressList and address=88.221.123.41]] = 0) do={ add list=$AddressList comment=radiosvoboda.org address=88.221.123.41 }
-:if ([:len [find where list=$AddressList and address=88.221.123.65]] = 0) do={ add list=$AddressList comment=radiosvoboda.org address=88.221.123.65 }
-:if ([:len [find where list=$AddressList and address=88.221.123.67]] = 0) do={ add list=$AddressList comment=radiosvoboda.org address=88.221.123.67 }
-:if ([:len [find where list=$AddressList and address=88.221.123.82]] = 0) do={ add list=$AddressList comment=radiosvoboda.org address=88.221.123.82 }
-:if ([:len [find where list=$AddressList and address=88.221.134.249]] = 0) do={ add list=$AddressList comment=radiosvoboda.org address=88.221.134.249 }
-:if ([:len [find where list=$AddressList and address=88.221.196.112]] = 0) do={ add list=$AddressList comment=radiosvoboda.org address=88.221.196.112 }

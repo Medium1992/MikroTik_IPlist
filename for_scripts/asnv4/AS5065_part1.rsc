@@ -28,7 +28,6 @@
 :if ([:len [find where list=$AddressList and address=104.234.121.0/24]] = 0) do={ add list=$AddressList comment=AS5065 address=104.234.121.0/24 }
 :if ([:len [find where list=$AddressList and address=104.234.164.0/24]] = 0) do={ add list=$AddressList comment=AS5065 address=104.234.164.0/24 }
 :if ([:len [find where list=$AddressList and address=104.234.185.0/24]] = 0) do={ add list=$AddressList comment=AS5065 address=104.234.185.0/24 }
-:if ([:len [find where list=$AddressList and address=104.234.218.0/24]] = 0) do={ add list=$AddressList comment=AS5065 address=104.234.218.0/24 }
 :if ([:len [find where list=$AddressList and address=104.234.221.0/24]] = 0) do={ add list=$AddressList comment=AS5065 address=104.234.221.0/24 }
 :if ([:len [find where list=$AddressList and address=104.234.248.0/23]] = 0) do={ add list=$AddressList comment=AS5065 address=104.234.248.0/23 }
 :if ([:len [find where list=$AddressList and address=104.247.104.0/22]] = 0) do={ add list=$AddressList comment=AS5065 address=104.247.104.0/22 }
@@ -62,6 +61,7 @@
 :if ([:len [find where list=$AddressList and address=151.242.48.0/24]] = 0) do={ add list=$AddressList comment=AS5065 address=151.242.48.0/24 }
 :if ([:len [find where list=$AddressList and address=151.242.60.0/24]] = 0) do={ add list=$AddressList comment=AS5065 address=151.242.60.0/24 }
 :if ([:len [find where list=$AddressList and address=151.242.62.0/24]] = 0) do={ add list=$AddressList comment=AS5065 address=151.242.62.0/24 }
+:if ([:len [find where list=$AddressList and address=151.242.9.0/24]] = 0) do={ add list=$AddressList comment=AS5065 address=151.242.9.0/24 }
 :if ([:len [find where list=$AddressList and address=151.243.140.0/24]] = 0) do={ add list=$AddressList comment=AS5065 address=151.243.140.0/24 }
 :if ([:len [find where list=$AddressList and address=155.229.0.0/24]] = 0) do={ add list=$AddressList comment=AS5065 address=155.229.0.0/24 }
 :if ([:len [find where list=$AddressList and address=155.229.16.0/23]] = 0) do={ add list=$AddressList comment=AS5065 address=155.229.16.0/23 }

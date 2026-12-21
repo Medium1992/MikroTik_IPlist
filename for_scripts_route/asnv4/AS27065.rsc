@@ -20,6 +20,7 @@
 :if ([:len [/ip/route/find dst-address=137.95.208.0/22 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=137.95.208.0/22 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=AS27065 }
 :if ([:len [/ip/route/find dst-address=137.95.213.0/24 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=137.95.213.0/24 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=AS27065 }
 :if ([:len [/ip/route/find dst-address=137.95.254.0/23 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=137.95.254.0/23 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=AS27065 }
+:if ([:len [/ip/route/find dst-address=137.95.28.0/23 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=137.95.28.0/23 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=AS27065 }
 :if ([:len [/ip/route/find dst-address=137.95.3.0/24 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=137.95.3.0/24 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=AS27065 }
 :if ([:len [/ip/route/find dst-address=137.95.31.0/24 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=137.95.31.0/24 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=AS27065 }
 :if ([:len [/ip/route/find dst-address=137.95.48.0/21 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=137.95.48.0/21 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=AS27065 }

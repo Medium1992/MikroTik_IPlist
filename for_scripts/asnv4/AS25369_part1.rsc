@@ -19,6 +19,7 @@
 :if ([:len [find where list=$AddressList and address=128.127.151.0/24]] = 0) do={ add list=$AddressList comment=AS25369 address=128.127.151.0/24 }
 :if ([:len [find where list=$AddressList and address=130.78.184.0/24]] = 0) do={ add list=$AddressList comment=AS25369 address=130.78.184.0/24 }
 :if ([:len [find where list=$AddressList and address=134.255.243.0/24]] = 0) do={ add list=$AddressList comment=AS25369 address=134.255.243.0/24 }
+:if ([:len [find where list=$AddressList and address=135.126.84.0/24]] = 0) do={ add list=$AddressList comment=AS25369 address=135.126.84.0/24 }
 :if ([:len [find where list=$AddressList and address=140.233.162.0/24]] = 0) do={ add list=$AddressList comment=AS25369 address=140.233.162.0/24 }
 :if ([:len [find where list=$AddressList and address=141.11.35.0/24]] = 0) do={ add list=$AddressList comment=AS25369 address=141.11.35.0/24 }
 :if ([:len [find where list=$AddressList and address=141.138.225.0/24]] = 0) do={ add list=$AddressList comment=AS25369 address=141.138.225.0/24 }
@@ -41,7 +42,6 @@
 :if ([:len [find where list=$AddressList and address=178.239.168.0/23]] = 0) do={ add list=$AddressList comment=AS25369 address=178.239.168.0/23 }
 :if ([:len [find where list=$AddressList and address=178.239.170.0/24]] = 0) do={ add list=$AddressList comment=AS25369 address=178.239.170.0/24 }
 :if ([:len [find where list=$AddressList and address=178.239.172.0/22]] = 0) do={ add list=$AddressList comment=AS25369 address=178.239.172.0/22 }
-:if ([:len [find where list=$AddressList and address=178.95.163.0/24]] = 0) do={ add list=$AddressList comment=AS25369 address=178.95.163.0/24 }
 :if ([:len [find where list=$AddressList and address=185.114.224.0/24]] = 0) do={ add list=$AddressList comment=AS25369 address=185.114.224.0/24 }
 :if ([:len [find where list=$AddressList and address=185.121.136.0/22]] = 0) do={ add list=$AddressList comment=AS25369 address=185.121.136.0/22 }
 :if ([:len [find where list=$AddressList and address=185.125.204.0/22]] = 0) do={ add list=$AddressList comment=AS25369 address=185.125.204.0/22 }

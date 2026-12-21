@@ -1,5 +1,9 @@
 :global AddressList
 /ip firewall address-list
+:if ([:len [find where list=$AddressList and address=23.37.226.200]] = 0) do={ add list=$AddressList comment=krymr.com address=23.37.226.200 }
+:if ([:len [find where list=$AddressList and address=23.37.226.88]] = 0) do={ add list=$AddressList comment=krymr.com address=23.37.226.88 }
+:if ([:len [find where list=$AddressList and address=23.37.7.182]] = 0) do={ add list=$AddressList comment=krymr.com address=23.37.7.182 }
+:if ([:len [find where list=$AddressList and address=23.37.92.175]] = 0) do={ add list=$AddressList comment=krymr.com address=23.37.92.175 }
 :if ([:len [find where list=$AddressList and address=23.38.123.169]] = 0) do={ add list=$AddressList comment=krymr.com address=23.38.123.169 }
 :if ([:len [find where list=$AddressList and address=23.38.123.171]] = 0) do={ add list=$AddressList comment=krymr.com address=23.38.123.171 }
 :if ([:len [find where list=$AddressList and address=23.38.123.71]] = 0) do={ add list=$AddressList comment=krymr.com address=23.38.123.71 }
@@ -176,7 +180,3 @@
 :if ([:len [find where list=$AddressList and address=23.55.48.217]] = 0) do={ add list=$AddressList comment=krymr.com address=23.55.48.217 }
 :if ([:len [find where list=$AddressList and address=23.55.48.225]] = 0) do={ add list=$AddressList comment=krymr.com address=23.55.48.225 }
 :if ([:len [find where list=$AddressList and address=23.55.48.232]] = 0) do={ add list=$AddressList comment=krymr.com address=23.55.48.232 }
-:if ([:len [find where list=$AddressList and address=23.55.66.22]] = 0) do={ add list=$AddressList comment=krymr.com address=23.55.66.22 }
-:if ([:len [find where list=$AddressList and address=23.55.79.106]] = 0) do={ add list=$AddressList comment=krymr.com address=23.55.79.106 }
-:if ([:len [find where list=$AddressList and address=23.56.0.17]] = 0) do={ add list=$AddressList comment=krymr.com address=23.56.0.17 }
-:if ([:len [find where list=$AddressList and address=23.56.0.20]] = 0) do={ add list=$AddressList comment=krymr.com address=23.56.0.20 }

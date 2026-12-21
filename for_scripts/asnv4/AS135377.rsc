@@ -74,6 +74,7 @@
 :if ([:len [find where list=$AddressList and address=128.14.236.0/23]] = 0) do={ add list=$AddressList comment=AS135377 address=128.14.236.0/23 }
 :if ([:len [find where list=$AddressList and address=128.14.239.0/24]] = 0) do={ add list=$AddressList comment=AS135377 address=128.14.239.0/24 }
 :if ([:len [find where list=$AddressList and address=129.227.143.0/24]] = 0) do={ add list=$AddressList comment=AS135377 address=129.227.143.0/24 }
+:if ([:len [find where list=$AddressList and address=134.168.213.0/24]] = 0) do={ add list=$AddressList comment=AS135377 address=134.168.213.0/24 }
 :if ([:len [find where list=$AddressList and address=134.168.224.0/23]] = 0) do={ add list=$AddressList comment=AS135377 address=134.168.224.0/23 }
 :if ([:len [find where list=$AddressList and address=134.168.226.0/24]] = 0) do={ add list=$AddressList comment=AS135377 address=134.168.226.0/24 }
 :if ([:len [find where list=$AddressList and address=134.168.229.0/24]] = 0) do={ add list=$AddressList comment=AS135377 address=134.168.229.0/24 }
@@ -167,6 +168,7 @@
 :if ([:len [find where list=$AddressList and address=82.24.21.0/24]] = 0) do={ add list=$AddressList comment=AS135377 address=82.24.21.0/24 }
 :if ([:len [find where list=$AddressList and address=82.24.71.0/24]] = 0) do={ add list=$AddressList comment=AS135377 address=82.24.71.0/24 }
 :if ([:len [find where list=$AddressList and address=82.26.147.0/24]] = 0) do={ add list=$AddressList comment=AS135377 address=82.26.147.0/24 }
+:if ([:len [find where list=$AddressList and address=82.27.135.0/24]] = 0) do={ add list=$AddressList comment=AS135377 address=82.27.135.0/24 }
 :if ([:len [find where list=$AddressList and address=82.27.95.0/24]] = 0) do={ add list=$AddressList comment=AS135377 address=82.27.95.0/24 }
 :if ([:len [find where list=$AddressList and address=82.38.168.0/24]] = 0) do={ add list=$AddressList comment=AS135377 address=82.38.168.0/24 }
 :if ([:len [find where list=$AddressList and address=82.38.183.0/24]] = 0) do={ add list=$AddressList comment=AS135377 address=82.38.183.0/24 }

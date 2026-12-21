@@ -1,5 +1,16 @@
 :global AddressList
 /ip firewall address-list
+:if ([:len [find where list=$AddressList and address=213.246.228.128/27]] = 0) do={ add list=$AddressList comment=be address=213.246.228.128/27 }
+:if ([:len [find where list=$AddressList and address=213.246.228.160/28]] = 0) do={ add list=$AddressList comment=be address=213.246.228.160/28 }
+:if ([:len [find where list=$AddressList and address=213.246.228.176/29]] = 0) do={ add list=$AddressList comment=be address=213.246.228.176/29 }
+:if ([:len [find where list=$AddressList and address=213.246.228.192/26]] = 0) do={ add list=$AddressList comment=be address=213.246.228.192/26 }
+:if ([:len [find where list=$AddressList and address=213.246.229.0/24]] = 0) do={ add list=$AddressList comment=be address=213.246.229.0/24 }
+:if ([:len [find where list=$AddressList and address=213.246.230.0/28]] = 0) do={ add list=$AddressList comment=be address=213.246.230.0/28 }
+:if ([:len [find where list=$AddressList and address=213.246.230.128/25]] = 0) do={ add list=$AddressList comment=be address=213.246.230.128/25 }
+:if ([:len [find where list=$AddressList and address=213.246.230.16/29]] = 0) do={ add list=$AddressList comment=be address=213.246.230.16/29 }
+:if ([:len [find where list=$AddressList and address=213.246.230.32/27]] = 0) do={ add list=$AddressList comment=be address=213.246.230.32/27 }
+:if ([:len [find where list=$AddressList and address=213.246.230.64/26]] = 0) do={ add list=$AddressList comment=be address=213.246.230.64/26 }
+:if ([:len [find where list=$AddressList and address=213.246.231.0/25]] = 0) do={ add list=$AddressList comment=be address=213.246.231.0/25 }
 :if ([:len [find where list=$AddressList and address=213.246.231.128/27]] = 0) do={ add list=$AddressList comment=be address=213.246.231.128/27 }
 :if ([:len [find where list=$AddressList and address=213.246.231.160/29]] = 0) do={ add list=$AddressList comment=be address=213.246.231.160/29 }
 :if ([:len [find where list=$AddressList and address=213.246.231.176/28]] = 0) do={ add list=$AddressList comment=be address=213.246.231.176/28 }
@@ -169,14 +180,3 @@
 :if ([:len [find where list=$AddressList and address=213.39.120.8/29]] = 0) do={ add list=$AddressList comment=be address=213.39.120.8/29 }
 :if ([:len [find where list=$AddressList and address=213.39.121.160/27]] = 0) do={ add list=$AddressList comment=be address=213.39.121.160/27 }
 :if ([:len [find where list=$AddressList and address=213.39.121.192/28]] = 0) do={ add list=$AddressList comment=be address=213.39.121.192/28 }
-:if ([:len [find where list=$AddressList and address=213.39.122.0/29]] = 0) do={ add list=$AddressList comment=be address=213.39.122.0/29 }
-:if ([:len [find where list=$AddressList and address=213.39.122.104/29]] = 0) do={ add list=$AddressList comment=be address=213.39.122.104/29 }
-:if ([:len [find where list=$AddressList and address=213.39.122.16/29]] = 0) do={ add list=$AddressList comment=be address=213.39.122.16/29 }
-:if ([:len [find where list=$AddressList and address=213.39.122.176/28]] = 0) do={ add list=$AddressList comment=be address=213.39.122.176/28 }
-:if ([:len [find where list=$AddressList and address=213.39.122.88/29]] = 0) do={ add list=$AddressList comment=be address=213.39.122.88/29 }
-:if ([:len [find where list=$AddressList and address=213.39.69.240/28]] = 0) do={ add list=$AddressList comment=be address=213.39.69.240/28 }
-:if ([:len [find where list=$AddressList and address=213.39.70.140/30]] = 0) do={ add list=$AddressList comment=be address=213.39.70.140/30 }
-:if ([:len [find where list=$AddressList and address=213.39.76.232/29]] = 0) do={ add list=$AddressList comment=be address=213.39.76.232/29 }
-:if ([:len [find where list=$AddressList and address=213.39.76.240/28]] = 0) do={ add list=$AddressList comment=be address=213.39.76.240/28 }
-:if ([:len [find where list=$AddressList and address=213.39.77.192/29]] = 0) do={ add list=$AddressList comment=be address=213.39.77.192/29 }
-:if ([:len [find where list=$AddressList and address=213.39.78.41/32]] = 0) do={ add list=$AddressList comment=be address=213.39.78.41/32 }

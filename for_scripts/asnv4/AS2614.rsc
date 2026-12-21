@@ -17,6 +17,7 @@
 :if ([:len [find where list=$AddressList and address=193.226.56.0/24]] = 0) do={ add list=$AddressList comment=AS2614 address=193.226.56.0/24 }
 :if ([:len [find where list=$AddressList and address=193.226.8.0/21]] = 0) do={ add list=$AddressList comment=AS2614 address=193.226.8.0/21 }
 :if ([:len [find where list=$AddressList and address=193.226.93.0/24]] = 0) do={ add list=$AddressList comment=AS2614 address=193.226.93.0/24 }
+:if ([:len [find where list=$AddressList and address=193.230.157.0/24]] = 0) do={ add list=$AddressList comment=AS2614 address=193.230.157.0/24 }
 :if ([:len [find where list=$AddressList and address=193.230.188.0/24]] = 0) do={ add list=$AddressList comment=AS2614 address=193.230.188.0/24 }
 :if ([:len [find where list=$AddressList and address=193.230.234.0/23]] = 0) do={ add list=$AddressList comment=AS2614 address=193.230.234.0/23 }
 :if ([:len [find where list=$AddressList and address=193.230.238.0/23]] = 0) do={ add list=$AddressList comment=AS2614 address=193.230.238.0/23 }
@@ -27,7 +28,6 @@
 :if ([:len [find where list=$AddressList and address=193.231.136.0/24]] = 0) do={ add list=$AddressList comment=AS2614 address=193.231.136.0/24 }
 :if ([:len [find where list=$AddressList and address=193.231.147.0/24]] = 0) do={ add list=$AddressList comment=AS2614 address=193.231.147.0/24 }
 :if ([:len [find where list=$AddressList and address=193.231.148.0/24]] = 0) do={ add list=$AddressList comment=AS2614 address=193.231.148.0/24 }
-:if ([:len [find where list=$AddressList and address=193.231.157.0/24]] = 0) do={ add list=$AddressList comment=AS2614 address=193.231.157.0/24 }
 :if ([:len [find where list=$AddressList and address=193.231.158.0/24]] = 0) do={ add list=$AddressList comment=AS2614 address=193.231.158.0/24 }
 :if ([:len [find where list=$AddressList and address=193.231.17.0/24]] = 0) do={ add list=$AddressList comment=AS2614 address=193.231.17.0/24 }
 :if ([:len [find where list=$AddressList and address=193.231.2.0/24]] = 0) do={ add list=$AddressList comment=AS2614 address=193.231.2.0/24 }

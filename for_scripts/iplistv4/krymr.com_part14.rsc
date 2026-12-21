@@ -1,5 +1,9 @@
 :global AddressList
 /ip firewall address-list
+:if ([:len [find where list=$AddressList and address=3.175.14.95]] = 0) do={ add list=$AddressList comment=krymr.com address=3.175.14.95 }
+:if ([:len [find where list=$AddressList and address=3.175.164.18]] = 0) do={ add list=$AddressList comment=krymr.com address=3.175.164.18 }
+:if ([:len [find where list=$AddressList and address=3.175.164.41]] = 0) do={ add list=$AddressList comment=krymr.com address=3.175.164.41 }
+:if ([:len [find where list=$AddressList and address=3.175.164.52]] = 0) do={ add list=$AddressList comment=krymr.com address=3.175.164.52 }
 :if ([:len [find where list=$AddressList and address=3.175.164.86]] = 0) do={ add list=$AddressList comment=krymr.com address=3.175.164.86 }
 :if ([:len [find where list=$AddressList and address=3.175.179.105]] = 0) do={ add list=$AddressList comment=krymr.com address=3.175.179.105 }
 :if ([:len [find where list=$AddressList and address=3.175.179.112]] = 0) do={ add list=$AddressList comment=krymr.com address=3.175.179.112 }
@@ -17,6 +21,10 @@
 :if ([:len [find where list=$AddressList and address=3.175.207.38]] = 0) do={ add list=$AddressList comment=krymr.com address=3.175.207.38 }
 :if ([:len [find where list=$AddressList and address=3.175.207.56]] = 0) do={ add list=$AddressList comment=krymr.com address=3.175.207.56 }
 :if ([:len [find where list=$AddressList and address=3.175.207.60]] = 0) do={ add list=$AddressList comment=krymr.com address=3.175.207.60 }
+:if ([:len [find where list=$AddressList and address=3.175.214.106]] = 0) do={ add list=$AddressList comment=krymr.com address=3.175.214.106 }
+:if ([:len [find where list=$AddressList and address=3.175.214.127]] = 0) do={ add list=$AddressList comment=krymr.com address=3.175.214.127 }
+:if ([:len [find where list=$AddressList and address=3.175.214.52]] = 0) do={ add list=$AddressList comment=krymr.com address=3.175.214.52 }
+:if ([:len [find where list=$AddressList and address=3.175.214.61]] = 0) do={ add list=$AddressList comment=krymr.com address=3.175.214.61 }
 :if ([:len [find where list=$AddressList and address=3.175.64.108]] = 0) do={ add list=$AddressList comment=krymr.com address=3.175.64.108 }
 :if ([:len [find where list=$AddressList and address=3.175.64.126]] = 0) do={ add list=$AddressList comment=krymr.com address=3.175.64.126 }
 :if ([:len [find where list=$AddressList and address=3.175.64.15]] = 0) do={ add list=$AddressList comment=krymr.com address=3.175.64.15 }
@@ -172,11 +180,3 @@
 :if ([:len [find where list=$AddressList and address=63.140.37.126]] = 0) do={ add list=$AddressList comment=krymr.com address=63.140.37.126 }
 :if ([:len [find where list=$AddressList and address=63.140.37.142]] = 0) do={ add list=$AddressList comment=krymr.com address=63.140.37.142 }
 :if ([:len [find where list=$AddressList and address=63.140.37.145]] = 0) do={ add list=$AddressList comment=krymr.com address=63.140.37.145 }
-:if ([:len [find where list=$AddressList and address=63.140.37.149]] = 0) do={ add list=$AddressList comment=krymr.com address=63.140.37.149 }
-:if ([:len [find where list=$AddressList and address=63.140.37.151]] = 0) do={ add list=$AddressList comment=krymr.com address=63.140.37.151 }
-:if ([:len [find where list=$AddressList and address=63.140.37.158]] = 0) do={ add list=$AddressList comment=krymr.com address=63.140.37.158 }
-:if ([:len [find where list=$AddressList and address=63.140.37.172]] = 0) do={ add list=$AddressList comment=krymr.com address=63.140.37.172 }
-:if ([:len [find where list=$AddressList and address=63.140.37.191]] = 0) do={ add list=$AddressList comment=krymr.com address=63.140.37.191 }
-:if ([:len [find where list=$AddressList and address=63.140.37.201]] = 0) do={ add list=$AddressList comment=krymr.com address=63.140.37.201 }
-:if ([:len [find where list=$AddressList and address=63.140.37.206]] = 0) do={ add list=$AddressList comment=krymr.com address=63.140.37.206 }
-:if ([:len [find where list=$AddressList and address=63.140.37.237]] = 0) do={ add list=$AddressList comment=krymr.com address=63.140.37.237 }

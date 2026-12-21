@@ -1,5 +1,9 @@
 :global AddressList
 /ip firewall address-list
+:if ([:len [find where list=$AddressList and address=187.126.80.0/20]] = 0) do={ add list=$AddressList comment=br address=187.126.80.0/20 }
+:if ([:len [find where list=$AddressList and address=187.126.96.0/20]] = 0) do={ add list=$AddressList comment=br address=187.126.96.0/20 }
+:if ([:len [find where list=$AddressList and address=187.127.0.0/18]] = 0) do={ add list=$AddressList comment=br address=187.127.0.0/18 }
+:if ([:len [find where list=$AddressList and address=187.13.144.0/20]] = 0) do={ add list=$AddressList comment=br address=187.13.144.0/20 }
 :if ([:len [find where list=$AddressList and address=187.13.160.0/20]] = 0) do={ add list=$AddressList comment=br address=187.13.160.0/20 }
 :if ([:len [find where list=$AddressList and address=187.13.224.0/20]] = 0) do={ add list=$AddressList comment=br address=187.13.224.0/20 }
 :if ([:len [find where list=$AddressList and address=187.13.48.0/20]] = 0) do={ add list=$AddressList comment=br address=187.13.48.0/20 }
@@ -176,7 +180,3 @@
 :if ([:len [find where list=$AddressList and address=187.91.128.0/19]] = 0) do={ add list=$AddressList comment=br address=187.91.128.0/19 }
 :if ([:len [find where list=$AddressList and address=187.91.160.0/22]] = 0) do={ add list=$AddressList comment=br address=187.91.160.0/22 }
 :if ([:len [find where list=$AddressList and address=187.91.164.0/23]] = 0) do={ add list=$AddressList comment=br address=187.91.164.0/23 }
-:if ([:len [find where list=$AddressList and address=187.91.166.0/24]] = 0) do={ add list=$AddressList comment=br address=187.91.166.0/24 }
-:if ([:len [find where list=$AddressList and address=187.91.167.0/26]] = 0) do={ add list=$AddressList comment=br address=187.91.167.0/26 }
-:if ([:len [find where list=$AddressList and address=187.91.167.112/29]] = 0) do={ add list=$AddressList comment=br address=187.91.167.112/29 }
-:if ([:len [find where list=$AddressList and address=187.91.167.120/30]] = 0) do={ add list=$AddressList comment=br address=187.91.167.120/30 }

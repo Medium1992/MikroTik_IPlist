@@ -19,7 +19,6 @@
 :if ([:len [find where list=$AddressList and address=178.17.68.0/24]] = 0) do={ add list=$AddressList comment=AS2830 address=178.17.68.0/24 }
 :if ([:len [find where list=$AddressList and address=178.17.70.0/23]] = 0) do={ add list=$AddressList comment=AS2830 address=178.17.70.0/23 }
 :if ([:len [find where list=$AddressList and address=178.17.74.0/23]] = 0) do={ add list=$AddressList comment=AS2830 address=178.17.74.0/23 }
-:if ([:len [find where list=$AddressList and address=185.106.226.0/24]] = 0) do={ add list=$AddressList comment=AS2830 address=185.106.226.0/24 }
 :if ([:len [find where list=$AddressList and address=185.173.192.0/24]] = 0) do={ add list=$AddressList comment=AS2830 address=185.173.192.0/24 }
 :if ([:len [find where list=$AddressList and address=192.203.194.0/24]] = 0) do={ add list=$AddressList comment=AS2830 address=192.203.194.0/24 }
 :if ([:len [find where list=$AddressList and address=192.28.64.0/23]] = 0) do={ add list=$AddressList comment=AS2830 address=192.28.64.0/23 }
@@ -30,7 +29,6 @@
 :if ([:len [find where list=$AddressList and address=193.36.230.0/24]] = 0) do={ add list=$AddressList comment=AS2830 address=193.36.230.0/24 }
 :if ([:len [find where list=$AddressList and address=193.39.247.0/24]] = 0) do={ add list=$AddressList comment=AS2830 address=193.39.247.0/24 }
 :if ([:len [find where list=$AddressList and address=193.98.221.0/24]] = 0) do={ add list=$AddressList comment=AS2830 address=193.98.221.0/24 }
-:if ([:len [find where list=$AddressList and address=194.126.130.0/24]] = 0) do={ add list=$AddressList comment=AS2830 address=194.126.130.0/24 }
 :if ([:len [find where list=$AddressList and address=194.62.47.0/24]] = 0) do={ add list=$AddressList comment=AS2830 address=194.62.47.0/24 }
 :if ([:len [find where list=$AddressList and address=194.76.60.0/24]] = 0) do={ add list=$AddressList comment=AS2830 address=194.76.60.0/24 }
 :if ([:len [find where list=$AddressList and address=194.98.47.0/24]] = 0) do={ add list=$AddressList comment=AS2830 address=194.98.47.0/24 }

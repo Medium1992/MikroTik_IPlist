@@ -1,5 +1,9 @@
 :global AddressList
 /ip firewall address-list
+:if ([:len [find where list=$AddressList and address=52.17.217.66]] = 0) do={ add list=$AddressList comment=bbc.com address=52.17.217.66 }
+:if ([:len [find where list=$AddressList and address=52.17.23.93]] = 0) do={ add list=$AddressList comment=bbc.com address=52.17.23.93 }
+:if ([:len [find where list=$AddressList and address=52.17.238.225]] = 0) do={ add list=$AddressList comment=bbc.com address=52.17.238.225 }
+:if ([:len [find where list=$AddressList and address=52.17.245.204]] = 0) do={ add list=$AddressList comment=bbc.com address=52.17.245.204 }
 :if ([:len [find where list=$AddressList and address=52.17.25.84]] = 0) do={ add list=$AddressList comment=bbc.com address=52.17.25.84 }
 :if ([:len [find where list=$AddressList and address=52.17.27.233]] = 0) do={ add list=$AddressList comment=bbc.com address=52.17.27.233 }
 :if ([:len [find where list=$AddressList and address=52.17.35.129]] = 0) do={ add list=$AddressList comment=bbc.com address=52.17.35.129 }
@@ -176,7 +180,3 @@
 :if ([:len [find where list=$AddressList and address=52.210.186.7]] = 0) do={ add list=$AddressList comment=bbc.com address=52.210.186.7 }
 :if ([:len [find where list=$AddressList and address=52.210.190.12]] = 0) do={ add list=$AddressList comment=bbc.com address=52.210.190.12 }
 :if ([:len [find where list=$AddressList and address=52.210.217.107]] = 0) do={ add list=$AddressList comment=bbc.com address=52.210.217.107 }
-:if ([:len [find where list=$AddressList and address=52.210.225.150]] = 0) do={ add list=$AddressList comment=bbc.com address=52.210.225.150 }
-:if ([:len [find where list=$AddressList and address=52.210.248.71]] = 0) do={ add list=$AddressList comment=bbc.com address=52.210.248.71 }
-:if ([:len [find where list=$AddressList and address=52.210.25.87]] = 0) do={ add list=$AddressList comment=bbc.com address=52.210.25.87 }
-:if ([:len [find where list=$AddressList and address=52.210.255.166]] = 0) do={ add list=$AddressList comment=bbc.com address=52.210.255.166 }

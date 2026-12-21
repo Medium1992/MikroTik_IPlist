@@ -1,5 +1,16 @@
 :global AddressList
 /ip firewall address-list
+:if ([:len [find where list=$AddressList and address=13.33.141.16]] = 0) do={ add list=$AddressList comment=naukri.com address=13.33.141.16 }
+:if ([:len [find where list=$AddressList and address=13.33.141.2]] = 0) do={ add list=$AddressList comment=naukri.com address=13.33.141.2 }
+:if ([:len [find where list=$AddressList and address=13.33.141.23]] = 0) do={ add list=$AddressList comment=naukri.com address=13.33.141.23 }
+:if ([:len [find where list=$AddressList and address=13.33.141.42]] = 0) do={ add list=$AddressList comment=naukri.com address=13.33.141.42 }
+:if ([:len [find where list=$AddressList and address=13.33.141.43]] = 0) do={ add list=$AddressList comment=naukri.com address=13.33.141.43 }
+:if ([:len [find where list=$AddressList and address=13.33.141.5]] = 0) do={ add list=$AddressList comment=naukri.com address=13.33.141.5 }
+:if ([:len [find where list=$AddressList and address=13.33.141.62]] = 0) do={ add list=$AddressList comment=naukri.com address=13.33.141.62 }
+:if ([:len [find where list=$AddressList and address=13.33.141.84]] = 0) do={ add list=$AddressList comment=naukri.com address=13.33.141.84 }
+:if ([:len [find where list=$AddressList and address=13.33.141.85]] = 0) do={ add list=$AddressList comment=naukri.com address=13.33.141.85 }
+:if ([:len [find where list=$AddressList and address=13.33.141.93]] = 0) do={ add list=$AddressList comment=naukri.com address=13.33.141.93 }
+:if ([:len [find where list=$AddressList and address=13.33.153.105]] = 0) do={ add list=$AddressList comment=naukri.com address=13.33.153.105 }
 :if ([:len [find where list=$AddressList and address=13.33.153.111]] = 0) do={ add list=$AddressList comment=naukri.com address=13.33.153.111 }
 :if ([:len [find where list=$AddressList and address=13.33.153.122]] = 0) do={ add list=$AddressList comment=naukri.com address=13.33.153.122 }
 :if ([:len [find where list=$AddressList and address=13.33.153.50]] = 0) do={ add list=$AddressList comment=naukri.com address=13.33.153.50 }
@@ -169,14 +180,3 @@
 :if ([:len [find where list=$AddressList and address=143.204.215.117]] = 0) do={ add list=$AddressList comment=naukri.com address=143.204.215.117 }
 :if ([:len [find where list=$AddressList and address=143.204.215.125]] = 0) do={ add list=$AddressList comment=naukri.com address=143.204.215.125 }
 :if ([:len [find where list=$AddressList and address=143.204.215.29]] = 0) do={ add list=$AddressList comment=naukri.com address=143.204.215.29 }
-:if ([:len [find where list=$AddressList and address=143.204.215.53]] = 0) do={ add list=$AddressList comment=naukri.com address=143.204.215.53 }
-:if ([:len [find where list=$AddressList and address=143.204.215.54]] = 0) do={ add list=$AddressList comment=naukri.com address=143.204.215.54 }
-:if ([:len [find where list=$AddressList and address=143.204.215.60]] = 0) do={ add list=$AddressList comment=naukri.com address=143.204.215.60 }
-:if ([:len [find where list=$AddressList and address=143.204.215.8]] = 0) do={ add list=$AddressList comment=naukri.com address=143.204.215.8 }
-:if ([:len [find where list=$AddressList and address=143.204.215.80]] = 0) do={ add list=$AddressList comment=naukri.com address=143.204.215.80 }
-:if ([:len [find where list=$AddressList and address=143.204.238.104]] = 0) do={ add list=$AddressList comment=naukri.com address=143.204.238.104 }
-:if ([:len [find where list=$AddressList and address=143.204.238.19]] = 0) do={ add list=$AddressList comment=naukri.com address=143.204.238.19 }
-:if ([:len [find where list=$AddressList and address=143.204.238.21]] = 0) do={ add list=$AddressList comment=naukri.com address=143.204.238.21 }
-:if ([:len [find where list=$AddressList and address=143.204.238.24]] = 0) do={ add list=$AddressList comment=naukri.com address=143.204.238.24 }
-:if ([:len [find where list=$AddressList and address=143.204.238.28]] = 0) do={ add list=$AddressList comment=naukri.com address=143.204.238.28 }
-:if ([:len [find where list=$AddressList and address=143.204.238.38]] = 0) do={ add list=$AddressList comment=naukri.com address=143.204.238.38 }

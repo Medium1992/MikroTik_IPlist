@@ -1,16 +1,5 @@
 :global AddressList
 /ip firewall address-list
-:if ([:len [find where list=$AddressList and address=65.175.239.0/24]] = 0) do={ add list=$AddressList comment=AS11776 address=65.175.239.0/24 }
-:if ([:len [find where list=$AddressList and address=65.175.240.0/20]] = 0) do={ add list=$AddressList comment=AS11776 address=65.175.240.0/20 }
-:if ([:len [find where list=$AddressList and address=65.60.128.0/17]] = 0) do={ add list=$AddressList comment=AS11776 address=65.60.128.0/17 }
-:if ([:len [find where list=$AddressList and address=65.99.100.0/23]] = 0) do={ add list=$AddressList comment=AS11776 address=65.99.100.0/23 }
-:if ([:len [find where list=$AddressList and address=65.99.102.0/24]] = 0) do={ add list=$AddressList comment=AS11776 address=65.99.102.0/24 }
-:if ([:len [find where list=$AddressList and address=65.99.103.0/25]] = 0) do={ add list=$AddressList comment=AS11776 address=65.99.103.0/25 }
-:if ([:len [find where list=$AddressList and address=65.99.103.128/27]] = 0) do={ add list=$AddressList comment=AS11776 address=65.99.103.128/27 }
-:if ([:len [find where list=$AddressList and address=65.99.103.160/29]] = 0) do={ add list=$AddressList comment=AS11776 address=65.99.103.160/29 }
-:if ([:len [find where list=$AddressList and address=65.99.103.168/32]] = 0) do={ add list=$AddressList comment=AS11776 address=65.99.103.168/32 }
-:if ([:len [find where list=$AddressList and address=65.99.103.170/31]] = 0) do={ add list=$AddressList comment=AS11776 address=65.99.103.170/31 }
-:if ([:len [find where list=$AddressList and address=65.99.103.172/30]] = 0) do={ add list=$AddressList comment=AS11776 address=65.99.103.172/30 }
 :if ([:len [find where list=$AddressList and address=65.99.103.176/28]] = 0) do={ add list=$AddressList comment=AS11776 address=65.99.103.176/28 }
 :if ([:len [find where list=$AddressList and address=65.99.103.192/26]] = 0) do={ add list=$AddressList comment=AS11776 address=65.99.103.192/26 }
 :if ([:len [find where list=$AddressList and address=65.99.104.0/22]] = 0) do={ add list=$AddressList comment=AS11776 address=65.99.104.0/22 }
@@ -180,3 +169,14 @@
 :if ([:len [find where list=$AddressList and address=75.76.192.0/18]] = 0) do={ add list=$AddressList comment=AS11776 address=75.76.192.0/18 }
 :if ([:len [find where list=$AddressList and address=75.76.40.0/22]] = 0) do={ add list=$AddressList comment=AS11776 address=75.76.40.0/22 }
 :if ([:len [find where list=$AddressList and address=75.76.44.0/23]] = 0) do={ add list=$AddressList comment=AS11776 address=75.76.44.0/23 }
+:if ([:len [find where list=$AddressList and address=75.76.46.0/24]] = 0) do={ add list=$AddressList comment=AS11776 address=75.76.46.0/24 }
+:if ([:len [find where list=$AddressList and address=75.76.48.0/20]] = 0) do={ add list=$AddressList comment=AS11776 address=75.76.48.0/20 }
+:if ([:len [find where list=$AddressList and address=75.76.64.0/22]] = 0) do={ add list=$AddressList comment=AS11776 address=75.76.64.0/22 }
+:if ([:len [find where list=$AddressList and address=75.76.68.0/24]] = 0) do={ add list=$AddressList comment=AS11776 address=75.76.68.0/24 }
+:if ([:len [find where list=$AddressList and address=75.76.70.0/23]] = 0) do={ add list=$AddressList comment=AS11776 address=75.76.70.0/23 }
+:if ([:len [find where list=$AddressList and address=75.76.72.0/21]] = 0) do={ add list=$AddressList comment=AS11776 address=75.76.72.0/21 }
+:if ([:len [find where list=$AddressList and address=75.76.80.0/22]] = 0) do={ add list=$AddressList comment=AS11776 address=75.76.80.0/22 }
+:if ([:len [find where list=$AddressList and address=75.76.85.0/24]] = 0) do={ add list=$AddressList comment=AS11776 address=75.76.85.0/24 }
+:if ([:len [find where list=$AddressList and address=75.76.86.0/23]] = 0) do={ add list=$AddressList comment=AS11776 address=75.76.86.0/23 }
+:if ([:len [find where list=$AddressList and address=75.76.88.0/21]] = 0) do={ add list=$AddressList comment=AS11776 address=75.76.88.0/21 }
+:if ([:len [find where list=$AddressList and address=75.76.96.0/21]] = 0) do={ add list=$AddressList comment=AS11776 address=75.76.96.0/21 }

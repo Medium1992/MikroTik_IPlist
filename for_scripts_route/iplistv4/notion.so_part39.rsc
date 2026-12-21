@@ -2,6 +2,12 @@
 :global RouteTab
 :global GateWay
 /ip route
+:if ([:len [/ip/route/find dst-address=52.85.92.25 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=52.85.92.25 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=notion.so }
+:if ([:len [/ip/route/find dst-address=52.85.92.31 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=52.85.92.31 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=notion.so }
+:if ([:len [/ip/route/find dst-address=52.85.92.43 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=52.85.92.43 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=notion.so }
+:if ([:len [/ip/route/find dst-address=52.85.92.5 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=52.85.92.5 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=notion.so }
+:if ([:len [/ip/route/find dst-address=52.85.92.99 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=52.85.92.99 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=notion.so }
+:if ([:len [/ip/route/find dst-address=52.92.128.10 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=52.92.128.10 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=notion.so }
 :if ([:len [/ip/route/find dst-address=52.92.128.106 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=52.92.128.106 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=notion.so }
 :if ([:len [/ip/route/find dst-address=52.92.128.114 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=52.92.128.114 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=notion.so }
 :if ([:len [/ip/route/find dst-address=52.92.128.122 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=52.92.128.122 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=notion.so }
@@ -96,9 +102,3 @@
 :if ([:len [/ip/route/find dst-address=52.92.130.74 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=52.92.130.74 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=notion.so }
 :if ([:len [/ip/route/find dst-address=52.92.130.82 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=52.92.130.82 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=notion.so }
 :if ([:len [/ip/route/find dst-address=52.92.130.90 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=52.92.130.90 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=notion.so }
-:if ([:len [/ip/route/find dst-address=52.92.130.98 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=52.92.130.98 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=notion.so }
-:if ([:len [/ip/route/find dst-address=52.92.131.10 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=52.92.131.10 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=notion.so }
-:if ([:len [/ip/route/find dst-address=52.92.131.106 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=52.92.131.106 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=notion.so }
-:if ([:len [/ip/route/find dst-address=52.92.131.114 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=52.92.131.114 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=notion.so }
-:if ([:len [/ip/route/find dst-address=52.92.131.122 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=52.92.131.122 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=notion.so }
-:if ([:len [/ip/route/find dst-address=52.92.131.130 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=52.92.131.130 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=notion.so }

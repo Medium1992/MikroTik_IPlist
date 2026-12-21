@@ -1,5 +1,9 @@
 :global AddressList
 /ip firewall address-list
+:if ([:len [find where list=$AddressList and address=210.251.0.0/17]] = 0) do={ add list=$AddressList comment=AS2516 address=210.251.0.0/17 }
+:if ([:len [find where list=$AddressList and address=210.253.0.0/19]] = 0) do={ add list=$AddressList comment=AS2516 address=210.253.0.0/19 }
+:if ([:len [find where list=$AddressList and address=210.253.128.0/18]] = 0) do={ add list=$AddressList comment=AS2516 address=210.253.128.0/18 }
+:if ([:len [find where list=$AddressList and address=210.254.64.0/18]] = 0) do={ add list=$AddressList comment=AS2516 address=210.254.64.0/18 }
 :if ([:len [find where list=$AddressList and address=210.255.0.0/17]] = 0) do={ add list=$AddressList comment=AS2516 address=210.255.0.0/17 }
 :if ([:len [find where list=$AddressList and address=210.255.160.0/19]] = 0) do={ add list=$AddressList comment=AS2516 address=210.255.160.0/19 }
 :if ([:len [find where list=$AddressList and address=210.255.192.0/19]] = 0) do={ add list=$AddressList comment=AS2516 address=210.255.192.0/19 }
@@ -37,6 +41,7 @@
 :if ([:len [find where list=$AddressList and address=23.226.45.0/24]] = 0) do={ add list=$AddressList comment=AS2516 address=23.226.45.0/24 }
 :if ([:len [find where list=$AddressList and address=23.239.164.0/24]] = 0) do={ add list=$AddressList comment=AS2516 address=23.239.164.0/24 }
 :if ([:len [find where list=$AddressList and address=23.239.166.0/24]] = 0) do={ add list=$AddressList comment=AS2516 address=23.239.166.0/24 }
+:if ([:len [find where list=$AddressList and address=23.239.172.0/24]] = 0) do={ add list=$AddressList comment=AS2516 address=23.239.172.0/24 }
 :if ([:len [find where list=$AddressList and address=27.80.0.0/12]] = 0) do={ add list=$AddressList comment=AS2516 address=27.80.0.0/12 }
 :if ([:len [find where list=$AddressList and address=36.255.236.0/22]] = 0) do={ add list=$AddressList comment=AS2516 address=36.255.236.0/22 }
 :if ([:len [find where list=$AddressList and address=36.8.0.0/13]] = 0) do={ add list=$AddressList comment=AS2516 address=36.8.0.0/13 }

@@ -2,6 +2,19 @@
 :global RouteTab
 :global GateWay
 /ip route
+:if ([:len [/ip/route/find dst-address=51.21.145.17 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=51.21.145.17 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=jetbrains.com }
+:if ([:len [/ip/route/find dst-address=51.21.146.249 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=51.21.146.249 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=jetbrains.com }
+:if ([:len [/ip/route/find dst-address=51.21.186.157 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=51.21.186.157 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=jetbrains.com }
+:if ([:len [/ip/route/find dst-address=51.21.187.105 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=51.21.187.105 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=jetbrains.com }
+:if ([:len [/ip/route/find dst-address=51.21.187.230 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=51.21.187.230 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=jetbrains.com }
+:if ([:len [/ip/route/find dst-address=51.21.189.195 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=51.21.189.195 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=jetbrains.com }
+:if ([:len [/ip/route/find dst-address=51.21.203.205 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=51.21.203.205 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=jetbrains.com }
+:if ([:len [/ip/route/find dst-address=51.21.214.135 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=51.21.214.135 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=jetbrains.com }
+:if ([:len [/ip/route/find dst-address=51.21.43.58 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=51.21.43.58 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=jetbrains.com }
+:if ([:len [/ip/route/find dst-address=51.21.45.217 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=51.21.45.217 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=jetbrains.com }
+:if ([:len [/ip/route/find dst-address=51.21.79.49 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=51.21.79.49 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=jetbrains.com }
+:if ([:len [/ip/route/find dst-address=51.21.93.84 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=51.21.93.84 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=jetbrains.com }
+:if ([:len [/ip/route/find dst-address=52.10.193.246 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=52.10.193.246 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=jetbrains.com }
 :if ([:len [/ip/route/find dst-address=52.11.119.46 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=52.11.119.46 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=jetbrains.com }
 :if ([:len [/ip/route/find dst-address=52.11.15.172 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=52.11.15.172 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=jetbrains.com }
 :if ([:len [/ip/route/find dst-address=52.11.151.63 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=52.11.151.63 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=jetbrains.com }
@@ -89,16 +102,3 @@
 :if ([:len [/ip/route/find dst-address=52.17.210.57 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=52.17.210.57 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=jetbrains.com }
 :if ([:len [/ip/route/find dst-address=52.17.219.189 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=52.17.219.189 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=jetbrains.com }
 :if ([:len [/ip/route/find dst-address=52.17.228.238 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=52.17.228.238 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=jetbrains.com }
-:if ([:len [/ip/route/find dst-address=52.17.229.218 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=52.17.229.218 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=jetbrains.com }
-:if ([:len [/ip/route/find dst-address=52.17.231.3 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=52.17.231.3 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=jetbrains.com }
-:if ([:len [/ip/route/find dst-address=52.17.237.240 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=52.17.237.240 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=jetbrains.com }
-:if ([:len [/ip/route/find dst-address=52.17.240.154 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=52.17.240.154 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=jetbrains.com }
-:if ([:len [/ip/route/find dst-address=52.17.240.203 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=52.17.240.203 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=jetbrains.com }
-:if ([:len [/ip/route/find dst-address=52.17.241.216 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=52.17.241.216 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=jetbrains.com }
-:if ([:len [/ip/route/find dst-address=52.17.242.169 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=52.17.242.169 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=jetbrains.com }
-:if ([:len [/ip/route/find dst-address=52.17.242.228 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=52.17.242.228 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=jetbrains.com }
-:if ([:len [/ip/route/find dst-address=52.17.247.164 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=52.17.247.164 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=jetbrains.com }
-:if ([:len [/ip/route/find dst-address=52.17.254.80 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=52.17.254.80 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=jetbrains.com }
-:if ([:len [/ip/route/find dst-address=52.17.255.49 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=52.17.255.49 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=jetbrains.com }
-:if ([:len [/ip/route/find dst-address=52.17.30.164 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=52.17.30.164 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=jetbrains.com }
-:if ([:len [/ip/route/find dst-address=52.17.31.104 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=52.17.31.104 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=jetbrains.com }

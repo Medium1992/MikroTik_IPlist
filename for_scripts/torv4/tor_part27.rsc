@@ -1,5 +1,16 @@
 :global AddressList
 /ip firewall address-list
+:do { add dynamic=yes list=$AddressList comment=tor address=85.201.110.63/32 } on-error={}
+:do { add dynamic=yes list=$AddressList comment=tor address=85.201.242.49/32 } on-error={}
+:do { add dynamic=yes list=$AddressList comment=tor address=85.206.244.148/32 } on-error={}
+:do { add dynamic=yes list=$AddressList comment=tor address=85.209.50.10/32 } on-error={}
+:do { add dynamic=yes list=$AddressList comment=tor address=85.209.51.37/32 } on-error={}
+:do { add dynamic=yes list=$AddressList comment=tor address=85.214.111.133/32 } on-error={}
+:do { add dynamic=yes list=$AddressList comment=tor address=85.214.12.222/32 } on-error={}
+:do { add dynamic=yes list=$AddressList comment=tor address=85.214.149.151/32 } on-error={}
+:do { add dynamic=yes list=$AddressList comment=tor address=85.214.182.13/32 } on-error={}
+:do { add dynamic=yes list=$AddressList comment=tor address=85.214.200.184/32 } on-error={}
+:do { add dynamic=yes list=$AddressList comment=tor address=85.214.234.246/32 } on-error={}
 :do { add dynamic=yes list=$AddressList comment=tor address=85.214.36.224/32 } on-error={}
 :do { add dynamic=yes list=$AddressList comment=tor address=85.214.58.236/32 } on-error={}
 :do { add dynamic=yes list=$AddressList comment=tor address=85.215.129.4/32 } on-error={}
@@ -97,7 +108,6 @@
 :do { add dynamic=yes list=$AddressList comment=tor address=87.106.151.162/32 } on-error={}
 :do { add dynamic=yes list=$AddressList comment=tor address=87.106.155.25/32 } on-error={}
 :do { add dynamic=yes list=$AddressList comment=tor address=87.106.168.172/32 } on-error={}
-:do { add dynamic=yes list=$AddressList comment=tor address=87.106.173.70/32 } on-error={}
 :do { add dynamic=yes list=$AddressList comment=tor address=87.106.176.222/32 } on-error={}
 :do { add dynamic=yes list=$AddressList comment=tor address=87.106.190.196/32 } on-error={}
 :do { add dynamic=yes list=$AddressList comment=tor address=87.106.196.44/32 } on-error={}
@@ -131,11 +141,10 @@
 :do { add dynamic=yes list=$AddressList comment=tor address=87.120.8.91/32 } on-error={}
 :do { add dynamic=yes list=$AddressList comment=tor address=87.121.85.226/32 } on-error={}
 :do { add dynamic=yes list=$AddressList comment=tor address=87.122.205.156/32 } on-error={}
-:do { add dynamic=yes list=$AddressList comment=tor address=87.122.36.18/32 } on-error={}
-:do { add dynamic=yes list=$AddressList comment=tor address=87.123.139.44/32 } on-error={}
+:do { add dynamic=yes list=$AddressList comment=tor address=87.122.39.113/32 } on-error={}
+:do { add dynamic=yes list=$AddressList comment=tor address=87.123.136.89/32 } on-error={}
 :do { add dynamic=yes list=$AddressList comment=tor address=87.142.102.46/32 } on-error={}
-:do { add dynamic=yes list=$AddressList comment=tor address=87.143.43.133/32 } on-error={}
-:do { add dynamic=yes list=$AddressList comment=tor address=87.162.247.198/32 } on-error={}
+:do { add dynamic=yes list=$AddressList comment=tor address=87.144.232.178/32 } on-error={}
 :do { add dynamic=yes list=$AddressList comment=tor address=87.212.76.159/32 } on-error={}
 :do { add dynamic=yes list=$AddressList comment=tor address=87.227.50.196/32 } on-error={}
 :do { add dynamic=yes list=$AddressList comment=tor address=87.229.115.23/32 } on-error={}
@@ -151,13 +160,12 @@
 :do { add dynamic=yes list=$AddressList comment=tor address=87.64.78.59/32 } on-error={}
 :do { add dynamic=yes list=$AddressList comment=tor address=87.76.129.79/32 } on-error={}
 :do { add dynamic=yes list=$AddressList comment=tor address=87.76.160.102/32 } on-error={}
-:do { add dynamic=yes list=$AddressList comment=tor address=87.8.111.240/32 } on-error={}
 :do { add dynamic=yes list=$AddressList comment=tor address=87.92.51.218/32 } on-error={}
 :do { add dynamic=yes list=$AddressList comment=tor address=87.98.237.152/32 } on-error={}
 :do { add dynamic=yes list=$AddressList comment=tor address=87.98.242.239/32 } on-error={}
 :do { add dynamic=yes list=$AddressList comment=tor address=88.11.143.203/32 } on-error={}
 :do { add dynamic=yes list=$AddressList comment=tor address=88.119.167.62/32 } on-error={}
-:do { add dynamic=yes list=$AddressList comment=tor address=88.133.7.205/32 } on-error={}
+:do { add dynamic=yes list=$AddressList comment=tor address=88.133.85.181/32 } on-error={}
 :do { add dynamic=yes list=$AddressList comment=tor address=88.134.47.5/32 } on-error={}
 :do { add dynamic=yes list=$AddressList comment=tor address=88.148.253.198/32 } on-error={}
 :do { add dynamic=yes list=$AddressList comment=tor address=88.150.28.241/32 } on-error={}
@@ -242,11 +250,3 @@
 :do { add dynamic=yes list=$AddressList comment=tor address=89.168.115.220/32 } on-error={}
 :do { add dynamic=yes list=$AddressList comment=tor address=89.168.34.94/32 } on-error={}
 :do { add dynamic=yes list=$AddressList comment=tor address=89.168.93.67/32 } on-error={}
-:do { add dynamic=yes list=$AddressList comment=tor address=89.182.49.226/32 } on-error={}
-:do { add dynamic=yes list=$AddressList comment=tor address=89.185.109.216/32 } on-error={}
-:do { add dynamic=yes list=$AddressList comment=tor address=89.185.229.37/32 } on-error={}
-:do { add dynamic=yes list=$AddressList comment=tor address=89.185.237.27/32 } on-error={}
-:do { add dynamic=yes list=$AddressList comment=tor address=89.190.28.195/32 } on-error={}
-:do { add dynamic=yes list=$AddressList comment=tor address=89.190.3.252/32 } on-error={}
-:do { add dynamic=yes list=$AddressList comment=tor address=89.190.5.230/32 } on-error={}
-:do { add dynamic=yes list=$AddressList comment=tor address=89.190.6.9/32 } on-error={}

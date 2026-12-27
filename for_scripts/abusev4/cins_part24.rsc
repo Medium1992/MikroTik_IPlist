@@ -1,19 +1,5 @@
 :global AddressList
 /ip firewall address-list
-:do { add dynamic=yes list=$AddressList comment=cins address=2.57.17.87/32 } on-error={}
-:do { add dynamic=yes list=$AddressList comment=cins address=2.57.17.88/32 } on-error={}
-:do { add dynamic=yes list=$AddressList comment=cins address=2.57.17.90/32 } on-error={}
-:do { add dynamic=yes list=$AddressList comment=cins address=2.57.17.91/32 } on-error={}
-:do { add dynamic=yes list=$AddressList comment=cins address=2.57.17.93/32 } on-error={}
-:do { add dynamic=yes list=$AddressList comment=cins address=2.57.17.94/32 } on-error={}
-:do { add dynamic=yes list=$AddressList comment=cins address=2.57.17.95/32 } on-error={}
-:do { add dynamic=yes list=$AddressList comment=cins address=2.59.21.51/32 } on-error={}
-:do { add dynamic=yes list=$AddressList comment=cins address=2.80.229.109/32 } on-error={}
-:do { add dynamic=yes list=$AddressList comment=cins address=20.102.104.109/32 } on-error={}
-:do { add dynamic=yes list=$AddressList comment=cins address=20.102.108.173/32 } on-error={}
-:do { add dynamic=yes list=$AddressList comment=cins address=20.102.108.219/32 } on-error={}
-:do { add dynamic=yes list=$AddressList comment=cins address=20.102.109.114/32 } on-error={}
-:do { add dynamic=yes list=$AddressList comment=cins address=20.102.112.58/32 } on-error={}
 :do { add dynamic=yes list=$AddressList comment=cins address=20.102.41.103/32 } on-error={}
 :do { add dynamic=yes list=$AddressList comment=cins address=20.102.44.188/32 } on-error={}
 :do { add dynamic=yes list=$AddressList comment=cins address=20.102.44.223/32 } on-error={}
@@ -149,7 +135,6 @@
 :do { add dynamic=yes list=$AddressList comment=cins address=20.127.164.226/32 } on-error={}
 :do { add dynamic=yes list=$AddressList comment=cins address=20.127.165.112/32 } on-error={}
 :do { add dynamic=yes list=$AddressList comment=cins address=20.127.165.128/32 } on-error={}
-:do { add dynamic=yes list=$AddressList comment=cins address=20.127.165.131/32 } on-error={}
 :do { add dynamic=yes list=$AddressList comment=cins address=20.127.165.135/32 } on-error={}
 :do { add dynamic=yes list=$AddressList comment=cins address=20.127.171.162/32 } on-error={}
 :do { add dynamic=yes list=$AddressList comment=cins address=20.127.171.167/32 } on-error={}
@@ -192,7 +177,6 @@
 :do { add dynamic=yes list=$AddressList comment=cins address=20.14.94.13/32 } on-error={}
 :do { add dynamic=yes list=$AddressList comment=cins address=20.14.94.17/32 } on-error={}
 :do { add dynamic=yes list=$AddressList comment=cins address=20.14.94.23/32 } on-error={}
-:do { add dynamic=yes list=$AddressList comment=cins address=20.14.94.3/32 } on-error={}
 :do { add dynamic=yes list=$AddressList comment=cins address=20.14.94.43/32 } on-error={}
 :do { add dynamic=yes list=$AddressList comment=cins address=20.14.94.44/32 } on-error={}
 :do { add dynamic=yes list=$AddressList comment=cins address=20.14.94.48/32 } on-error={}
@@ -203,7 +187,6 @@
 :do { add dynamic=yes list=$AddressList comment=cins address=20.15.166.132/32 } on-error={}
 :do { add dynamic=yes list=$AddressList comment=cins address=20.15.166.190/32 } on-error={}
 :do { add dynamic=yes list=$AddressList comment=cins address=20.15.166.195/32 } on-error={}
-:do { add dynamic=yes list=$AddressList comment=cins address=20.15.166.91/32 } on-error={}
 :do { add dynamic=yes list=$AddressList comment=cins address=20.15.203.16/32 } on-error={}
 :do { add dynamic=yes list=$AddressList comment=cins address=20.15.227.254/32 } on-error={}
 :do { add dynamic=yes list=$AddressList comment=cins address=20.15.227.79/32 } on-error={}
@@ -246,17 +229,18 @@
 :do { add dynamic=yes list=$AddressList comment=cins address=20.163.12.242/32 } on-error={}
 :do { add dynamic=yes list=$AddressList comment=cins address=20.163.12.245/32 } on-error={}
 :do { add dynamic=yes list=$AddressList comment=cins address=20.163.12.255/32 } on-error={}
+:do { add dynamic=yes list=$AddressList comment=cins address=20.163.121.163/32 } on-error={}
 :do { add dynamic=yes list=$AddressList comment=cins address=20.163.13.0/32 } on-error={}
 :do { add dynamic=yes list=$AddressList comment=cins address=20.163.13.19/32 } on-error={}
 :do { add dynamic=yes list=$AddressList comment=cins address=20.163.13.24/32 } on-error={}
 :do { add dynamic=yes list=$AddressList comment=cins address=20.163.13.5/32 } on-error={}
 :do { add dynamic=yes list=$AddressList comment=cins address=20.163.168.220/32 } on-error={}
 :do { add dynamic=yes list=$AddressList comment=cins address=20.163.172.248/32 } on-error={}
-:do { add dynamic=yes list=$AddressList comment=cins address=20.163.3.122/32 } on-error={}
 :do { add dynamic=yes list=$AddressList comment=cins address=20.163.3.126/32 } on-error={}
 :do { add dynamic=yes list=$AddressList comment=cins address=20.163.3.195/32 } on-error={}
 :do { add dynamic=yes list=$AddressList comment=cins address=20.163.3.229/32 } on-error={}
 :do { add dynamic=yes list=$AddressList comment=cins address=20.163.3.237/32 } on-error={}
+:do { add dynamic=yes list=$AddressList comment=cins address=20.163.3.47/32 } on-error={}
 :do { add dynamic=yes list=$AddressList comment=cins address=20.163.3.86/32 } on-error={}
 :do { add dynamic=yes list=$AddressList comment=cins address=20.163.3.89/32 } on-error={}
 :do { add dynamic=yes list=$AddressList comment=cins address=20.163.35.244/32 } on-error={}
@@ -300,3 +284,19 @@
 :do { add dynamic=yes list=$AddressList comment=cins address=20.168.122.104/32 } on-error={}
 :do { add dynamic=yes list=$AddressList comment=cins address=20.168.122.122/32 } on-error={}
 :do { add dynamic=yes list=$AddressList comment=cins address=20.168.122.123/32 } on-error={}
+:do { add dynamic=yes list=$AddressList comment=cins address=20.168.122.36/32 } on-error={}
+:do { add dynamic=yes list=$AddressList comment=cins address=20.168.122.37/32 } on-error={}
+:do { add dynamic=yes list=$AddressList comment=cins address=20.168.122.51/32 } on-error={}
+:do { add dynamic=yes list=$AddressList comment=cins address=20.168.122.60/32 } on-error={}
+:do { add dynamic=yes list=$AddressList comment=cins address=20.168.122.61/32 } on-error={}
+:do { add dynamic=yes list=$AddressList comment=cins address=20.168.123.58/32 } on-error={}
+:do { add dynamic=yes list=$AddressList comment=cins address=20.168.124.32/32 } on-error={}
+:do { add dynamic=yes list=$AddressList comment=cins address=20.168.124.39/32 } on-error={}
+:do { add dynamic=yes list=$AddressList comment=cins address=20.168.124.96/32 } on-error={}
+:do { add dynamic=yes list=$AddressList comment=cins address=20.168.124.97/32 } on-error={}
+:do { add dynamic=yes list=$AddressList comment=cins address=20.169.49.246/32 } on-error={}
+:do { add dynamic=yes list=$AddressList comment=cins address=20.169.49.247/32 } on-error={}
+:do { add dynamic=yes list=$AddressList comment=cins address=20.169.49.48/32 } on-error={}
+:do { add dynamic=yes list=$AddressList comment=cins address=20.169.50.152/32 } on-error={}
+:do { add dynamic=yes list=$AddressList comment=cins address=20.169.50.187/32 } on-error={}
+:do { add dynamic=yes list=$AddressList comment=cins address=20.169.55.167/32 } on-error={}

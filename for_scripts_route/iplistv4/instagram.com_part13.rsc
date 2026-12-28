@@ -42,6 +42,7 @@
 :if ([:len [/ip/route/find dst-address=57.144.52.5 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=57.144.52.5 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=instagram.com }
 :if ([:len [/ip/route/find dst-address=57.144.54.5 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=57.144.54.5 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=instagram.com }
 :if ([:len [/ip/route/find dst-address=57.144.56.5 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=57.144.56.5 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=instagram.com }
+:if ([:len [/ip/route/find dst-address=57.144.6.5 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=57.144.6.5 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=instagram.com }
 :if ([:len [/ip/route/find dst-address=57.144.60.5 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=57.144.60.5 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=instagram.com }
 :if ([:len [/ip/route/find dst-address=57.144.62.141 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=57.144.62.141 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=instagram.com }
 :if ([:len [/ip/route/find dst-address=57.144.62.144 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=57.144.62.144 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=instagram.com }
@@ -101,4 +102,3 @@
 :if ([:len [/ip/route/find dst-address=57.145.24.5 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=57.145.24.5 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=instagram.com }
 :if ([:len [/ip/route/find dst-address=57.145.26.5 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=57.145.26.5 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=instagram.com }
 :if ([:len [/ip/route/find dst-address=57.145.28.5 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=57.145.28.5 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=instagram.com }
-:if ([:len [/ip/route/find dst-address=57.145.30.5 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=57.145.30.5 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=instagram.com }

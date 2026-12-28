@@ -1,5 +1,16 @@
 :global AddressList
 /ip firewall address-list
+:if ([:len [find where list=$AddressList and address=38.154.207.0/24]] = 0) do={ add list=$AddressList comment=AS6079 address=38.154.207.0/24 }
+:if ([:len [find where list=$AddressList and address=38.154.208.0/24]] = 0) do={ add list=$AddressList comment=AS6079 address=38.154.208.0/24 }
+:if ([:len [find where list=$AddressList and address=38.154.230.0/23]] = 0) do={ add list=$AddressList comment=AS6079 address=38.154.230.0/23 }
+:if ([:len [find where list=$AddressList and address=38.154.3.0/24]] = 0) do={ add list=$AddressList comment=AS6079 address=38.154.3.0/24 }
+:if ([:len [find where list=$AddressList and address=38.154.33.0/24]] = 0) do={ add list=$AddressList comment=AS6079 address=38.154.33.0/24 }
+:if ([:len [find where list=$AddressList and address=38.154.35.0/24]] = 0) do={ add list=$AddressList comment=AS6079 address=38.154.35.0/24 }
+:if ([:len [find where list=$AddressList and address=43.245.239.0/24]] = 0) do={ add list=$AddressList comment=AS6079 address=43.245.239.0/24 }
+:if ([:len [find where list=$AddressList and address=45.145.17.0/24]] = 0) do={ add list=$AddressList comment=AS6079 address=45.145.17.0/24 }
+:if ([:len [find where list=$AddressList and address=45.197.208.0/20]] = 0) do={ add list=$AddressList comment=AS6079 address=45.197.208.0/20 }
+:if ([:len [find where list=$AddressList and address=45.197.240.0/20]] = 0) do={ add list=$AddressList comment=AS6079 address=45.197.240.0/20 }
+:if ([:len [find where list=$AddressList and address=45.248.55.0/24]] = 0) do={ add list=$AddressList comment=AS6079 address=45.248.55.0/24 }
 :if ([:len [find where list=$AddressList and address=45.38.133.0/24]] = 0) do={ add list=$AddressList comment=AS6079 address=45.38.133.0/24 }
 :if ([:len [find where list=$AddressList and address=45.38.137.0/24]] = 0) do={ add list=$AddressList comment=AS6079 address=45.38.137.0/24 }
 :if ([:len [find where list=$AddressList and address=45.38.168.0/24]] = 0) do={ add list=$AddressList comment=AS6079 address=45.38.168.0/24 }
@@ -169,14 +180,3 @@
 :if ([:len [find where list=$AddressList and address=51.241.4.0/24]] = 0) do={ add list=$AddressList comment=AS6079 address=51.241.4.0/24 }
 :if ([:len [find where list=$AddressList and address=51.241.48.0/24]] = 0) do={ add list=$AddressList comment=AS6079 address=51.241.48.0/24 }
 :if ([:len [find where list=$AddressList and address=51.241.52.0/24]] = 0) do={ add list=$AddressList comment=AS6079 address=51.241.52.0/24 }
-:if ([:len [find where list=$AddressList and address=51.241.6.0/24]] = 0) do={ add list=$AddressList comment=AS6079 address=51.241.6.0/24 }
-:if ([:len [find where list=$AddressList and address=51.241.62.0/24]] = 0) do={ add list=$AddressList comment=AS6079 address=51.241.62.0/24 }
-:if ([:len [find where list=$AddressList and address=51.241.73.0/24]] = 0) do={ add list=$AddressList comment=AS6079 address=51.241.73.0/24 }
-:if ([:len [find where list=$AddressList and address=51.241.96.0/24]] = 0) do={ add list=$AddressList comment=AS6079 address=51.241.96.0/24 }
-:if ([:len [find where list=$AddressList and address=62.68.93.0/24]] = 0) do={ add list=$AddressList comment=AS6079 address=62.68.93.0/24 }
-:if ([:len [find where list=$AddressList and address=62.72.183.0/24]] = 0) do={ add list=$AddressList comment=AS6079 address=62.72.183.0/24 }
-:if ([:len [find where list=$AddressList and address=63.141.58.0/24]] = 0) do={ add list=$AddressList comment=AS6079 address=63.141.58.0/24 }
-:if ([:len [find where list=$AddressList and address=63.141.62.0/24]] = 0) do={ add list=$AddressList comment=AS6079 address=63.141.62.0/24 }
-:if ([:len [find where list=$AddressList and address=63.160.188.0/22]] = 0) do={ add list=$AddressList comment=AS6079 address=63.160.188.0/22 }
-:if ([:len [find where list=$AddressList and address=63.160.204.0/22]] = 0) do={ add list=$AddressList comment=AS6079 address=63.160.204.0/22 }
-:if ([:len [find where list=$AddressList and address=63.162.16.0/20]] = 0) do={ add list=$AddressList comment=AS6079 address=63.162.16.0/20 }

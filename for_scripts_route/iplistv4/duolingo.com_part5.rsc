@@ -2,6 +2,8 @@
 :global RouteTab
 :global GateWay
 /ip route
+:if ([:len [/ip/route/find dst-address=100.55.196.135 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=100.55.196.135 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=duolingo.com }
+:if ([:len [/ip/route/find dst-address=100.55.196.44 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=100.55.196.44 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=duolingo.com }
 :if ([:len [/ip/route/find dst-address=100.55.210.55 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=100.55.210.55 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=duolingo.com }
 :if ([:len [/ip/route/find dst-address=100.55.213.84 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=100.55.213.84 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=duolingo.com }
 :if ([:len [/ip/route/find dst-address=100.55.217.64 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=100.55.217.64 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=duolingo.com }
@@ -31,6 +33,7 @@
 :if ([:len [/ip/route/find dst-address=100.56.57.13 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=100.56.57.13 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=duolingo.com }
 :if ([:len [/ip/route/find dst-address=100.56.66.47 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=100.56.66.47 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=duolingo.com }
 :if ([:len [/ip/route/find dst-address=100.56.78.7 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=100.56.78.7 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=duolingo.com }
+:if ([:len [/ip/route/find dst-address=100.56.83.218 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=100.56.83.218 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=duolingo.com }
 :if ([:len [/ip/route/find dst-address=100.56.86.65 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=100.56.86.65 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=duolingo.com }
 :if ([:len [/ip/route/find dst-address=100.57.106.184 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=100.57.106.184 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=duolingo.com }
 :if ([:len [/ip/route/find dst-address=100.57.12.246 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=100.57.12.246 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=duolingo.com }
@@ -59,6 +62,7 @@
 :if ([:len [/ip/route/find dst-address=100.57.57.155 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=100.57.57.155 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=duolingo.com }
 :if ([:len [/ip/route/find dst-address=100.57.58.239 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=100.57.58.239 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=duolingo.com }
 :if ([:len [/ip/route/find dst-address=100.57.63.196 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=100.57.63.196 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=duolingo.com }
+:if ([:len [/ip/route/find dst-address=100.57.66.33 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=100.57.66.33 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=duolingo.com }
 :if ([:len [/ip/route/find dst-address=100.57.69.51 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=100.57.69.51 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=duolingo.com }
 :if ([:len [/ip/route/find dst-address=100.57.74.102 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=100.57.74.102 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=duolingo.com }
 :if ([:len [/ip/route/find dst-address=100.58.1.62 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=100.58.1.62 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=duolingo.com }
@@ -98,7 +102,3 @@
 :if ([:len [/ip/route/find dst-address=100.60.128.77 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=100.60.128.77 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=duolingo.com }
 :if ([:len [/ip/route/find dst-address=100.60.15.186 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=100.60.15.186 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=duolingo.com }
 :if ([:len [/ip/route/find dst-address=100.60.157.143 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=100.60.157.143 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=duolingo.com }
-:if ([:len [/ip/route/find dst-address=100.60.169.177 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=100.60.169.177 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=duolingo.com }
-:if ([:len [/ip/route/find dst-address=100.60.174.66 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=100.60.174.66 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=duolingo.com }
-:if ([:len [/ip/route/find dst-address=100.60.18.139 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=100.60.18.139 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=duolingo.com }
-:if ([:len [/ip/route/find dst-address=100.60.189.238 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=100.60.189.238 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=duolingo.com }

@@ -1,5 +1,7 @@
 :global AddressList
 /ip firewall address-list
+:if ([:len [find where list=$AddressList and address=2.21.69.90]] = 0) do={ add list=$AddressList comment=krymr.com address=2.21.69.90 }
+:if ([:len [find where list=$AddressList and address=2.21.79.25]] = 0) do={ add list=$AddressList comment=krymr.com address=2.21.79.25 }
 :if ([:len [find where list=$AddressList and address=2.21.79.43]] = 0) do={ add list=$AddressList comment=krymr.com address=2.21.79.43 }
 :if ([:len [find where list=$AddressList and address=2.22.10.10]] = 0) do={ add list=$AddressList comment=krymr.com address=2.22.10.10 }
 :if ([:len [find where list=$AddressList and address=2.22.10.26]] = 0) do={ add list=$AddressList comment=krymr.com address=2.22.10.26 }
@@ -178,5 +180,3 @@
 :if ([:len [find where list=$AddressList and address=23.193.96.161]] = 0) do={ add list=$AddressList comment=krymr.com address=23.193.96.161 }
 :if ([:len [find where list=$AddressList and address=23.193.96.170]] = 0) do={ add list=$AddressList comment=krymr.com address=23.193.96.170 }
 :if ([:len [find where list=$AddressList and address=23.193.97.57]] = 0) do={ add list=$AddressList comment=krymr.com address=23.193.97.57 }
-:if ([:len [find where list=$AddressList and address=23.193.97.81]] = 0) do={ add list=$AddressList comment=krymr.com address=23.193.97.81 }
-:if ([:len [find where list=$AddressList and address=23.194.16.10]] = 0) do={ add list=$AddressList comment=krymr.com address=23.194.16.10 }

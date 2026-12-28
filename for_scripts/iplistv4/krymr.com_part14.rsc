@@ -1,5 +1,9 @@
 :global AddressList
 /ip firewall address-list
+:if ([:len [find where list=$AddressList and address=3.175.130.94]] = 0) do={ add list=$AddressList comment=krymr.com address=3.175.130.94 }
+:if ([:len [find where list=$AddressList and address=3.175.14.102]] = 0) do={ add list=$AddressList comment=krymr.com address=3.175.14.102 }
+:if ([:len [find where list=$AddressList and address=3.175.14.111]] = 0) do={ add list=$AddressList comment=krymr.com address=3.175.14.111 }
+:if ([:len [find where list=$AddressList and address=3.175.14.125]] = 0) do={ add list=$AddressList comment=krymr.com address=3.175.14.125 }
 :if ([:len [find where list=$AddressList and address=3.175.14.95]] = 0) do={ add list=$AddressList comment=krymr.com address=3.175.14.95 }
 :if ([:len [find where list=$AddressList and address=3.175.164.18]] = 0) do={ add list=$AddressList comment=krymr.com address=3.175.164.18 }
 :if ([:len [find where list=$AddressList and address=3.175.164.41]] = 0) do={ add list=$AddressList comment=krymr.com address=3.175.164.41 }
@@ -176,7 +180,3 @@
 :if ([:len [find where list=$AddressList and address=63.140.36.51]] = 0) do={ add list=$AddressList comment=krymr.com address=63.140.36.51 }
 :if ([:len [find where list=$AddressList and address=63.140.36.67]] = 0) do={ add list=$AddressList comment=krymr.com address=63.140.36.67 }
 :if ([:len [find where list=$AddressList and address=63.140.36.86]] = 0) do={ add list=$AddressList comment=krymr.com address=63.140.36.86 }
-:if ([:len [find where list=$AddressList and address=63.140.37.103]] = 0) do={ add list=$AddressList comment=krymr.com address=63.140.37.103 }
-:if ([:len [find where list=$AddressList and address=63.140.37.126]] = 0) do={ add list=$AddressList comment=krymr.com address=63.140.37.126 }
-:if ([:len [find where list=$AddressList and address=63.140.37.142]] = 0) do={ add list=$AddressList comment=krymr.com address=63.140.37.142 }
-:if ([:len [find where list=$AddressList and address=63.140.37.145]] = 0) do={ add list=$AddressList comment=krymr.com address=63.140.37.145 }

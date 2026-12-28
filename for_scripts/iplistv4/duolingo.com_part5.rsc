@@ -1,5 +1,10 @@
 :global AddressList
 /ip firewall address-list
+:if ([:len [find where list=$AddressList and address=107.22.30.159]] = 0) do={ add list=$AddressList comment=duolingo.com address=107.22.30.159 }
+:if ([:len [find where list=$AddressList and address=107.22.43.18]] = 0) do={ add list=$AddressList comment=duolingo.com address=107.22.43.18 }
+:if ([:len [find where list=$AddressList and address=107.22.46.135]] = 0) do={ add list=$AddressList comment=duolingo.com address=107.22.46.135 }
+:if ([:len [find where list=$AddressList and address=107.22.68.224]] = 0) do={ add list=$AddressList comment=duolingo.com address=107.22.68.224 }
+:if ([:len [find where list=$AddressList and address=107.22.81.198]] = 0) do={ add list=$AddressList comment=duolingo.com address=107.22.81.198 }
 :if ([:len [find where list=$AddressList and address=107.22.89.244]] = 0) do={ add list=$AddressList comment=duolingo.com address=107.22.89.244 }
 :if ([:len [find where list=$AddressList and address=107.22.9.118]] = 0) do={ add list=$AddressList comment=duolingo.com address=107.22.9.118 }
 :if ([:len [find where list=$AddressList and address=107.23.10.141]] = 0) do={ add list=$AddressList comment=duolingo.com address=107.23.10.141 }
@@ -175,8 +180,3 @@
 :if ([:len [find where list=$AddressList and address=108.156.22.118]] = 0) do={ add list=$AddressList comment=duolingo.com address=108.156.22.118 }
 :if ([:len [find where list=$AddressList and address=108.156.22.12]] = 0) do={ add list=$AddressList comment=duolingo.com address=108.156.22.12 }
 :if ([:len [find where list=$AddressList and address=108.156.22.126]] = 0) do={ add list=$AddressList comment=duolingo.com address=108.156.22.126 }
-:if ([:len [find where list=$AddressList and address=108.156.22.14]] = 0) do={ add list=$AddressList comment=duolingo.com address=108.156.22.14 }
-:if ([:len [find where list=$AddressList and address=108.156.22.15]] = 0) do={ add list=$AddressList comment=duolingo.com address=108.156.22.15 }
-:if ([:len [find where list=$AddressList and address=108.156.22.20]] = 0) do={ add list=$AddressList comment=duolingo.com address=108.156.22.20 }
-:if ([:len [find where list=$AddressList and address=108.156.22.25]] = 0) do={ add list=$AddressList comment=duolingo.com address=108.156.22.25 }
-:if ([:len [find where list=$AddressList and address=108.156.22.26]] = 0) do={ add list=$AddressList comment=duolingo.com address=108.156.22.26 }

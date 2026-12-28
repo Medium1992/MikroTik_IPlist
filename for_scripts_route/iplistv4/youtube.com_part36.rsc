@@ -2,6 +2,10 @@
 :global RouteTab
 :global GateWay
 /ip route
+:if ([:len [/ip/route/find dst-address=142.250.148.104 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=142.250.148.104 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=youtube.com }
+:if ([:len [/ip/route/find dst-address=142.250.148.105 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=142.250.148.105 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=youtube.com }
+:if ([:len [/ip/route/find dst-address=142.250.148.106 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=142.250.148.106 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=youtube.com }
+:if ([:len [/ip/route/find dst-address=142.250.148.113 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=142.250.148.113 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=youtube.com }
 :if ([:len [/ip/route/find dst-address=142.250.148.116 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=142.250.148.116 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=youtube.com }
 :if ([:len [/ip/route/find dst-address=142.250.148.117 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=142.250.148.117 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=youtube.com }
 :if ([:len [/ip/route/find dst-address=142.250.148.118 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=142.250.148.118 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=youtube.com }
@@ -68,8 +72,12 @@
 :if ([:len [/ip/route/find dst-address=142.250.151.101 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=142.250.151.101 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=youtube.com }
 :if ([:len [/ip/route/find dst-address=142.250.151.102 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=142.250.151.102 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=youtube.com }
 :if ([:len [/ip/route/find dst-address=142.250.151.113 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=142.250.151.113 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=youtube.com }
+:if ([:len [/ip/route/find dst-address=142.250.151.136 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=142.250.151.136 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=youtube.com }
 :if ([:len [/ip/route/find dst-address=142.250.151.138 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=142.250.151.138 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=youtube.com }
 :if ([:len [/ip/route/find dst-address=142.250.151.139 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=142.250.151.139 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=youtube.com }
+:if ([:len [/ip/route/find dst-address=142.250.151.190 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=142.250.151.190 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=youtube.com }
+:if ([:len [/ip/route/find dst-address=142.250.151.91 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=142.250.151.91 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=youtube.com }
+:if ([:len [/ip/route/find dst-address=142.250.151.93 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=142.250.151.93 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=youtube.com }
 :if ([:len [/ip/route/find dst-address=142.250.151.94 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=142.250.151.94 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=youtube.com }
 :if ([:len [/ip/route/find dst-address=142.250.152.100 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=142.250.152.100 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=youtube.com }
 :if ([:len [/ip/route/find dst-address=142.250.152.101 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=142.250.152.101 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=youtube.com }
@@ -94,11 +102,3 @@
 :if ([:len [/ip/route/find dst-address=142.250.152.91 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=142.250.152.91 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=youtube.com }
 :if ([:len [/ip/route/find dst-address=142.250.152.92 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=142.250.152.92 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=youtube.com }
 :if ([:len [/ip/route/find dst-address=142.250.152.93 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=142.250.152.93 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=youtube.com }
-:if ([:len [/ip/route/find dst-address=142.250.152.94 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=142.250.152.94 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=youtube.com }
-:if ([:len [/ip/route/find dst-address=142.250.152.95 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=142.250.152.95 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=youtube.com }
-:if ([:len [/ip/route/find dst-address=142.250.152.99 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=142.250.152.99 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=youtube.com }
-:if ([:len [/ip/route/find dst-address=142.250.153.100 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=142.250.153.100 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=youtube.com }
-:if ([:len [/ip/route/find dst-address=142.250.153.101 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=142.250.153.101 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=youtube.com }
-:if ([:len [/ip/route/find dst-address=142.250.153.102 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=142.250.153.102 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=youtube.com }
-:if ([:len [/ip/route/find dst-address=142.250.153.103 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=142.250.153.103 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=youtube.com }
-:if ([:len [/ip/route/find dst-address=142.250.153.104 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=142.250.153.104 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=youtube.com }

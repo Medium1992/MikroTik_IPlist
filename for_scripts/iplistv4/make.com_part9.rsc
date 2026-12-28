@@ -1,5 +1,9 @@
 :global AddressList
 /ip firewall address-list
+:if ([:len [find where list=$AddressList and address=3.162.140.3]] = 0) do={ add list=$AddressList comment=make.com address=3.162.140.3 }
+:if ([:len [find where list=$AddressList and address=3.162.140.30]] = 0) do={ add list=$AddressList comment=make.com address=3.162.140.30 }
+:if ([:len [find where list=$AddressList and address=3.162.140.33]] = 0) do={ add list=$AddressList comment=make.com address=3.162.140.33 }
+:if ([:len [find where list=$AddressList and address=3.162.140.37]] = 0) do={ add list=$AddressList comment=make.com address=3.162.140.37 }
 :if ([:len [find where list=$AddressList and address=3.162.140.38]] = 0) do={ add list=$AddressList comment=make.com address=3.162.140.38 }
 :if ([:len [find where list=$AddressList and address=3.162.140.41]] = 0) do={ add list=$AddressList comment=make.com address=3.162.140.41 }
 :if ([:len [find where list=$AddressList and address=3.162.140.42]] = 0) do={ add list=$AddressList comment=make.com address=3.162.140.42 }
@@ -176,7 +180,3 @@
 :if ([:len [find where list=$AddressList and address=3.165.232.99]] = 0) do={ add list=$AddressList comment=make.com address=3.165.232.99 }
 :if ([:len [find where list=$AddressList and address=3.165.239.10]] = 0) do={ add list=$AddressList comment=make.com address=3.165.239.10 }
 :if ([:len [find where list=$AddressList and address=3.165.239.107]] = 0) do={ add list=$AddressList comment=make.com address=3.165.239.107 }
-:if ([:len [find where list=$AddressList and address=3.165.239.108]] = 0) do={ add list=$AddressList comment=make.com address=3.165.239.108 }
-:if ([:len [find where list=$AddressList and address=3.165.239.113]] = 0) do={ add list=$AddressList comment=make.com address=3.165.239.113 }
-:if ([:len [find where list=$AddressList and address=3.165.239.116]] = 0) do={ add list=$AddressList comment=make.com address=3.165.239.116 }
-:if ([:len [find where list=$AddressList and address=3.165.239.119]] = 0) do={ add list=$AddressList comment=make.com address=3.165.239.119 }

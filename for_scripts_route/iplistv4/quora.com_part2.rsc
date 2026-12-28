@@ -93,6 +93,7 @@
 :if ([:len [/ip/route/find dst-address=3.209.120.238 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=3.209.120.238 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=quora.com }
 :if ([:len [/ip/route/find dst-address=3.209.122.189 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=3.209.122.189 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=quora.com }
 :if ([:len [/ip/route/find dst-address=3.209.122.241 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=3.209.122.241 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=quora.com }
+:if ([:len [/ip/route/find dst-address=3.209.128.132 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=3.209.128.132 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=quora.com }
 :if ([:len [/ip/route/find dst-address=3.209.128.254 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=3.209.128.254 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=quora.com }
 :if ([:len [/ip/route/find dst-address=3.209.130.162 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=3.209.130.162 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=quora.com }
 :if ([:len [/ip/route/find dst-address=3.209.130.62 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=3.209.130.62 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=quora.com }
@@ -101,4 +102,3 @@
 :if ([:len [/ip/route/find dst-address=3.209.174.137 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=3.209.174.137 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=quora.com }
 :if ([:len [/ip/route/find dst-address=3.209.174.87 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=3.209.174.87 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=quora.com }
 :if ([:len [/ip/route/find dst-address=3.209.179.48 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=3.209.179.48 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=quora.com }
-:if ([:len [/ip/route/find dst-address=3.209.18.29 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=3.209.18.29 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=quora.com }

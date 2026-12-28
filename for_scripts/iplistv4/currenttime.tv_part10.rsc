@@ -1,5 +1,11 @@
 :global AddressList
 /ip firewall address-list
+:if ([:len [find where list=$AddressList and address=2.21.2.138]] = 0) do={ add list=$AddressList comment=currenttime.tv address=2.21.2.138 }
+:if ([:len [find where list=$AddressList and address=2.21.2.155]] = 0) do={ add list=$AddressList comment=currenttime.tv address=2.21.2.155 }
+:if ([:len [find where list=$AddressList and address=2.21.2.185]] = 0) do={ add list=$AddressList comment=currenttime.tv address=2.21.2.185 }
+:if ([:len [find where list=$AddressList and address=2.21.2.210]] = 0) do={ add list=$AddressList comment=currenttime.tv address=2.21.2.210 }
+:if ([:len [find where list=$AddressList and address=2.21.2.219]] = 0) do={ add list=$AddressList comment=currenttime.tv address=2.21.2.219 }
+:if ([:len [find where list=$AddressList and address=2.21.2.224]] = 0) do={ add list=$AddressList comment=currenttime.tv address=2.21.2.224 }
 :if ([:len [find where list=$AddressList and address=2.21.20.16]] = 0) do={ add list=$AddressList comment=currenttime.tv address=2.21.20.16 }
 :if ([:len [find where list=$AddressList and address=2.21.20.2]] = 0) do={ add list=$AddressList comment=currenttime.tv address=2.21.20.2 }
 :if ([:len [find where list=$AddressList and address=2.21.20.21]] = 0) do={ add list=$AddressList comment=currenttime.tv address=2.21.20.21 }
@@ -21,6 +27,8 @@
 :if ([:len [find where list=$AddressList and address=2.21.22.59]] = 0) do={ add list=$AddressList comment=currenttime.tv address=2.21.22.59 }
 :if ([:len [find where list=$AddressList and address=2.21.23.177]] = 0) do={ add list=$AddressList comment=currenttime.tv address=2.21.23.177 }
 :if ([:len [find where list=$AddressList and address=2.21.23.185]] = 0) do={ add list=$AddressList comment=currenttime.tv address=2.21.23.185 }
+:if ([:len [find where list=$AddressList and address=2.21.23.221]] = 0) do={ add list=$AddressList comment=currenttime.tv address=2.21.23.221 }
+:if ([:len [find where list=$AddressList and address=2.21.23.232]] = 0) do={ add list=$AddressList comment=currenttime.tv address=2.21.23.232 }
 :if ([:len [find where list=$AddressList and address=2.21.240.166]] = 0) do={ add list=$AddressList comment=currenttime.tv address=2.21.240.166 }
 :if ([:len [find where list=$AddressList and address=2.21.240.171]] = 0) do={ add list=$AddressList comment=currenttime.tv address=2.21.240.171 }
 :if ([:len [find where list=$AddressList and address=2.21.240.179]] = 0) do={ add list=$AddressList comment=currenttime.tv address=2.21.240.179 }
@@ -172,11 +180,3 @@
 :if ([:len [find where list=$AddressList and address=2.22.54.184]] = 0) do={ add list=$AddressList comment=currenttime.tv address=2.22.54.184 }
 :if ([:len [find where list=$AddressList and address=2.22.89.142]] = 0) do={ add list=$AddressList comment=currenttime.tv address=2.22.89.142 }
 :if ([:len [find where list=$AddressList and address=2.22.89.150]] = 0) do={ add list=$AddressList comment=currenttime.tv address=2.22.89.150 }
-:if ([:len [find where list=$AddressList and address=2.22.89.151]] = 0) do={ add list=$AddressList comment=currenttime.tv address=2.22.89.151 }
-:if ([:len [find where list=$AddressList and address=2.22.89.156]] = 0) do={ add list=$AddressList comment=currenttime.tv address=2.22.89.156 }
-:if ([:len [find where list=$AddressList and address=2.22.89.168]] = 0) do={ add list=$AddressList comment=currenttime.tv address=2.22.89.168 }
-:if ([:len [find where list=$AddressList and address=2.22.89.170]] = 0) do={ add list=$AddressList comment=currenttime.tv address=2.22.89.170 }
-:if ([:len [find where list=$AddressList and address=2.22.89.180]] = 0) do={ add list=$AddressList comment=currenttime.tv address=2.22.89.180 }
-:if ([:len [find where list=$AddressList and address=2.22.89.189]] = 0) do={ add list=$AddressList comment=currenttime.tv address=2.22.89.189 }
-:if ([:len [find where list=$AddressList and address=2.22.89.193]] = 0) do={ add list=$AddressList comment=currenttime.tv address=2.22.89.193 }
-:if ([:len [find where list=$AddressList and address=2.22.89.194]] = 0) do={ add list=$AddressList comment=currenttime.tv address=2.22.89.194 }

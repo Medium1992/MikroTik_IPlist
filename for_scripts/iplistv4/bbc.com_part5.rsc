@@ -1,5 +1,8 @@
 :global AddressList
 /ip firewall address-list
+:if ([:len [find where list=$AddressList and address=18.161.98.48]] = 0) do={ add list=$AddressList comment=bbc.com address=18.161.98.48 }
+:if ([:len [find where list=$AddressList and address=18.161.99.122]] = 0) do={ add list=$AddressList comment=bbc.com address=18.161.99.122 }
+:if ([:len [find where list=$AddressList and address=18.164.32.20]] = 0) do={ add list=$AddressList comment=bbc.com address=18.164.32.20 }
 :if ([:len [find where list=$AddressList and address=18.164.32.34]] = 0) do={ add list=$AddressList comment=bbc.com address=18.164.32.34 }
 :if ([:len [find where list=$AddressList and address=18.164.32.39]] = 0) do={ add list=$AddressList comment=bbc.com address=18.164.32.39 }
 :if ([:len [find where list=$AddressList and address=18.164.32.63]] = 0) do={ add list=$AddressList comment=bbc.com address=18.164.32.63 }
@@ -176,7 +179,4 @@
 :if ([:len [find where list=$AddressList and address=18.200.69.113]] = 0) do={ add list=$AddressList comment=bbc.com address=18.200.69.113 }
 :if ([:len [find where list=$AddressList and address=18.200.93.209]] = 0) do={ add list=$AddressList comment=bbc.com address=18.200.93.209 }
 :if ([:len [find where list=$AddressList and address=18.200.98.30]] = 0) do={ add list=$AddressList comment=bbc.com address=18.200.98.30 }
-:if ([:len [find where list=$AddressList and address=18.202.112.227]] = 0) do={ add list=$AddressList comment=bbc.com address=18.202.112.227 }
-:if ([:len [find where list=$AddressList and address=18.202.119.100]] = 0) do={ add list=$AddressList comment=bbc.com address=18.202.119.100 }
-:if ([:len [find where list=$AddressList and address=18.202.127.153]] = 0) do={ add list=$AddressList comment=bbc.com address=18.202.127.153 }
-:if ([:len [find where list=$AddressList and address=18.202.131.230]] = 0) do={ add list=$AddressList comment=bbc.com address=18.202.131.230 }
+:if ([:len [find where list=$AddressList and address=18.202.10.28]] = 0) do={ add list=$AddressList comment=bbc.com address=18.202.10.28 }

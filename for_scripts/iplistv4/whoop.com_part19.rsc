@@ -1,5 +1,10 @@
 :global AddressList
 /ip firewall address-list
+:if ([:len [find where list=$AddressList and address=3.162.38.63]] = 0) do={ add list=$AddressList comment=whoop.com address=3.162.38.63 }
+:if ([:len [find where list=$AddressList and address=3.162.38.67]] = 0) do={ add list=$AddressList comment=whoop.com address=3.162.38.67 }
+:if ([:len [find where list=$AddressList and address=3.162.38.7]] = 0) do={ add list=$AddressList comment=whoop.com address=3.162.38.7 }
+:if ([:len [find where list=$AddressList and address=3.162.38.72]] = 0) do={ add list=$AddressList comment=whoop.com address=3.162.38.72 }
+:if ([:len [find where list=$AddressList and address=3.162.38.79]] = 0) do={ add list=$AddressList comment=whoop.com address=3.162.38.79 }
 :if ([:len [find where list=$AddressList and address=3.162.38.95]] = 0) do={ add list=$AddressList comment=whoop.com address=3.162.38.95 }
 :if ([:len [find where list=$AddressList and address=3.163.139.120]] = 0) do={ add list=$AddressList comment=whoop.com address=3.163.139.120 }
 :if ([:len [find where list=$AddressList and address=3.163.139.57]] = 0) do={ add list=$AddressList comment=whoop.com address=3.163.139.57 }
@@ -175,8 +180,3 @@
 :if ([:len [find where list=$AddressList and address=3.165.206.115]] = 0) do={ add list=$AddressList comment=whoop.com address=3.165.206.115 }
 :if ([:len [find where list=$AddressList and address=3.165.206.118]] = 0) do={ add list=$AddressList comment=whoop.com address=3.165.206.118 }
 :if ([:len [find where list=$AddressList and address=3.165.206.119]] = 0) do={ add list=$AddressList comment=whoop.com address=3.165.206.119 }
-:if ([:len [find where list=$AddressList and address=3.165.206.12]] = 0) do={ add list=$AddressList comment=whoop.com address=3.165.206.12 }
-:if ([:len [find where list=$AddressList and address=3.165.206.122]] = 0) do={ add list=$AddressList comment=whoop.com address=3.165.206.122 }
-:if ([:len [find where list=$AddressList and address=3.165.206.124]] = 0) do={ add list=$AddressList comment=whoop.com address=3.165.206.124 }
-:if ([:len [find where list=$AddressList and address=3.165.206.125]] = 0) do={ add list=$AddressList comment=whoop.com address=3.165.206.125 }
-:if ([:len [find where list=$AddressList and address=3.165.206.128]] = 0) do={ add list=$AddressList comment=whoop.com address=3.165.206.128 }

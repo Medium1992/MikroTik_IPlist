@@ -33,6 +33,7 @@
 :if ([:len [/ip/route/find dst-address=108.128.50.176 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=108.128.50.176 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=miro.com }
 :if ([:len [/ip/route/find dst-address=108.128.53.29 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=108.128.53.29 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=miro.com }
 :if ([:len [/ip/route/find dst-address=108.128.54.139 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=108.128.54.139 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=miro.com }
+:if ([:len [/ip/route/find dst-address=108.128.54.9 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=108.128.54.9 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=miro.com }
 :if ([:len [/ip/route/find dst-address=108.128.62.188 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=108.128.62.188 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=miro.com }
 :if ([:len [/ip/route/find dst-address=108.128.66.225 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=108.128.66.225 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=miro.com }
 :if ([:len [/ip/route/find dst-address=108.128.80.107 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=108.128.80.107 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=miro.com }
@@ -66,6 +67,7 @@
 :if ([:len [/ip/route/find dst-address=108.132.198.51 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=108.132.198.51 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=miro.com }
 :if ([:len [/ip/route/find dst-address=108.132.205.68 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=108.132.205.68 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=miro.com }
 :if ([:len [/ip/route/find dst-address=108.132.209.17 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=108.132.209.17 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=miro.com }
+:if ([:len [/ip/route/find dst-address=108.132.210.197 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=108.132.210.197 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=miro.com }
 :if ([:len [/ip/route/find dst-address=108.132.213.118 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=108.132.213.118 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=miro.com }
 :if ([:len [/ip/route/find dst-address=108.132.231.186 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=108.132.231.186 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=miro.com }
 :if ([:len [/ip/route/find dst-address=108.132.240.18 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=108.132.240.18 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=miro.com }
@@ -80,6 +82,7 @@
 :if ([:len [/ip/route/find dst-address=108.133.221.30 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=108.133.221.30 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=miro.com }
 :if ([:len [/ip/route/find dst-address=108.133.27.99 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=108.133.27.99 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=miro.com }
 :if ([:len [/ip/route/find dst-address=108.133.35.217 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=108.133.35.217 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=miro.com }
+:if ([:len [/ip/route/find dst-address=108.133.52.213 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=108.133.52.213 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=miro.com }
 :if ([:len [/ip/route/find dst-address=108.133.61.120 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=108.133.61.120 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=miro.com }
 :if ([:len [/ip/route/find dst-address=108.138.192.10 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=108.138.192.10 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=miro.com }
 :if ([:len [/ip/route/find dst-address=108.138.192.102 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=108.138.192.102 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=miro.com }
@@ -99,6 +102,3 @@
 :if ([:len [/ip/route/find dst-address=108.138.217.98 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=108.138.217.98 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=miro.com }
 :if ([:len [/ip/route/find dst-address=108.138.26.11 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=108.138.26.11 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=miro.com }
 :if ([:len [/ip/route/find dst-address=108.138.26.71 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=108.138.26.71 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=miro.com }
-:if ([:len [/ip/route/find dst-address=108.138.26.77 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=108.138.26.77 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=miro.com }
-:if ([:len [/ip/route/find dst-address=108.138.26.86 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=108.138.26.86 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=miro.com }
-:if ([:len [/ip/route/find dst-address=108.138.36.104 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=108.138.36.104 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=miro.com }

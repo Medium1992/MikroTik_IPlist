@@ -2,6 +2,12 @@
 :global RouteTab
 :global GateWay
 /ip route
+:if ([:len [/ip/route/find dst-address=80.239.254.44 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=80.239.254.44 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=ralphlauren.eu }
+:if ([:len [/ip/route/find dst-address=88.221.123.104 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=88.221.123.104 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=ralphlauren.eu }
+:if ([:len [/ip/route/find dst-address=88.221.123.33 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=88.221.123.33 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=ralphlauren.eu }
+:if ([:len [/ip/route/find dst-address=88.221.196.129 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=88.221.196.129 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=ralphlauren.eu }
+:if ([:len [/ip/route/find dst-address=88.221.196.217 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=88.221.196.217 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=ralphlauren.eu }
+:if ([:len [/ip/route/find dst-address=88.221.196.97 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=88.221.196.97 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=ralphlauren.eu }
 :if ([:len [/ip/route/find dst-address=88.221.197.131 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=88.221.197.131 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=ralphlauren.eu }
 :if ([:len [/ip/route/find dst-address=88.221.197.161 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=88.221.197.161 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=ralphlauren.eu }
 :if ([:len [/ip/route/find dst-address=88.221.197.57 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=88.221.197.57 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=ralphlauren.eu }
@@ -96,9 +102,3 @@
 :if ([:len [/ip/route/find dst-address=95.101.63.32 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=95.101.63.32 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=ralphlauren.eu }
 :if ([:len [/ip/route/find dst-address=95.101.74.116 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=95.101.74.116 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=ralphlauren.eu }
 :if ([:len [/ip/route/find dst-address=95.101.74.70 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=95.101.74.70 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=ralphlauren.eu }
-:if ([:len [/ip/route/find dst-address=95.101.74.80 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=95.101.74.80 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=ralphlauren.eu }
-:if ([:len [/ip/route/find dst-address=95.101.74.92 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=95.101.74.92 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=ralphlauren.eu }
-:if ([:len [/ip/route/find dst-address=95.101.79.123 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=95.101.79.123 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=ralphlauren.eu }
-:if ([:len [/ip/route/find dst-address=95.101.79.17 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=95.101.79.17 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=ralphlauren.eu }
-:if ([:len [/ip/route/find dst-address=96.16.248.145 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=96.16.248.145 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=ralphlauren.eu }
-:if ([:len [/ip/route/find dst-address=96.16.248.163 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=96.16.248.163 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=ralphlauren.eu }

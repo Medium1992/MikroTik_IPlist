@@ -1,5 +1,9 @@
 :global AddressList
 /ip firewall address-list
+:if ([:len [find where list=$AddressList and address=18.172.242.109]] = 0) do={ add list=$AddressList comment=make.com address=18.172.242.109 }
+:if ([:len [find where list=$AddressList and address=18.172.242.112]] = 0) do={ add list=$AddressList comment=make.com address=18.172.242.112 }
+:if ([:len [find where list=$AddressList and address=18.172.242.117]] = 0) do={ add list=$AddressList comment=make.com address=18.172.242.117 }
+:if ([:len [find where list=$AddressList and address=18.172.242.120]] = 0) do={ add list=$AddressList comment=make.com address=18.172.242.120 }
 :if ([:len [find where list=$AddressList and address=18.172.242.123]] = 0) do={ add list=$AddressList comment=make.com address=18.172.242.123 }
 :if ([:len [find where list=$AddressList and address=18.172.242.124]] = 0) do={ add list=$AddressList comment=make.com address=18.172.242.124 }
 :if ([:len [find where list=$AddressList and address=18.172.242.129]] = 0) do={ add list=$AddressList comment=make.com address=18.172.242.129 }
@@ -176,7 +180,3 @@
 :if ([:len [find where list=$AddressList and address=18.244.102.119]] = 0) do={ add list=$AddressList comment=make.com address=18.244.102.119 }
 :if ([:len [find where list=$AddressList and address=18.244.102.123]] = 0) do={ add list=$AddressList comment=make.com address=18.244.102.123 }
 :if ([:len [find where list=$AddressList and address=18.244.102.19]] = 0) do={ add list=$AddressList comment=make.com address=18.244.102.19 }
-:if ([:len [find where list=$AddressList and address=18.244.102.23]] = 0) do={ add list=$AddressList comment=make.com address=18.244.102.23 }
-:if ([:len [find where list=$AddressList and address=18.244.102.39]] = 0) do={ add list=$AddressList comment=make.com address=18.244.102.39 }
-:if ([:len [find where list=$AddressList and address=18.244.102.56]] = 0) do={ add list=$AddressList comment=make.com address=18.244.102.56 }
-:if ([:len [find where list=$AddressList and address=18.244.102.62]] = 0) do={ add list=$AddressList comment=make.com address=18.244.102.62 }

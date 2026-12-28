@@ -1,5 +1,9 @@
 :global AddressList
 /ip firewall address-list
+:if ([:len [find where list=$AddressList and address=63.140.37.103]] = 0) do={ add list=$AddressList comment=krymr.com address=63.140.37.103 }
+:if ([:len [find where list=$AddressList and address=63.140.37.126]] = 0) do={ add list=$AddressList comment=krymr.com address=63.140.37.126 }
+:if ([:len [find where list=$AddressList and address=63.140.37.142]] = 0) do={ add list=$AddressList comment=krymr.com address=63.140.37.142 }
+:if ([:len [find where list=$AddressList and address=63.140.37.145]] = 0) do={ add list=$AddressList comment=krymr.com address=63.140.37.145 }
 :if ([:len [find where list=$AddressList and address=63.140.37.149]] = 0) do={ add list=$AddressList comment=krymr.com address=63.140.37.149 }
 :if ([:len [find where list=$AddressList and address=63.140.37.151]] = 0) do={ add list=$AddressList comment=krymr.com address=63.140.37.151 }
 :if ([:len [find where list=$AddressList and address=63.140.37.158]] = 0) do={ add list=$AddressList comment=krymr.com address=63.140.37.158 }
@@ -176,7 +180,3 @@
 :if ([:len [find where list=$AddressList and address=92.123.189.75]] = 0) do={ add list=$AddressList comment=krymr.com address=92.123.189.75 }
 :if ([:len [find where list=$AddressList and address=92.123.236.43]] = 0) do={ add list=$AddressList comment=krymr.com address=92.123.236.43 }
 :if ([:len [find where list=$AddressList and address=92.123.236.9]] = 0) do={ add list=$AddressList comment=krymr.com address=92.123.236.9 }
-:if ([:len [find where list=$AddressList and address=92.123.238.65]] = 0) do={ add list=$AddressList comment=krymr.com address=92.123.238.65 }
-:if ([:len [find where list=$AddressList and address=92.123.238.73]] = 0) do={ add list=$AddressList comment=krymr.com address=92.123.238.73 }
-:if ([:len [find where list=$AddressList and address=92.123.27.10]] = 0) do={ add list=$AddressList comment=krymr.com address=92.123.27.10 }
-:if ([:len [find where list=$AddressList and address=92.123.27.8]] = 0) do={ add list=$AddressList comment=krymr.com address=92.123.27.8 }

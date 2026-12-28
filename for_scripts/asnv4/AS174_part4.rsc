@@ -1,5 +1,8 @@
 :global AddressList
 /ip firewall address-list
+:if ([:len [find where list=$AddressList and address=149.88.112.0/20]] = 0) do={ add list=$AddressList comment=AS174 address=149.88.112.0/20 }
+:if ([:len [find where list=$AddressList and address=149.88.164.0/24]] = 0) do={ add list=$AddressList comment=AS174 address=149.88.164.0/24 }
+:if ([:len [find where list=$AddressList and address=149.88.166.0/23]] = 0) do={ add list=$AddressList comment=AS174 address=149.88.166.0/23 }
 :if ([:len [find where list=$AddressList and address=149.88.168.0/24]] = 0) do={ add list=$AddressList comment=AS174 address=149.88.168.0/24 }
 :if ([:len [find where list=$AddressList and address=149.88.222.0/23]] = 0) do={ add list=$AddressList comment=AS174 address=149.88.222.0/23 }
 :if ([:len [find where list=$AddressList and address=149.9.0.0/16]] = 0) do={ add list=$AddressList comment=AS174 address=149.9.0.0/16 }
@@ -19,6 +22,7 @@
 :if ([:len [find where list=$AddressList and address=151.240.205.0/24]] = 0) do={ add list=$AddressList comment=AS174 address=151.240.205.0/24 }
 :if ([:len [find where list=$AddressList and address=151.241.119.0/24]] = 0) do={ add list=$AddressList comment=AS174 address=151.241.119.0/24 }
 :if ([:len [find where list=$AddressList and address=151.241.122.0/24]] = 0) do={ add list=$AddressList comment=AS174 address=151.241.122.0/24 }
+:if ([:len [find where list=$AddressList and address=151.243.227.0/24]] = 0) do={ add list=$AddressList comment=AS174 address=151.243.227.0/24 }
 :if ([:len [find where list=$AddressList and address=154.12.1.0/24]] = 0) do={ add list=$AddressList comment=AS174 address=154.12.1.0/24 }
 :if ([:len [find where list=$AddressList and address=154.12.112.0/23]] = 0) do={ add list=$AddressList comment=AS174 address=154.12.112.0/23 }
 :if ([:len [find where list=$AddressList and address=154.12.114.0/24]] = 0) do={ add list=$AddressList comment=AS174 address=154.12.114.0/24 }
@@ -31,7 +35,7 @@
 :if ([:len [find where list=$AddressList and address=154.12.216.0/22]] = 0) do={ add list=$AddressList comment=AS174 address=154.12.216.0/22 }
 :if ([:len [find where list=$AddressList and address=154.12.3.0/24]] = 0) do={ add list=$AddressList comment=AS174 address=154.12.3.0/24 }
 :if ([:len [find where list=$AddressList and address=154.12.4.0/23]] = 0) do={ add list=$AddressList comment=AS174 address=154.12.4.0/23 }
-:if ([:len [find where list=$AddressList and address=154.12.64.0/23]] = 0) do={ add list=$AddressList comment=AS174 address=154.12.64.0/23 }
+:if ([:len [find where list=$AddressList and address=154.12.64.0/24]] = 0) do={ add list=$AddressList comment=AS174 address=154.12.64.0/24 }
 :if ([:len [find where list=$AddressList and address=154.12.67.0/24]] = 0) do={ add list=$AddressList comment=AS174 address=154.12.67.0/24 }
 :if ([:len [find where list=$AddressList and address=154.12.68.0/22]] = 0) do={ add list=$AddressList comment=AS174 address=154.12.68.0/22 }
 :if ([:len [find where list=$AddressList and address=154.12.7.0/24]] = 0) do={ add list=$AddressList comment=AS174 address=154.12.7.0/24 }
@@ -176,7 +180,3 @@
 :if ([:len [find where list=$AddressList and address=154.21.96.0/21]] = 0) do={ add list=$AddressList comment=AS174 address=154.21.96.0/21 }
 :if ([:len [find where list=$AddressList and address=154.214.0.0/24]] = 0) do={ add list=$AddressList comment=AS174 address=154.214.0.0/24 }
 :if ([:len [find where list=$AddressList and address=154.22.1.0/24]] = 0) do={ add list=$AddressList comment=AS174 address=154.22.1.0/24 }
-:if ([:len [find where list=$AddressList and address=154.22.128.0/21]] = 0) do={ add list=$AddressList comment=AS174 address=154.22.128.0/21 }
-:if ([:len [find where list=$AddressList and address=154.22.136.0/24]] = 0) do={ add list=$AddressList comment=AS174 address=154.22.136.0/24 }
-:if ([:len [find where list=$AddressList and address=154.22.139.0/24]] = 0) do={ add list=$AddressList comment=AS174 address=154.22.139.0/24 }
-:if ([:len [find where list=$AddressList and address=154.22.140.0/23]] = 0) do={ add list=$AddressList comment=AS174 address=154.22.140.0/23 }

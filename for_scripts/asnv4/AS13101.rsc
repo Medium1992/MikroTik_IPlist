@@ -17,10 +17,12 @@
 :if ([:len [find where list=$AddressList and address=193.143.2.0/23]] = 0) do={ add list=$AddressList comment=AS13101 address=193.143.2.0/23 }
 :if ([:len [find where list=$AddressList and address=193.143.7.0/24]] = 0) do={ add list=$AddressList comment=AS13101 address=193.143.7.0/24 }
 :if ([:len [find where list=$AddressList and address=199.175.220.0/22]] = 0) do={ add list=$AddressList comment=AS13101 address=199.175.220.0/22 }
-:if ([:len [find where list=$AddressList and address=202.71.144.0/21]] = 0) do={ add list=$AddressList comment=AS13101 address=202.71.144.0/21 }
+:if ([:len [find where list=$AddressList and address=202.71.144.0/23]] = 0) do={ add list=$AddressList comment=AS13101 address=202.71.144.0/23 }
+:if ([:len [find where list=$AddressList and address=202.71.146.0/24]] = 0) do={ add list=$AddressList comment=AS13101 address=202.71.146.0/24 }
+:if ([:len [find where list=$AddressList and address=202.71.148.0/22]] = 0) do={ add list=$AddressList comment=AS13101 address=202.71.148.0/22 }
 :if ([:len [find where list=$AddressList and address=206.168.72.0/23]] = 0) do={ add list=$AddressList comment=AS13101 address=206.168.72.0/23 }
 :if ([:len [find where list=$AddressList and address=206.168.75.0/24]] = 0) do={ add list=$AddressList comment=AS13101 address=206.168.75.0/24 }
-:if ([:len [find where list=$AddressList and address=206.168.76.0/23]] = 0) do={ add list=$AddressList comment=AS13101 address=206.168.76.0/23 }
+:if ([:len [find where list=$AddressList and address=206.168.77.0/24]] = 0) do={ add list=$AddressList comment=AS13101 address=206.168.77.0/24 }
 :if ([:len [find where list=$AddressList and address=206.168.78.0/24]] = 0) do={ add list=$AddressList comment=AS13101 address=206.168.78.0/24 }
 :if ([:len [find where list=$AddressList and address=207.22.56.0/21]] = 0) do={ add list=$AddressList comment=AS13101 address=207.22.56.0/21 }
 :if ([:len [find where list=$AddressList and address=213.158.96.0/19]] = 0) do={ add list=$AddressList comment=AS13101 address=213.158.96.0/19 }

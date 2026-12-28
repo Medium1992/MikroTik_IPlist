@@ -2,6 +2,8 @@
 :global RouteTab
 :global GateWay
 /ip route
+:if ([:len [/ip/route/find dst-address=52.92.217.194 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=52.92.217.194 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=notion.so }
+:if ([:len [/ip/route/find dst-address=52.92.217.2 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=52.92.217.2 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=notion.so }
 :if ([:len [/ip/route/find dst-address=52.92.217.202 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=52.92.217.202 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=notion.so }
 :if ([:len [/ip/route/find dst-address=52.92.217.210 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=52.92.217.210 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=notion.so }
 :if ([:len [/ip/route/find dst-address=52.92.217.218 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=52.92.217.218 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=notion.so }
@@ -26,6 +28,7 @@
 :if ([:len [/ip/route/find dst-address=52.92.218.130 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=52.92.218.130 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=notion.so }
 :if ([:len [/ip/route/find dst-address=52.92.218.138 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=52.92.218.138 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=notion.so }
 :if ([:len [/ip/route/find dst-address=52.92.218.146 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=52.92.218.146 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=notion.so }
+:if ([:len [/ip/route/find dst-address=52.92.218.154 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=52.92.218.154 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=notion.so }
 :if ([:len [/ip/route/find dst-address=52.92.218.162 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=52.92.218.162 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=notion.so }
 :if ([:len [/ip/route/find dst-address=52.92.218.170 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=52.92.218.170 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=notion.so }
 :if ([:len [/ip/route/find dst-address=52.92.218.178 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=52.92.218.178 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=notion.so }
@@ -99,6 +102,3 @@
 :if ([:len [/ip/route/find dst-address=52.92.225.162 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=52.92.225.162 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=notion.so }
 :if ([:len [/ip/route/find dst-address=52.92.225.170 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=52.92.225.170 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=notion.so }
 :if ([:len [/ip/route/find dst-address=52.92.225.178 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=52.92.225.178 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=notion.so }
-:if ([:len [/ip/route/find dst-address=52.92.225.18 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=52.92.225.18 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=notion.so }
-:if ([:len [/ip/route/find dst-address=52.92.225.186 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=52.92.225.186 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=notion.so }
-:if ([:len [/ip/route/find dst-address=52.92.225.194 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=52.92.225.194 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=notion.so }

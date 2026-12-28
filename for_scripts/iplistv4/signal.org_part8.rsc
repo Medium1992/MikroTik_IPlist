@@ -1,5 +1,9 @@
 :global AddressList
 /ip firewall address-list
+:if ([:len [find where list=$AddressList and address=34.234.190.71]] = 0) do={ add list=$AddressList comment=signal.org address=34.234.190.71 }
+:if ([:len [find where list=$AddressList and address=34.234.243.8]] = 0) do={ add list=$AddressList comment=signal.org address=34.234.243.8 }
+:if ([:len [find where list=$AddressList and address=34.234.53.197]] = 0) do={ add list=$AddressList comment=signal.org address=34.234.53.197 }
+:if ([:len [find where list=$AddressList and address=34.236.125.74]] = 0) do={ add list=$AddressList comment=signal.org address=34.236.125.74 }
 :if ([:len [find where list=$AddressList and address=34.236.163.31]] = 0) do={ add list=$AddressList comment=signal.org address=34.236.163.31 }
 :if ([:len [find where list=$AddressList and address=34.236.18.190]] = 0) do={ add list=$AddressList comment=signal.org address=34.236.18.190 }
 :if ([:len [find where list=$AddressList and address=34.236.48.186]] = 0) do={ add list=$AddressList comment=signal.org address=34.236.48.186 }
@@ -176,7 +180,3 @@
 :if ([:len [find where list=$AddressList and address=52.20.24.186]] = 0) do={ add list=$AddressList comment=signal.org address=52.20.24.186 }
 :if ([:len [find where list=$AddressList and address=52.20.89.197]] = 0) do={ add list=$AddressList comment=signal.org address=52.20.89.197 }
 :if ([:len [find where list=$AddressList and address=52.200.82.213]] = 0) do={ add list=$AddressList comment=signal.org address=52.200.82.213 }
-:if ([:len [find where list=$AddressList and address=52.200.96.77]] = 0) do={ add list=$AddressList comment=signal.org address=52.200.96.77 }
-:if ([:len [find where list=$AddressList and address=52.201.166.234]] = 0) do={ add list=$AddressList comment=signal.org address=52.201.166.234 }
-:if ([:len [find where list=$AddressList and address=52.201.35.214]] = 0) do={ add list=$AddressList comment=signal.org address=52.201.35.214 }
-:if ([:len [find where list=$AddressList and address=52.201.62.255]] = 0) do={ add list=$AddressList comment=signal.org address=52.201.62.255 }

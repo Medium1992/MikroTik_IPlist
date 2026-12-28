@@ -1,5 +1,23 @@
 :global AddressList
 /ip firewall address-list
+:if ([:len [find where list=$AddressList and address=52.222.191.24]] = 0) do={ add list=$AddressList comment=jetbrains.com address=52.222.191.24 }
+:if ([:len [find where list=$AddressList and address=52.222.191.26]] = 0) do={ add list=$AddressList comment=jetbrains.com address=52.222.191.26 }
+:if ([:len [find where list=$AddressList and address=52.222.191.34]] = 0) do={ add list=$AddressList comment=jetbrains.com address=52.222.191.34 }
+:if ([:len [find where list=$AddressList and address=52.222.191.36]] = 0) do={ add list=$AddressList comment=jetbrains.com address=52.222.191.36 }
+:if ([:len [find where list=$AddressList and address=52.222.191.46]] = 0) do={ add list=$AddressList comment=jetbrains.com address=52.222.191.46 }
+:if ([:len [find where list=$AddressList and address=52.222.191.54]] = 0) do={ add list=$AddressList comment=jetbrains.com address=52.222.191.54 }
+:if ([:len [find where list=$AddressList and address=52.222.191.62]] = 0) do={ add list=$AddressList comment=jetbrains.com address=52.222.191.62 }
+:if ([:len [find where list=$AddressList and address=52.222.191.67]] = 0) do={ add list=$AddressList comment=jetbrains.com address=52.222.191.67 }
+:if ([:len [find where list=$AddressList and address=52.222.191.70]] = 0) do={ add list=$AddressList comment=jetbrains.com address=52.222.191.70 }
+:if ([:len [find where list=$AddressList and address=52.222.191.74]] = 0) do={ add list=$AddressList comment=jetbrains.com address=52.222.191.74 }
+:if ([:len [find where list=$AddressList and address=52.222.191.76]] = 0) do={ add list=$AddressList comment=jetbrains.com address=52.222.191.76 }
+:if ([:len [find where list=$AddressList and address=52.222.191.77]] = 0) do={ add list=$AddressList comment=jetbrains.com address=52.222.191.77 }
+:if ([:len [find where list=$AddressList and address=52.222.191.8]] = 0) do={ add list=$AddressList comment=jetbrains.com address=52.222.191.8 }
+:if ([:len [find where list=$AddressList and address=52.222.191.82]] = 0) do={ add list=$AddressList comment=jetbrains.com address=52.222.191.82 }
+:if ([:len [find where list=$AddressList and address=52.222.191.87]] = 0) do={ add list=$AddressList comment=jetbrains.com address=52.222.191.87 }
+:if ([:len [find where list=$AddressList and address=52.222.191.9]] = 0) do={ add list=$AddressList comment=jetbrains.com address=52.222.191.9 }
+:if ([:len [find where list=$AddressList and address=52.222.191.94]] = 0) do={ add list=$AddressList comment=jetbrains.com address=52.222.191.94 }
+:if ([:len [find where list=$AddressList and address=52.222.191.97]] = 0) do={ add list=$AddressList comment=jetbrains.com address=52.222.191.97 }
 :if ([:len [find where list=$AddressList and address=52.222.191.99]] = 0) do={ add list=$AddressList comment=jetbrains.com address=52.222.191.99 }
 :if ([:len [find where list=$AddressList and address=52.222.201.101]] = 0) do={ add list=$AddressList comment=jetbrains.com address=52.222.201.101 }
 :if ([:len [find where list=$AddressList and address=52.222.201.116]] = 0) do={ add list=$AddressList comment=jetbrains.com address=52.222.201.116 }
@@ -162,21 +180,3 @@
 :if ([:len [find where list=$AddressList and address=52.31.122.97]] = 0) do={ add list=$AddressList comment=jetbrains.com address=52.31.122.97 }
 :if ([:len [find where list=$AddressList and address=52.31.127.88]] = 0) do={ add list=$AddressList comment=jetbrains.com address=52.31.127.88 }
 :if ([:len [find where list=$AddressList and address=52.31.135.200]] = 0) do={ add list=$AddressList comment=jetbrains.com address=52.31.135.200 }
-:if ([:len [find where list=$AddressList and address=52.31.137.11]] = 0) do={ add list=$AddressList comment=jetbrains.com address=52.31.137.11 }
-:if ([:len [find where list=$AddressList and address=52.31.138.161]] = 0) do={ add list=$AddressList comment=jetbrains.com address=52.31.138.161 }
-:if ([:len [find where list=$AddressList and address=52.31.149.23]] = 0) do={ add list=$AddressList comment=jetbrains.com address=52.31.149.23 }
-:if ([:len [find where list=$AddressList and address=52.31.155.17]] = 0) do={ add list=$AddressList comment=jetbrains.com address=52.31.155.17 }
-:if ([:len [find where list=$AddressList and address=52.31.155.53]] = 0) do={ add list=$AddressList comment=jetbrains.com address=52.31.155.53 }
-:if ([:len [find where list=$AddressList and address=52.31.156.219]] = 0) do={ add list=$AddressList comment=jetbrains.com address=52.31.156.219 }
-:if ([:len [find where list=$AddressList and address=52.31.160.156]] = 0) do={ add list=$AddressList comment=jetbrains.com address=52.31.160.156 }
-:if ([:len [find where list=$AddressList and address=52.31.164.99]] = 0) do={ add list=$AddressList comment=jetbrains.com address=52.31.164.99 }
-:if ([:len [find where list=$AddressList and address=52.31.167.150]] = 0) do={ add list=$AddressList comment=jetbrains.com address=52.31.167.150 }
-:if ([:len [find where list=$AddressList and address=52.31.169.251]] = 0) do={ add list=$AddressList comment=jetbrains.com address=52.31.169.251 }
-:if ([:len [find where list=$AddressList and address=52.31.171.126]] = 0) do={ add list=$AddressList comment=jetbrains.com address=52.31.171.126 }
-:if ([:len [find where list=$AddressList and address=52.31.172.139]] = 0) do={ add list=$AddressList comment=jetbrains.com address=52.31.172.139 }
-:if ([:len [find where list=$AddressList and address=52.31.173.73]] = 0) do={ add list=$AddressList comment=jetbrains.com address=52.31.173.73 }
-:if ([:len [find where list=$AddressList and address=52.31.176.45]] = 0) do={ add list=$AddressList comment=jetbrains.com address=52.31.176.45 }
-:if ([:len [find where list=$AddressList and address=52.31.176.70]] = 0) do={ add list=$AddressList comment=jetbrains.com address=52.31.176.70 }
-:if ([:len [find where list=$AddressList and address=52.31.177.28]] = 0) do={ add list=$AddressList comment=jetbrains.com address=52.31.177.28 }
-:if ([:len [find where list=$AddressList and address=52.31.185.138]] = 0) do={ add list=$AddressList comment=jetbrains.com address=52.31.185.138 }
-:if ([:len [find where list=$AddressList and address=52.31.188.108]] = 0) do={ add list=$AddressList comment=jetbrains.com address=52.31.188.108 }

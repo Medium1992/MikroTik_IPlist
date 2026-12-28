@@ -2,6 +2,8 @@
 :global RouteTab
 :global GateWay
 /ip route
+:if ([:len [/ip/route/find dst-address=80.239.150.10 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=80.239.150.10 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=copilot }
+:if ([:len [/ip/route/find dst-address=80.239.150.104 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=80.239.150.104 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=copilot }
 :if ([:len [/ip/route/find dst-address=80.239.150.105 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=80.239.150.105 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=copilot }
 :if ([:len [/ip/route/find dst-address=80.239.150.11 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=80.239.150.11 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=copilot }
 :if ([:len [/ip/route/find dst-address=80.239.150.16 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=80.239.150.16 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=copilot }
@@ -100,5 +102,3 @@
 :if ([:len [/ip/route/find dst-address=88.221.135.33 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=88.221.135.33 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=copilot }
 :if ([:len [/ip/route/find dst-address=88.221.135.34 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=88.221.135.34 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=copilot }
 :if ([:len [/ip/route/find dst-address=88.221.135.35 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=88.221.135.35 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=copilot }
-:if ([:len [/ip/route/find dst-address=88.221.135.40 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=88.221.135.40 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=copilot }
-:if ([:len [/ip/route/find dst-address=88.221.135.41 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=88.221.135.41 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=copilot }

@@ -92,6 +92,7 @@
 :if ([:len [find where list=$AddressList and address=151.186.154.42/32]] = 0) do={ add list=$AddressList comment=ad address=151.186.154.42/32 }
 :if ([:len [find where list=$AddressList and address=153.72.34.192/26]] = 0) do={ add list=$AddressList comment=ad address=153.72.34.192/26 }
 :if ([:len [find where list=$AddressList and address=157.167.111.0/24]] = 0) do={ add list=$AddressList comment=ad address=157.167.111.0/24 }
+:if ([:len [find where list=$AddressList and address=159.234.223.192/26]] = 0) do={ add list=$AddressList comment=ad address=159.234.223.192/26 }
 :if ([:len [find where list=$AddressList and address=162.120.131.50/32]] = 0) do={ add list=$AddressList comment=ad address=162.120.131.50/32 }
 :if ([:len [find where list=$AddressList and address=162.120.161.192/32]] = 0) do={ add list=$AddressList comment=ad address=162.120.161.192/32 }
 :if ([:len [find where list=$AddressList and address=162.120.204.64/32]] = 0) do={ add list=$AddressList comment=ad address=162.120.204.64/32 }
@@ -138,7 +139,6 @@
 :if ([:len [find where list=$AddressList and address=188.241.26.0/23]] = 0) do={ add list=$AddressList comment=ad address=188.241.26.0/23 }
 :if ([:len [find where list=$AddressList and address=193.227.113.0/24]] = 0) do={ add list=$AddressList comment=ad address=193.227.113.0/24 }
 :if ([:len [find where list=$AddressList and address=194.158.64.0/19]] = 0) do={ add list=$AddressList comment=ad address=194.158.64.0/19 }
-:if ([:len [find where list=$AddressList and address=195.123.237.47/32]] = 0) do={ add list=$AddressList comment=ad address=195.123.237.47/32 }
 :if ([:len [find where list=$AddressList and address=2.152.216.0/21]] = 0) do={ add list=$AddressList comment=ad address=2.152.216.0/21 }
 :if ([:len [find where list=$AddressList and address=202.181.129.176/29]] = 0) do={ add list=$AddressList comment=ad address=202.181.129.176/29 }
 :if ([:len [find where list=$AddressList and address=208.127.100.29/32]] = 0) do={ add list=$AddressList comment=ad address=208.127.100.29/32 }

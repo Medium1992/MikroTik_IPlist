@@ -1,5 +1,9 @@
 :global AddressList
 /ip firewall address-list
+:if ([:len [find where list=$AddressList and address=47.19.124.0/23]] = 0) do={ add list=$AddressList comment=AS54004 address=47.19.124.0/23 }
+:if ([:len [find where list=$AddressList and address=47.19.126.0/24]] = 0) do={ add list=$AddressList comment=AS54004 address=47.19.126.0/24 }
+:if ([:len [find where list=$AddressList and address=47.19.128.0/21]] = 0) do={ add list=$AddressList comment=AS54004 address=47.19.128.0/21 }
+:if ([:len [find where list=$AddressList and address=47.19.136.0/22]] = 0) do={ add list=$AddressList comment=AS54004 address=47.19.136.0/22 }
 :if ([:len [find where list=$AddressList and address=47.19.140.0/23]] = 0) do={ add list=$AddressList comment=AS54004 address=47.19.140.0/23 }
 :if ([:len [find where list=$AddressList and address=47.19.142.0/24]] = 0) do={ add list=$AddressList comment=AS54004 address=47.19.142.0/24 }
 :if ([:len [find where list=$AddressList and address=47.19.144.0/22]] = 0) do={ add list=$AddressList comment=AS54004 address=47.19.144.0/22 }
@@ -176,7 +180,3 @@
 :if ([:len [find where list=$AddressList and address=69.74.96.0/19]] = 0) do={ add list=$AddressList comment=AS54004 address=69.74.96.0/19 }
 :if ([:len [find where list=$AddressList and address=74.48.16.0/22]] = 0) do={ add list=$AddressList comment=AS54004 address=74.48.16.0/22 }
 :if ([:len [find where list=$AddressList and address=74.48.28.0/22]] = 0) do={ add list=$AddressList comment=AS54004 address=74.48.28.0/22 }
-:if ([:len [find where list=$AddressList and address=74.48.4.0/22]] = 0) do={ add list=$AddressList comment=AS54004 address=74.48.4.0/22 }
-:if ([:len [find where list=$AddressList and address=74.48.40.0/22]] = 0) do={ add list=$AddressList comment=AS54004 address=74.48.40.0/22 }
-:if ([:len [find where list=$AddressList and address=74.48.52.0/22]] = 0) do={ add list=$AddressList comment=AS54004 address=74.48.52.0/22 }
-:if ([:len [find where list=$AddressList and address=74.48.56.0/22]] = 0) do={ add list=$AddressList comment=AS54004 address=74.48.56.0/22 }

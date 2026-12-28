@@ -1,5 +1,6 @@
 :global AddressList
 /ip firewall address-list
+:if ([:len [find where list=$AddressList and address=52.92.202.186]] = 0) do={ add list=$AddressList comment=notion.so address=52.92.202.186 }
 :if ([:len [find where list=$AddressList and address=52.92.202.194]] = 0) do={ add list=$AddressList comment=notion.so address=52.92.202.194 }
 :if ([:len [find where list=$AddressList and address=52.92.202.2]] = 0) do={ add list=$AddressList comment=notion.so address=52.92.202.2 }
 :if ([:len [find where list=$AddressList and address=52.92.202.202]] = 0) do={ add list=$AddressList comment=notion.so address=52.92.202.202 }
@@ -179,4 +180,3 @@
 :if ([:len [find where list=$AddressList and address=52.92.208.106]] = 0) do={ add list=$AddressList comment=notion.so address=52.92.208.106 }
 :if ([:len [find where list=$AddressList and address=52.92.208.114]] = 0) do={ add list=$AddressList comment=notion.so address=52.92.208.114 }
 :if ([:len [find where list=$AddressList and address=52.92.208.122]] = 0) do={ add list=$AddressList comment=notion.so address=52.92.208.122 }
-:if ([:len [find where list=$AddressList and address=52.92.208.130]] = 0) do={ add list=$AddressList comment=notion.so address=52.92.208.130 }

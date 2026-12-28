@@ -1,5 +1,16 @@
 :global AddressList
 /ip firewall address-list
+:if ([:len [find where list=$AddressList and address=51.241.6.0/24]] = 0) do={ add list=$AddressList comment=AS6079 address=51.241.6.0/24 }
+:if ([:len [find where list=$AddressList and address=51.241.62.0/24]] = 0) do={ add list=$AddressList comment=AS6079 address=51.241.62.0/24 }
+:if ([:len [find where list=$AddressList and address=51.241.73.0/24]] = 0) do={ add list=$AddressList comment=AS6079 address=51.241.73.0/24 }
+:if ([:len [find where list=$AddressList and address=51.241.96.0/24]] = 0) do={ add list=$AddressList comment=AS6079 address=51.241.96.0/24 }
+:if ([:len [find where list=$AddressList and address=62.68.93.0/24]] = 0) do={ add list=$AddressList comment=AS6079 address=62.68.93.0/24 }
+:if ([:len [find where list=$AddressList and address=62.72.183.0/24]] = 0) do={ add list=$AddressList comment=AS6079 address=62.72.183.0/24 }
+:if ([:len [find where list=$AddressList and address=63.141.58.0/24]] = 0) do={ add list=$AddressList comment=AS6079 address=63.141.58.0/24 }
+:if ([:len [find where list=$AddressList and address=63.141.62.0/24]] = 0) do={ add list=$AddressList comment=AS6079 address=63.141.62.0/24 }
+:if ([:len [find where list=$AddressList and address=63.160.188.0/22]] = 0) do={ add list=$AddressList comment=AS6079 address=63.160.188.0/22 }
+:if ([:len [find where list=$AddressList and address=63.160.204.0/22]] = 0) do={ add list=$AddressList comment=AS6079 address=63.160.204.0/22 }
+:if ([:len [find where list=$AddressList and address=63.162.16.0/20]] = 0) do={ add list=$AddressList comment=AS6079 address=63.162.16.0/20 }
 :if ([:len [find where list=$AddressList and address=63.166.32.0/20]] = 0) do={ add list=$AddressList comment=AS6079 address=63.166.32.0/20 }
 :if ([:len [find where list=$AddressList and address=63.247.83.0/24]] = 0) do={ add list=$AddressList comment=AS6079 address=63.247.83.0/24 }
 :if ([:len [find where list=$AddressList and address=64.105.22.0/24]] = 0) do={ add list=$AddressList comment=AS6079 address=64.105.22.0/24 }
@@ -169,14 +180,3 @@
 :if ([:len [find where list=$AddressList and address=68.164.132.0/24]] = 0) do={ add list=$AddressList comment=AS6079 address=68.164.132.0/24 }
 :if ([:len [find where list=$AddressList and address=68.164.135.0/24]] = 0) do={ add list=$AddressList comment=AS6079 address=68.164.135.0/24 }
 :if ([:len [find where list=$AddressList and address=68.164.137.0/24]] = 0) do={ add list=$AddressList comment=AS6079 address=68.164.137.0/24 }
-:if ([:len [find where list=$AddressList and address=68.164.139.0/24]] = 0) do={ add list=$AddressList comment=AS6079 address=68.164.139.0/24 }
-:if ([:len [find where list=$AddressList and address=68.164.141.0/24]] = 0) do={ add list=$AddressList comment=AS6079 address=68.164.141.0/24 }
-:if ([:len [find where list=$AddressList and address=68.164.144.0/20]] = 0) do={ add list=$AddressList comment=AS6079 address=68.164.144.0/20 }
-:if ([:len [find where list=$AddressList and address=68.164.168.0/22]] = 0) do={ add list=$AddressList comment=AS6079 address=68.164.168.0/22 }
-:if ([:len [find where list=$AddressList and address=68.164.192.0/20]] = 0) do={ add list=$AddressList comment=AS6079 address=68.164.192.0/20 }
-:if ([:len [find where list=$AddressList and address=68.164.224.0/20]] = 0) do={ add list=$AddressList comment=AS6079 address=68.164.224.0/20 }
-:if ([:len [find where list=$AddressList and address=68.164.59.0/24]] = 0) do={ add list=$AddressList comment=AS6079 address=68.164.59.0/24 }
-:if ([:len [find where list=$AddressList and address=68.164.61.0/24]] = 0) do={ add list=$AddressList comment=AS6079 address=68.164.61.0/24 }
-:if ([:len [find where list=$AddressList and address=68.164.82.0/24]] = 0) do={ add list=$AddressList comment=AS6079 address=68.164.82.0/24 }
-:if ([:len [find where list=$AddressList and address=68.164.96.0/19]] = 0) do={ add list=$AddressList comment=AS6079 address=68.164.96.0/19 }
-:if ([:len [find where list=$AddressList and address=68.166.0.0/17]] = 0) do={ add list=$AddressList comment=AS6079 address=68.166.0.0/17 }

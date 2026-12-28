@@ -2,6 +2,10 @@
 :global RouteTab
 :global GateWay
 /ip route
+:if ([:len [/ip/route/find dst-address=13.249.231.127 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=13.249.231.127 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=tidal.com }
+:if ([:len [/ip/route/find dst-address=13.249.231.23 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=13.249.231.23 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=tidal.com }
+:if ([:len [/ip/route/find dst-address=13.249.231.25 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=13.249.231.25 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=tidal.com }
+:if ([:len [/ip/route/find dst-address=13.249.231.30 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=13.249.231.30 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=tidal.com }
 :if ([:len [/ip/route/find dst-address=13.249.231.42 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=13.249.231.42 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=tidal.com }
 :if ([:len [/ip/route/find dst-address=13.249.231.45 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=13.249.231.45 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=tidal.com }
 :if ([:len [/ip/route/find dst-address=13.249.231.68 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=13.249.231.68 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=tidal.com }
@@ -98,7 +102,3 @@
 :if ([:len [/ip/route/find dst-address=13.32.28.74 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=13.32.28.74 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=tidal.com }
 :if ([:len [/ip/route/find dst-address=13.32.28.78 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=13.32.28.78 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=tidal.com }
 :if ([:len [/ip/route/find dst-address=13.32.28.8 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=13.32.28.8 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=tidal.com }
-:if ([:len [/ip/route/find dst-address=13.32.28.89 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=13.32.28.89 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=tidal.com }
-:if ([:len [/ip/route/find dst-address=13.32.30.242 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=13.32.30.242 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=tidal.com }
-:if ([:len [/ip/route/find dst-address=13.32.5.252 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=13.32.5.252 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=tidal.com }
-:if ([:len [/ip/route/find dst-address=13.32.99.101 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=13.32.99.101 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=tidal.com }

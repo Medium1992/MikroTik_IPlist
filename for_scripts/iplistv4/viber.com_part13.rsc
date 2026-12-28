@@ -1,5 +1,12 @@
 :global AddressList
 /ip firewall address-list
+:if ([:len [find where list=$AddressList and address=13.225.196.43]] = 0) do={ add list=$AddressList comment=viber.com address=13.225.196.43 }
+:if ([:len [find where list=$AddressList and address=13.225.196.45]] = 0) do={ add list=$AddressList comment=viber.com address=13.225.196.45 }
+:if ([:len [find where list=$AddressList and address=13.225.196.46]] = 0) do={ add list=$AddressList comment=viber.com address=13.225.196.46 }
+:if ([:len [find where list=$AddressList and address=13.225.196.49]] = 0) do={ add list=$AddressList comment=viber.com address=13.225.196.49 }
+:if ([:len [find where list=$AddressList and address=13.225.196.50]] = 0) do={ add list=$AddressList comment=viber.com address=13.225.196.50 }
+:if ([:len [find where list=$AddressList and address=13.225.196.53]] = 0) do={ add list=$AddressList comment=viber.com address=13.225.196.53 }
+:if ([:len [find where list=$AddressList and address=13.225.196.55]] = 0) do={ add list=$AddressList comment=viber.com address=13.225.196.55 }
 :if ([:len [find where list=$AddressList and address=13.225.196.6]] = 0) do={ add list=$AddressList comment=viber.com address=13.225.196.6 }
 :if ([:len [find where list=$AddressList and address=13.225.196.60]] = 0) do={ add list=$AddressList comment=viber.com address=13.225.196.60 }
 :if ([:len [find where list=$AddressList and address=13.225.196.66]] = 0) do={ add list=$AddressList comment=viber.com address=13.225.196.66 }
@@ -79,6 +86,7 @@
 :if ([:len [find where list=$AddressList and address=13.225.245.24]] = 0) do={ add list=$AddressList comment=viber.com address=13.225.245.24 }
 :if ([:len [find where list=$AddressList and address=13.225.245.34]] = 0) do={ add list=$AddressList comment=viber.com address=13.225.245.34 }
 :if ([:len [find where list=$AddressList and address=13.225.245.37]] = 0) do={ add list=$AddressList comment=viber.com address=13.225.245.37 }
+:if ([:len [find where list=$AddressList and address=13.225.245.40]] = 0) do={ add list=$AddressList comment=viber.com address=13.225.245.40 }
 :if ([:len [find where list=$AddressList and address=13.225.245.49]] = 0) do={ add list=$AddressList comment=viber.com address=13.225.245.49 }
 :if ([:len [find where list=$AddressList and address=13.225.245.6]] = 0) do={ add list=$AddressList comment=viber.com address=13.225.245.6 }
 :if ([:len [find where list=$AddressList and address=13.225.245.60]] = 0) do={ add list=$AddressList comment=viber.com address=13.225.245.60 }
@@ -172,11 +180,3 @@
 :if ([:len [find where list=$AddressList and address=13.226.155.60]] = 0) do={ add list=$AddressList comment=viber.com address=13.226.155.60 }
 :if ([:len [find where list=$AddressList and address=13.226.155.61]] = 0) do={ add list=$AddressList comment=viber.com address=13.226.155.61 }
 :if ([:len [find where list=$AddressList and address=13.226.155.62]] = 0) do={ add list=$AddressList comment=viber.com address=13.226.155.62 }
-:if ([:len [find where list=$AddressList and address=13.226.155.63]] = 0) do={ add list=$AddressList comment=viber.com address=13.226.155.63 }
-:if ([:len [find where list=$AddressList and address=13.226.155.7]] = 0) do={ add list=$AddressList comment=viber.com address=13.226.155.7 }
-:if ([:len [find where list=$AddressList and address=13.226.155.73]] = 0) do={ add list=$AddressList comment=viber.com address=13.226.155.73 }
-:if ([:len [find where list=$AddressList and address=13.226.155.74]] = 0) do={ add list=$AddressList comment=viber.com address=13.226.155.74 }
-:if ([:len [find where list=$AddressList and address=13.226.155.76]] = 0) do={ add list=$AddressList comment=viber.com address=13.226.155.76 }
-:if ([:len [find where list=$AddressList and address=13.226.155.79]] = 0) do={ add list=$AddressList comment=viber.com address=13.226.155.79 }
-:if ([:len [find where list=$AddressList and address=13.226.155.84]] = 0) do={ add list=$AddressList comment=viber.com address=13.226.155.84 }
-:if ([:len [find where list=$AddressList and address=13.226.155.85]] = 0) do={ add list=$AddressList comment=viber.com address=13.226.155.85 }

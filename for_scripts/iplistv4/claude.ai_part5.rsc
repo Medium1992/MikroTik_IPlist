@@ -1,5 +1,9 @@
 :global AddressList
 /ip firewall address-list
+:if ([:len [find where list=$AddressList and address=13.249.8.77]] = 0) do={ add list=$AddressList comment=claude.ai address=13.249.8.77 }
+:if ([:len [find where list=$AddressList and address=13.249.8.90]] = 0) do={ add list=$AddressList comment=claude.ai address=13.249.8.90 }
+:if ([:len [find where list=$AddressList and address=13.249.9.102]] = 0) do={ add list=$AddressList comment=claude.ai address=13.249.9.102 }
+:if ([:len [find where list=$AddressList and address=13.249.9.123]] = 0) do={ add list=$AddressList comment=claude.ai address=13.249.9.123 }
 :if ([:len [find where list=$AddressList and address=13.249.9.126]] = 0) do={ add list=$AddressList comment=claude.ai address=13.249.9.126 }
 :if ([:len [find where list=$AddressList and address=13.249.9.99]] = 0) do={ add list=$AddressList comment=claude.ai address=13.249.9.99 }
 :if ([:len [find where list=$AddressList and address=13.249.91.102]] = 0) do={ add list=$AddressList comment=claude.ai address=13.249.91.102 }
@@ -176,7 +180,3 @@
 :if ([:len [find where list=$AddressList and address=143.204.11.72]] = 0) do={ add list=$AddressList comment=claude.ai address=143.204.11.72 }
 :if ([:len [find where list=$AddressList and address=143.204.11.82]] = 0) do={ add list=$AddressList comment=claude.ai address=143.204.11.82 }
 :if ([:len [find where list=$AddressList and address=143.204.130.125]] = 0) do={ add list=$AddressList comment=claude.ai address=143.204.130.125 }
-:if ([:len [find where list=$AddressList and address=143.204.130.40]] = 0) do={ add list=$AddressList comment=claude.ai address=143.204.130.40 }
-:if ([:len [find where list=$AddressList and address=143.204.130.65]] = 0) do={ add list=$AddressList comment=claude.ai address=143.204.130.65 }
-:if ([:len [find where list=$AddressList and address=143.204.130.83]] = 0) do={ add list=$AddressList comment=claude.ai address=143.204.130.83 }
-:if ([:len [find where list=$AddressList and address=143.204.160.117]] = 0) do={ add list=$AddressList comment=claude.ai address=143.204.160.117 }

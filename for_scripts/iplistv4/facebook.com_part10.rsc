@@ -1,5 +1,6 @@
 :global AddressList
 /ip firewall address-list
+:if ([:len [find where list=$AddressList and address=23.207.210.78]] = 0) do={ add list=$AddressList comment=facebook.com address=23.207.210.78 }
 :if ([:len [find where list=$AddressList and address=23.207.210.82]] = 0) do={ add list=$AddressList comment=facebook.com address=23.207.210.82 }
 :if ([:len [find where list=$AddressList and address=23.207.210.83]] = 0) do={ add list=$AddressList comment=facebook.com address=23.207.210.83 }
 :if ([:len [find where list=$AddressList and address=23.207.210.85]] = 0) do={ add list=$AddressList comment=facebook.com address=23.207.210.85 }
@@ -179,4 +180,3 @@
 :if ([:len [find where list=$AddressList and address=23.35.105.195]] = 0) do={ add list=$AddressList comment=facebook.com address=23.35.105.195 }
 :if ([:len [find where list=$AddressList and address=23.35.105.201]] = 0) do={ add list=$AddressList comment=facebook.com address=23.35.105.201 }
 :if ([:len [find where list=$AddressList and address=23.35.105.35]] = 0) do={ add list=$AddressList comment=facebook.com address=23.35.105.35 }
-:if ([:len [find where list=$AddressList and address=23.35.105.58]] = 0) do={ add list=$AddressList comment=facebook.com address=23.35.105.58 }

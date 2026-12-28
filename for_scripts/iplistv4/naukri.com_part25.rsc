@@ -1,5 +1,16 @@
 :global AddressList
 /ip firewall address-list
+:if ([:len [find where list=$AddressList and address=23.44.5.240]] = 0) do={ add list=$AddressList comment=naukri.com address=23.44.5.240 }
+:if ([:len [find where list=$AddressList and address=23.44.65.230]] = 0) do={ add list=$AddressList comment=naukri.com address=23.44.65.230 }
+:if ([:len [find where list=$AddressList and address=23.45.136.7]] = 0) do={ add list=$AddressList comment=naukri.com address=23.45.136.7 }
+:if ([:len [find where list=$AddressList and address=23.45.137.65]] = 0) do={ add list=$AddressList comment=naukri.com address=23.45.137.65 }
+:if ([:len [find where list=$AddressList and address=23.45.180.225]] = 0) do={ add list=$AddressList comment=naukri.com address=23.45.180.225 }
+:if ([:len [find where list=$AddressList and address=23.45.180.227]] = 0) do={ add list=$AddressList comment=naukri.com address=23.45.180.227 }
+:if ([:len [find where list=$AddressList and address=23.45.181.177]] = 0) do={ add list=$AddressList comment=naukri.com address=23.45.181.177 }
+:if ([:len [find where list=$AddressList and address=23.45.181.200]] = 0) do={ add list=$AddressList comment=naukri.com address=23.45.181.200 }
+:if ([:len [find where list=$AddressList and address=23.45.181.216]] = 0) do={ add list=$AddressList comment=naukri.com address=23.45.181.216 }
+:if ([:len [find where list=$AddressList and address=23.45.182.108]] = 0) do={ add list=$AddressList comment=naukri.com address=23.45.182.108 }
+:if ([:len [find where list=$AddressList and address=23.45.182.73]] = 0) do={ add list=$AddressList comment=naukri.com address=23.45.182.73 }
 :if ([:len [find where list=$AddressList and address=23.45.182.86]] = 0) do={ add list=$AddressList comment=naukri.com address=23.45.182.86 }
 :if ([:len [find where list=$AddressList and address=23.45.207.168]] = 0) do={ add list=$AddressList comment=naukri.com address=23.45.207.168 }
 :if ([:len [find where list=$AddressList and address=23.45.207.176]] = 0) do={ add list=$AddressList comment=naukri.com address=23.45.207.176 }
@@ -169,14 +180,3 @@
 :if ([:len [find where list=$AddressList and address=23.54.156.5]] = 0) do={ add list=$AddressList comment=naukri.com address=23.54.156.5 }
 :if ([:len [find where list=$AddressList and address=23.54.161.97]] = 0) do={ add list=$AddressList comment=naukri.com address=23.54.161.97 }
 :if ([:len [find where list=$AddressList and address=23.54.161.98]] = 0) do={ add list=$AddressList comment=naukri.com address=23.54.161.98 }
-:if ([:len [find where list=$AddressList and address=23.54.194.76]] = 0) do={ add list=$AddressList comment=naukri.com address=23.54.194.76 }
-:if ([:len [find where list=$AddressList and address=23.54.198.140]] = 0) do={ add list=$AddressList comment=naukri.com address=23.54.198.140 }
-:if ([:len [find where list=$AddressList and address=23.54.41.118]] = 0) do={ add list=$AddressList comment=naukri.com address=23.54.41.118 }
-:if ([:len [find where list=$AddressList and address=23.55.110.181]] = 0) do={ add list=$AddressList comment=naukri.com address=23.55.110.181 }
-:if ([:len [find where list=$AddressList and address=23.55.110.183]] = 0) do={ add list=$AddressList comment=naukri.com address=23.55.110.183 }
-:if ([:len [find where list=$AddressList and address=23.55.110.192]] = 0) do={ add list=$AddressList comment=naukri.com address=23.55.110.192 }
-:if ([:len [find where list=$AddressList and address=23.55.110.195]] = 0) do={ add list=$AddressList comment=naukri.com address=23.55.110.195 }
-:if ([:len [find where list=$AddressList and address=23.55.110.211]] = 0) do={ add list=$AddressList comment=naukri.com address=23.55.110.211 }
-:if ([:len [find where list=$AddressList and address=23.55.151.22]] = 0) do={ add list=$AddressList comment=naukri.com address=23.55.151.22 }
-:if ([:len [find where list=$AddressList and address=23.55.161.162]] = 0) do={ add list=$AddressList comment=naukri.com address=23.55.161.162 }
-:if ([:len [find where list=$AddressList and address=23.55.161.170]] = 0) do={ add list=$AddressList comment=naukri.com address=23.55.161.170 }

@@ -1,5 +1,9 @@
 :global AddressList
 /ip firewall address-list
+:if ([:len [find where list=$AddressList and address=190.105.208.0/20]] = 0) do={ add list=$AddressList comment=ar address=190.105.208.0/20 }
+:if ([:len [find where list=$AddressList and address=190.105.224.0/22]] = 0) do={ add list=$AddressList comment=ar address=190.105.224.0/22 }
+:if ([:len [find where list=$AddressList and address=190.105.228.0/24]] = 0) do={ add list=$AddressList comment=ar address=190.105.228.0/24 }
+:if ([:len [find where list=$AddressList and address=190.105.230.0/23]] = 0) do={ add list=$AddressList comment=ar address=190.105.230.0/23 }
 :if ([:len [find where list=$AddressList and address=190.105.232.0/22]] = 0) do={ add list=$AddressList comment=ar address=190.105.232.0/22 }
 :if ([:len [find where list=$AddressList and address=190.105.236.0/23]] = 0) do={ add list=$AddressList comment=ar address=190.105.236.0/23 }
 :if ([:len [find where list=$AddressList and address=190.105.238.0/24]] = 0) do={ add list=$AddressList comment=ar address=190.105.238.0/24 }
@@ -176,7 +180,3 @@
 :if ([:len [find where list=$AddressList and address=190.220.100.0/23]] = 0) do={ add list=$AddressList comment=ar address=190.220.100.0/23 }
 :if ([:len [find where list=$AddressList and address=190.220.103.0/24]] = 0) do={ add list=$AddressList comment=ar address=190.220.103.0/24 }
 :if ([:len [find where list=$AddressList and address=190.220.104.0/21]] = 0) do={ add list=$AddressList comment=ar address=190.220.104.0/21 }
-:if ([:len [find where list=$AddressList and address=190.220.112.0/21]] = 0) do={ add list=$AddressList comment=ar address=190.220.112.0/21 }
-:if ([:len [find where list=$AddressList and address=190.220.120.0/23]] = 0) do={ add list=$AddressList comment=ar address=190.220.120.0/23 }
-:if ([:len [find where list=$AddressList and address=190.220.122.0/24]] = 0) do={ add list=$AddressList comment=ar address=190.220.122.0/24 }
-:if ([:len [find where list=$AddressList and address=190.220.124.0/22]] = 0) do={ add list=$AddressList comment=ar address=190.220.124.0/22 }

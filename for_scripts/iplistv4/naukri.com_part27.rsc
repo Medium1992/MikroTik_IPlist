@@ -1,5 +1,19 @@
 :global AddressList
 /ip firewall address-list
+:if ([:len [find where list=$AddressList and address=23.72.33.82]] = 0) do={ add list=$AddressList comment=naukri.com address=23.72.33.82 }
+:if ([:len [find where list=$AddressList and address=23.72.36.105]] = 0) do={ add list=$AddressList comment=naukri.com address=23.72.36.105 }
+:if ([:len [find where list=$AddressList and address=23.72.36.106]] = 0) do={ add list=$AddressList comment=naukri.com address=23.72.36.106 }
+:if ([:len [find where list=$AddressList and address=23.72.36.107]] = 0) do={ add list=$AddressList comment=naukri.com address=23.72.36.107 }
+:if ([:len [find where list=$AddressList and address=23.72.36.112]] = 0) do={ add list=$AddressList comment=naukri.com address=23.72.36.112 }
+:if ([:len [find where list=$AddressList and address=23.72.36.114]] = 0) do={ add list=$AddressList comment=naukri.com address=23.72.36.114 }
+:if ([:len [find where list=$AddressList and address=23.72.36.121]] = 0) do={ add list=$AddressList comment=naukri.com address=23.72.36.121 }
+:if ([:len [find where list=$AddressList and address=23.72.36.122]] = 0) do={ add list=$AddressList comment=naukri.com address=23.72.36.122 }
+:if ([:len [find where list=$AddressList and address=23.72.36.128]] = 0) do={ add list=$AddressList comment=naukri.com address=23.72.36.128 }
+:if ([:len [find where list=$AddressList and address=23.72.36.129]] = 0) do={ add list=$AddressList comment=naukri.com address=23.72.36.129 }
+:if ([:len [find where list=$AddressList and address=23.72.36.131]] = 0) do={ add list=$AddressList comment=naukri.com address=23.72.36.131 }
+:if ([:len [find where list=$AddressList and address=23.72.36.136]] = 0) do={ add list=$AddressList comment=naukri.com address=23.72.36.136 }
+:if ([:len [find where list=$AddressList and address=23.72.36.137]] = 0) do={ add list=$AddressList comment=naukri.com address=23.72.36.137 }
+:if ([:len [find where list=$AddressList and address=23.72.36.138]] = 0) do={ add list=$AddressList comment=naukri.com address=23.72.36.138 }
 :if ([:len [find where list=$AddressList and address=23.72.36.139]] = 0) do={ add list=$AddressList comment=naukri.com address=23.72.36.139 }
 :if ([:len [find where list=$AddressList and address=23.72.36.146]] = 0) do={ add list=$AddressList comment=naukri.com address=23.72.36.146 }
 :if ([:len [find where list=$AddressList and address=23.72.36.152]] = 0) do={ add list=$AddressList comment=naukri.com address=23.72.36.152 }
@@ -18,6 +32,7 @@
 :if ([:len [find where list=$AddressList and address=23.72.36.184]] = 0) do={ add list=$AddressList comment=naukri.com address=23.72.36.184 }
 :if ([:len [find where list=$AddressList and address=23.72.36.185]] = 0) do={ add list=$AddressList comment=naukri.com address=23.72.36.185 }
 :if ([:len [find where list=$AddressList and address=23.72.36.186]] = 0) do={ add list=$AddressList comment=naukri.com address=23.72.36.186 }
+:if ([:len [find where list=$AddressList and address=23.72.36.187]] = 0) do={ add list=$AddressList comment=naukri.com address=23.72.36.187 }
 :if ([:len [find where list=$AddressList and address=23.72.36.192]] = 0) do={ add list=$AddressList comment=naukri.com address=23.72.36.192 }
 :if ([:len [find where list=$AddressList and address=23.72.36.193]] = 0) do={ add list=$AddressList comment=naukri.com address=23.72.36.193 }
 :if ([:len [find where list=$AddressList and address=23.72.36.194]] = 0) do={ add list=$AddressList comment=naukri.com address=23.72.36.194 }
@@ -165,18 +180,3 @@
 :if ([:len [find where list=$AddressList and address=3.1.17.221]] = 0) do={ add list=$AddressList comment=naukri.com address=3.1.17.221 }
 :if ([:len [find where list=$AddressList and address=3.1.192.234]] = 0) do={ add list=$AddressList comment=naukri.com address=3.1.192.234 }
 :if ([:len [find where list=$AddressList and address=3.1.198.66]] = 0) do={ add list=$AddressList comment=naukri.com address=3.1.198.66 }
-:if ([:len [find where list=$AddressList and address=3.1.214.121]] = 0) do={ add list=$AddressList comment=naukri.com address=3.1.214.121 }
-:if ([:len [find where list=$AddressList and address=3.1.216.109]] = 0) do={ add list=$AddressList comment=naukri.com address=3.1.216.109 }
-:if ([:len [find where list=$AddressList and address=3.1.232.146]] = 0) do={ add list=$AddressList comment=naukri.com address=3.1.232.146 }
-:if ([:len [find where list=$AddressList and address=3.1.233.244]] = 0) do={ add list=$AddressList comment=naukri.com address=3.1.233.244 }
-:if ([:len [find where list=$AddressList and address=3.1.239.250]] = 0) do={ add list=$AddressList comment=naukri.com address=3.1.239.250 }
-:if ([:len [find where list=$AddressList and address=3.1.243.62]] = 0) do={ add list=$AddressList comment=naukri.com address=3.1.243.62 }
-:if ([:len [find where list=$AddressList and address=3.1.245.116]] = 0) do={ add list=$AddressList comment=naukri.com address=3.1.245.116 }
-:if ([:len [find where list=$AddressList and address=3.1.254.230]] = 0) do={ add list=$AddressList comment=naukri.com address=3.1.254.230 }
-:if ([:len [find where list=$AddressList and address=3.1.29.66]] = 0) do={ add list=$AddressList comment=naukri.com address=3.1.29.66 }
-:if ([:len [find where list=$AddressList and address=3.1.31.73]] = 0) do={ add list=$AddressList comment=naukri.com address=3.1.31.73 }
-:if ([:len [find where list=$AddressList and address=3.1.37.111]] = 0) do={ add list=$AddressList comment=naukri.com address=3.1.37.111 }
-:if ([:len [find where list=$AddressList and address=3.1.38.206]] = 0) do={ add list=$AddressList comment=naukri.com address=3.1.38.206 }
-:if ([:len [find where list=$AddressList and address=3.1.39.15]] = 0) do={ add list=$AddressList comment=naukri.com address=3.1.39.15 }
-:if ([:len [find where list=$AddressList and address=3.1.40.205]] = 0) do={ add list=$AddressList comment=naukri.com address=3.1.40.205 }
-:if ([:len [find where list=$AddressList and address=3.1.47.228]] = 0) do={ add list=$AddressList comment=naukri.com address=3.1.47.228 }

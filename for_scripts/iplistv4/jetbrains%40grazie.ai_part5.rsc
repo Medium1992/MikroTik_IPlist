@@ -1,5 +1,9 @@
 :global AddressList
 /ip firewall address-list
+:if ([:len [find where list=$AddressList and address=3.160.132.101]] = 0) do={ add list=$AddressList comment=jetbrains%40grazie.ai address=3.160.132.101 }
+:if ([:len [find where list=$AddressList and address=3.160.132.11]] = 0) do={ add list=$AddressList comment=jetbrains%40grazie.ai address=3.160.132.11 }
+:if ([:len [find where list=$AddressList and address=3.160.132.21]] = 0) do={ add list=$AddressList comment=jetbrains%40grazie.ai address=3.160.132.21 }
+:if ([:len [find where list=$AddressList and address=3.160.132.27]] = 0) do={ add list=$AddressList comment=jetbrains%40grazie.ai address=3.160.132.27 }
 :if ([:len [find where list=$AddressList and address=3.160.132.37]] = 0) do={ add list=$AddressList comment=jetbrains%40grazie.ai address=3.160.132.37 }
 :if ([:len [find where list=$AddressList and address=3.160.132.68]] = 0) do={ add list=$AddressList comment=jetbrains%40grazie.ai address=3.160.132.68 }
 :if ([:len [find where list=$AddressList and address=3.160.132.70]] = 0) do={ add list=$AddressList comment=jetbrains%40grazie.ai address=3.160.132.70 }
@@ -176,7 +180,3 @@
 :if ([:len [find where list=$AddressList and address=3.168.217.40]] = 0) do={ add list=$AddressList comment=jetbrains%40grazie.ai address=3.168.217.40 }
 :if ([:len [find where list=$AddressList and address=3.168.217.59]] = 0) do={ add list=$AddressList comment=jetbrains%40grazie.ai address=3.168.217.59 }
 :if ([:len [find where list=$AddressList and address=3.168.217.80]] = 0) do={ add list=$AddressList comment=jetbrains%40grazie.ai address=3.168.217.80 }
-:if ([:len [find where list=$AddressList and address=3.168.217.82]] = 0) do={ add list=$AddressList comment=jetbrains%40grazie.ai address=3.168.217.82 }
-:if ([:len [find where list=$AddressList and address=3.168.217.99]] = 0) do={ add list=$AddressList comment=jetbrains%40grazie.ai address=3.168.217.99 }
-:if ([:len [find where list=$AddressList and address=3.168.236.119]] = 0) do={ add list=$AddressList comment=jetbrains%40grazie.ai address=3.168.236.119 }
-:if ([:len [find where list=$AddressList and address=3.168.236.48]] = 0) do={ add list=$AddressList comment=jetbrains%40grazie.ai address=3.168.236.48 }

@@ -1,5 +1,9 @@
 :global AddressList
 /ip firewall address-list
+:if ([:len [find where list=$AddressList and address=23.215.172.22]] = 0) do={ add list=$AddressList comment=bbc.com address=23.215.172.22 }
+:if ([:len [find where list=$AddressList and address=23.215.20.251]] = 0) do={ add list=$AddressList comment=bbc.com address=23.215.20.251 }
+:if ([:len [find where list=$AddressList and address=23.215.56.171]] = 0) do={ add list=$AddressList comment=bbc.com address=23.215.56.171 }
+:if ([:len [find where list=$AddressList and address=23.216.251.202]] = 0) do={ add list=$AddressList comment=bbc.com address=23.216.251.202 }
 :if ([:len [find where list=$AddressList and address=23.216.68.25]] = 0) do={ add list=$AddressList comment=bbc.com address=23.216.68.25 }
 :if ([:len [find where list=$AddressList and address=23.217.12.171]] = 0) do={ add list=$AddressList comment=bbc.com address=23.217.12.171 }
 :if ([:len [find where list=$AddressList and address=23.217.130.31]] = 0) do={ add list=$AddressList comment=bbc.com address=23.217.130.31 }
@@ -176,7 +180,3 @@
 :if ([:len [find where list=$AddressList and address=23.55.96.122]] = 0) do={ add list=$AddressList comment=bbc.com address=23.55.96.122 }
 :if ([:len [find where list=$AddressList and address=23.55.96.60]] = 0) do={ add list=$AddressList comment=bbc.com address=23.55.96.60 }
 :if ([:len [find where list=$AddressList and address=23.56.162.175]] = 0) do={ add list=$AddressList comment=bbc.com address=23.56.162.175 }
-:if ([:len [find where list=$AddressList and address=23.56.176.163]] = 0) do={ add list=$AddressList comment=bbc.com address=23.56.176.163 }
-:if ([:len [find where list=$AddressList and address=23.56.205.246]] = 0) do={ add list=$AddressList comment=bbc.com address=23.56.205.246 }
-:if ([:len [find where list=$AddressList and address=23.56.24.175]] = 0) do={ add list=$AddressList comment=bbc.com address=23.56.24.175 }
-:if ([:len [find where list=$AddressList and address=23.56.252.188]] = 0) do={ add list=$AddressList comment=bbc.com address=23.56.252.188 }

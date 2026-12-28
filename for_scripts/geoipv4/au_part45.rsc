@@ -1,5 +1,9 @@
 :global AddressList
 /ip firewall address-list
+:if ([:len [find where list=$AddressList and address=203.19.78.0/23]] = 0) do={ add list=$AddressList comment=au address=203.19.78.0/23 }
+:if ([:len [find where list=$AddressList and address=203.19.80.0/20]] = 0) do={ add list=$AddressList comment=au address=203.19.80.0/20 }
+:if ([:len [find where list=$AddressList and address=203.19.96.0/22]] = 0) do={ add list=$AddressList comment=au address=203.19.96.0/22 }
+:if ([:len [find where list=$AddressList and address=203.190.192.0/20]] = 0) do={ add list=$AddressList comment=au address=203.190.192.0/20 }
 :if ([:len [find where list=$AddressList and address=203.190.222.0/24]] = 0) do={ add list=$AddressList comment=au address=203.190.222.0/24 }
 :if ([:len [find where list=$AddressList and address=203.190.232.0/22]] = 0) do={ add list=$AddressList comment=au address=203.190.232.0/22 }
 :if ([:len [find where list=$AddressList and address=203.190.24.0/23]] = 0) do={ add list=$AddressList comment=au address=203.190.24.0/23 }
@@ -176,7 +180,3 @@
 :if ([:len [find where list=$AddressList and address=203.217.141.0/24]] = 0) do={ add list=$AddressList comment=au address=203.217.141.0/24 }
 :if ([:len [find where list=$AddressList and address=203.217.150.0/23]] = 0) do={ add list=$AddressList comment=au address=203.217.150.0/23 }
 :if ([:len [find where list=$AddressList and address=203.217.160.0/22]] = 0) do={ add list=$AddressList comment=au address=203.217.160.0/22 }
-:if ([:len [find where list=$AddressList and address=203.217.64.0/19]] = 0) do={ add list=$AddressList comment=au address=203.217.64.0/19 }
-:if ([:len [find where list=$AddressList and address=203.219.0.0/16]] = 0) do={ add list=$AddressList comment=au address=203.219.0.0/16 }
-:if ([:len [find where list=$AddressList and address=203.22.0.0/20]] = 0) do={ add list=$AddressList comment=au address=203.22.0.0/20 }
-:if ([:len [find where list=$AddressList and address=203.22.100.0/22]] = 0) do={ add list=$AddressList comment=au address=203.22.100.0/22 }

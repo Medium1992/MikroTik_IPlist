@@ -2,6 +2,11 @@
 :global RouteTab
 :global GateWay
 /ip route
+:if ([:len [/ip/route/find dst-address=3.93.130.125 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=3.93.130.125 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=whoop.com }
+:if ([:len [/ip/route/find dst-address=3.93.97.115 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=3.93.97.115 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=whoop.com }
+:if ([:len [/ip/route/find dst-address=3.94.227.52 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=3.94.227.52 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=whoop.com }
+:if ([:len [/ip/route/find dst-address=3.95.73.145 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=3.95.73.145 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=whoop.com }
+:if ([:len [/ip/route/find dst-address=3.95.96.96 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=3.95.96.96 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=whoop.com }
 :if ([:len [/ip/route/find dst-address=32.194.193.3 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=32.194.193.3 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=whoop.com }
 :if ([:len [/ip/route/find dst-address=32.194.202.17 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=32.194.202.17 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=whoop.com }
 :if ([:len [/ip/route/find dst-address=34.150.228.201 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=34.150.228.201 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=whoop.com }
@@ -97,8 +102,3 @@
 :if ([:len [/ip/route/find dst-address=34.225.152.188 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=34.225.152.188 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=whoop.com }
 :if ([:len [/ip/route/find dst-address=34.225.229.229 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=34.225.229.229 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=whoop.com }
 :if ([:len [/ip/route/find dst-address=34.225.230.29 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=34.225.230.29 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=whoop.com }
-:if ([:len [/ip/route/find dst-address=34.225.40.37 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=34.225.40.37 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=whoop.com }
-:if ([:len [/ip/route/find dst-address=34.225.91.89 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=34.225.91.89 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=whoop.com }
-:if ([:len [/ip/route/find dst-address=34.226.157.223 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=34.226.157.223 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=whoop.com }
-:if ([:len [/ip/route/find dst-address=34.226.157.249 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=34.226.157.249 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=whoop.com }
-:if ([:len [/ip/route/find dst-address=34.226.76.244 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=34.226.76.244 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=whoop.com }

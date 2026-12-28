@@ -1,13 +1,5 @@
 :global AddressList
 /ip firewall address-list
-:if ([:len [find where list=$AddressList and address=160.137.30.0/24]] = 0) do={ add list=$AddressList comment=AS721 address=160.137.30.0/24 }
-:if ([:len [find where list=$AddressList and address=160.137.33.0/24]] = 0) do={ add list=$AddressList comment=AS721 address=160.137.33.0/24 }
-:if ([:len [find where list=$AddressList and address=160.137.34.0/23]] = 0) do={ add list=$AddressList comment=AS721 address=160.137.34.0/23 }
-:if ([:len [find where list=$AddressList and address=160.137.36.0/22]] = 0) do={ add list=$AddressList comment=AS721 address=160.137.36.0/22 }
-:if ([:len [find where list=$AddressList and address=160.137.4.0/23]] = 0) do={ add list=$AddressList comment=AS721 address=160.137.4.0/23 }
-:if ([:len [find where list=$AddressList and address=160.137.40.0/21]] = 0) do={ add list=$AddressList comment=AS721 address=160.137.40.0/21 }
-:if ([:len [find where list=$AddressList and address=160.137.48.0/20]] = 0) do={ add list=$AddressList comment=AS721 address=160.137.48.0/20 }
-:if ([:len [find where list=$AddressList and address=160.137.64.0/19]] = 0) do={ add list=$AddressList comment=AS721 address=160.137.64.0/19 }
 :if ([:len [find where list=$AddressList and address=160.137.97.0/24]] = 0) do={ add list=$AddressList comment=AS721 address=160.137.97.0/24 }
 :if ([:len [find where list=$AddressList and address=160.137.98.0/23]] = 0) do={ add list=$AddressList comment=AS721 address=160.137.98.0/23 }
 :if ([:len [find where list=$AddressList and address=160.139.0.0/16]] = 0) do={ add list=$AddressList comment=AS721 address=160.139.0.0/16 }
@@ -180,3 +172,11 @@
 :if ([:len [find where list=$AddressList and address=192.138.80.0/23]] = 0) do={ add list=$AddressList comment=AS721 address=192.138.80.0/23 }
 :if ([:len [find where list=$AddressList and address=192.138.82.0/24]] = 0) do={ add list=$AddressList comment=AS721 address=192.138.82.0/24 }
 :if ([:len [find where list=$AddressList and address=192.153.132.0/23]] = 0) do={ add list=$AddressList comment=AS721 address=192.153.132.0/23 }
+:if ([:len [find where list=$AddressList and address=192.153.135.0/24]] = 0) do={ add list=$AddressList comment=AS721 address=192.153.135.0/24 }
+:if ([:len [find where list=$AddressList and address=192.153.136.0/23]] = 0) do={ add list=$AddressList comment=AS721 address=192.153.136.0/23 }
+:if ([:len [find where list=$AddressList and address=192.153.143.0/24]] = 0) do={ add list=$AddressList comment=AS721 address=192.153.143.0/24 }
+:if ([:len [find where list=$AddressList and address=192.153.144.0/23]] = 0) do={ add list=$AddressList comment=AS721 address=192.153.144.0/23 }
+:if ([:len [find where list=$AddressList and address=192.153.146.0/24]] = 0) do={ add list=$AddressList comment=AS721 address=192.153.146.0/24 }
+:if ([:len [find where list=$AddressList and address=192.153.148.0/23]] = 0) do={ add list=$AddressList comment=AS721 address=192.153.148.0/23 }
+:if ([:len [find where list=$AddressList and address=192.153.151.0/24]] = 0) do={ add list=$AddressList comment=AS721 address=192.153.151.0/24 }
+:if ([:len [find where list=$AddressList and address=192.153.244.0/24]] = 0) do={ add list=$AddressList comment=AS721 address=192.153.244.0/24 }

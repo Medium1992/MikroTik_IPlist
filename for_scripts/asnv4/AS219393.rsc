@@ -17,7 +17,6 @@
 :if ([:len [find where list=$AddressList and address=82.153.183.0/24]] = 0) do={ add list=$AddressList comment=AS219393 address=82.153.183.0/24 }
 :if ([:len [find where list=$AddressList and address=83.245.41.0/24]] = 0) do={ add list=$AddressList comment=AS219393 address=83.245.41.0/24 }
 :if ([:len [find where list=$AddressList and address=83.245.43.0/24]] = 0) do={ add list=$AddressList comment=AS219393 address=83.245.43.0/24 }
-:if ([:len [find where list=$AddressList and address=83.245.46.0/24]] = 0) do={ add list=$AddressList comment=AS219393 address=83.245.46.0/24 }
 :if ([:len [find where list=$AddressList and address=87.82.194.0/24]] = 0) do={ add list=$AddressList comment=AS219393 address=87.82.194.0/24 }
 :if ([:len [find where list=$AddressList and address=87.83.15.0/24]] = 0) do={ add list=$AddressList comment=AS219393 address=87.83.15.0/24 }
 :if ([:len [find where list=$AddressList and address=87.83.20.0/24]] = 0) do={ add list=$AddressList comment=AS219393 address=87.83.20.0/24 }
@@ -27,7 +26,6 @@
 :if ([:len [find where list=$AddressList and address=87.84.153.0/24]] = 0) do={ add list=$AddressList comment=AS219393 address=87.84.153.0/24 }
 :if ([:len [find where list=$AddressList and address=87.84.210.0/24]] = 0) do={ add list=$AddressList comment=AS219393 address=87.84.210.0/24 }
 :if ([:len [find where list=$AddressList and address=87.84.212.0/24]] = 0) do={ add list=$AddressList comment=AS219393 address=87.84.212.0/24 }
-:if ([:len [find where list=$AddressList and address=87.84.56.0/24]] = 0) do={ add list=$AddressList comment=AS219393 address=87.84.56.0/24 }
 :if ([:len [find where list=$AddressList and address=87.84.58.0/24]] = 0) do={ add list=$AddressList comment=AS219393 address=87.84.58.0/24 }
 :if ([:len [find where list=$AddressList and address=87.84.61.0/24]] = 0) do={ add list=$AddressList comment=AS219393 address=87.84.61.0/24 }
 :if ([:len [find where list=$AddressList and address=87.84.63.0/24]] = 0) do={ add list=$AddressList comment=AS219393 address=87.84.63.0/24 }

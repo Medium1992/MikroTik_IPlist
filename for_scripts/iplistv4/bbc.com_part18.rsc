@@ -1,5 +1,19 @@
 :global AddressList
 /ip firewall address-list
+:if ([:len [find where list=$AddressList and address=52.214.213.77]] = 0) do={ add list=$AddressList comment=bbc.com address=52.214.213.77 }
+:if ([:len [find where list=$AddressList and address=52.214.216.120]] = 0) do={ add list=$AddressList comment=bbc.com address=52.214.216.120 }
+:if ([:len [find where list=$AddressList and address=52.214.229.83]] = 0) do={ add list=$AddressList comment=bbc.com address=52.214.229.83 }
+:if ([:len [find where list=$AddressList and address=52.214.232.40]] = 0) do={ add list=$AddressList comment=bbc.com address=52.214.232.40 }
+:if ([:len [find where list=$AddressList and address=52.214.235.193]] = 0) do={ add list=$AddressList comment=bbc.com address=52.214.235.193 }
+:if ([:len [find where list=$AddressList and address=52.214.243.164]] = 0) do={ add list=$AddressList comment=bbc.com address=52.214.243.164 }
+:if ([:len [find where list=$AddressList and address=52.214.27.86]] = 0) do={ add list=$AddressList comment=bbc.com address=52.214.27.86 }
+:if ([:len [find where list=$AddressList and address=52.214.36.195]] = 0) do={ add list=$AddressList comment=bbc.com address=52.214.36.195 }
+:if ([:len [find where list=$AddressList and address=52.214.37.235]] = 0) do={ add list=$AddressList comment=bbc.com address=52.214.37.235 }
+:if ([:len [find where list=$AddressList and address=52.214.38.63]] = 0) do={ add list=$AddressList comment=bbc.com address=52.214.38.63 }
+:if ([:len [find where list=$AddressList and address=52.214.42.217]] = 0) do={ add list=$AddressList comment=bbc.com address=52.214.42.217 }
+:if ([:len [find where list=$AddressList and address=52.214.5.227]] = 0) do={ add list=$AddressList comment=bbc.com address=52.214.5.227 }
+:if ([:len [find where list=$AddressList and address=52.214.55.254]] = 0) do={ add list=$AddressList comment=bbc.com address=52.214.55.254 }
+:if ([:len [find where list=$AddressList and address=52.214.72.57]] = 0) do={ add list=$AddressList comment=bbc.com address=52.214.72.57 }
 :if ([:len [find where list=$AddressList and address=52.214.8.136]] = 0) do={ add list=$AddressList comment=bbc.com address=52.214.8.136 }
 :if ([:len [find where list=$AddressList and address=52.214.8.174]] = 0) do={ add list=$AddressList comment=bbc.com address=52.214.8.174 }
 :if ([:len [find where list=$AddressList and address=52.214.92.133]] = 0) do={ add list=$AddressList comment=bbc.com address=52.214.92.133 }
@@ -166,17 +180,3 @@
 :if ([:len [find where list=$AddressList and address=52.48.205.219]] = 0) do={ add list=$AddressList comment=bbc.com address=52.48.205.219 }
 :if ([:len [find where list=$AddressList and address=52.48.21.111]] = 0) do={ add list=$AddressList comment=bbc.com address=52.48.21.111 }
 :if ([:len [find where list=$AddressList and address=52.48.21.119]] = 0) do={ add list=$AddressList comment=bbc.com address=52.48.21.119 }
-:if ([:len [find where list=$AddressList and address=52.48.211.49]] = 0) do={ add list=$AddressList comment=bbc.com address=52.48.211.49 }
-:if ([:len [find where list=$AddressList and address=52.48.217.130]] = 0) do={ add list=$AddressList comment=bbc.com address=52.48.217.130 }
-:if ([:len [find where list=$AddressList and address=52.48.220.178]] = 0) do={ add list=$AddressList comment=bbc.com address=52.48.220.178 }
-:if ([:len [find where list=$AddressList and address=52.48.224.120]] = 0) do={ add list=$AddressList comment=bbc.com address=52.48.224.120 }
-:if ([:len [find where list=$AddressList and address=52.48.230.119]] = 0) do={ add list=$AddressList comment=bbc.com address=52.48.230.119 }
-:if ([:len [find where list=$AddressList and address=52.48.230.178]] = 0) do={ add list=$AddressList comment=bbc.com address=52.48.230.178 }
-:if ([:len [find where list=$AddressList and address=52.48.234.70]] = 0) do={ add list=$AddressList comment=bbc.com address=52.48.234.70 }
-:if ([:len [find where list=$AddressList and address=52.48.243.101]] = 0) do={ add list=$AddressList comment=bbc.com address=52.48.243.101 }
-:if ([:len [find where list=$AddressList and address=52.48.43.10]] = 0) do={ add list=$AddressList comment=bbc.com address=52.48.43.10 }
-:if ([:len [find where list=$AddressList and address=52.48.5.201]] = 0) do={ add list=$AddressList comment=bbc.com address=52.48.5.201 }
-:if ([:len [find where list=$AddressList and address=52.48.5.78]] = 0) do={ add list=$AddressList comment=bbc.com address=52.48.5.78 }
-:if ([:len [find where list=$AddressList and address=52.48.54.25]] = 0) do={ add list=$AddressList comment=bbc.com address=52.48.54.25 }
-:if ([:len [find where list=$AddressList and address=52.48.65.166]] = 0) do={ add list=$AddressList comment=bbc.com address=52.48.65.166 }
-:if ([:len [find where list=$AddressList and address=52.48.67.137]] = 0) do={ add list=$AddressList comment=bbc.com address=52.48.67.137 }

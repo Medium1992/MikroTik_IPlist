@@ -47,6 +47,7 @@
 :if ([:len [find where list=$AddressList and address=35.156.21.189/32]] = 0) do={ add list=$AddressList comment=jetbrains%40grazie.ai address=35.156.21.189/32 }
 :if ([:len [find where list=$AddressList and address=35.158.59.249/32]] = 0) do={ add list=$AddressList comment=jetbrains%40grazie.ai address=35.158.59.249/32 }
 :if ([:len [find where list=$AddressList and address=35.192.0.0/12]] = 0) do={ add list=$AddressList comment=jetbrains%40grazie.ai address=35.192.0.0/12 }
+:if ([:len [find where list=$AddressList and address=40.180.0.0/15]] = 0) do={ add list=$AddressList comment=jetbrains%40grazie.ai address=40.180.0.0/15 }
 :if ([:len [find where list=$AddressList and address=46.137.102.242/32]] = 0) do={ add list=$AddressList comment=jetbrains%40grazie.ai address=46.137.102.242/32 }
 :if ([:len [find where list=$AddressList and address=46.137.128.0/18]] = 0) do={ add list=$AddressList comment=jetbrains%40grazie.ai address=46.137.128.0/18 }
 :if ([:len [find where list=$AddressList and address=46.51.128.0/18]] = 0) do={ add list=$AddressList comment=jetbrains%40grazie.ai address=46.51.128.0/18 }

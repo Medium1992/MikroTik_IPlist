@@ -11,6 +11,7 @@
 :if ([:len [find where list=$AddressList and address=104.238.204.0/22]] = 0) do={ add list=$AddressList comment=AS23470 address=104.238.204.0/22 }
 :if ([:len [find where list=$AddressList and address=104.238.220.0/22]] = 0) do={ add list=$AddressList comment=AS23470 address=104.238.220.0/22 }
 :if ([:len [find where list=$AddressList and address=104.243.32.0/20]] = 0) do={ add list=$AddressList comment=AS23470 address=104.243.32.0/20 }
+:if ([:len [find where list=$AddressList and address=109.65.199.0/24]] = 0) do={ add list=$AddressList comment=AS23470 address=109.65.199.0/24 }
 :if ([:len [find where list=$AddressList and address=128.254.147.0/24]] = 0) do={ add list=$AddressList comment=AS23470 address=128.254.147.0/24 }
 :if ([:len [find where list=$AddressList and address=128.254.207.0/24]] = 0) do={ add list=$AddressList comment=AS23470 address=128.254.207.0/24 }
 :if ([:len [find where list=$AddressList and address=138.204.111.0/24]] = 0) do={ add list=$AddressList comment=AS23470 address=138.204.111.0/24 }
@@ -64,6 +65,7 @@
 :if ([:len [find where list=$AddressList and address=65.110.45.0/24]] = 0) do={ add list=$AddressList comment=AS23470 address=65.110.45.0/24 }
 :if ([:len [find where list=$AddressList and address=66.118.244.0/24]] = 0) do={ add list=$AddressList comment=AS23470 address=66.118.244.0/24 }
 :if ([:len [find where list=$AddressList and address=72.244.153.0/24]] = 0) do={ add list=$AddressList comment=AS23470 address=72.244.153.0/24 }
+:if ([:len [find where list=$AddressList and address=77.67.58.0/24]] = 0) do={ add list=$AddressList comment=AS23470 address=77.67.58.0/24 }
 :if ([:len [find where list=$AddressList and address=82.39.109.0/24]] = 0) do={ add list=$AddressList comment=AS23470 address=82.39.109.0/24 }
 :if ([:len [find where list=$AddressList and address=82.41.132.0/24]] = 0) do={ add list=$AddressList comment=AS23470 address=82.41.132.0/24 }
 :if ([:len [find where list=$AddressList and address=84.33.14.0/24]] = 0) do={ add list=$AddressList comment=AS23470 address=84.33.14.0/24 }

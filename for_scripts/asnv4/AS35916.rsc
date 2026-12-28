@@ -28,7 +28,6 @@
 :if ([:len [find where list=$AddressList and address=154.211.94.0/23]] = 0) do={ add list=$AddressList comment=AS35916 address=154.211.94.0/23 }
 :if ([:len [find where list=$AddressList and address=154.212.129.0/24]] = 0) do={ add list=$AddressList comment=AS35916 address=154.212.129.0/24 }
 :if ([:len [find where list=$AddressList and address=154.212.138.0/24]] = 0) do={ add list=$AddressList comment=AS35916 address=154.212.138.0/24 }
-:if ([:len [find where list=$AddressList and address=154.214.195.0/24]] = 0) do={ add list=$AddressList comment=AS35916 address=154.214.195.0/24 }
 :if ([:len [find where list=$AddressList and address=154.214.2.0/23]] = 0) do={ add list=$AddressList comment=AS35916 address=154.214.2.0/23 }
 :if ([:len [find where list=$AddressList and address=154.214.218.0/24]] = 0) do={ add list=$AddressList comment=AS35916 address=154.214.218.0/24 }
 :if ([:len [find where list=$AddressList and address=154.214.220.0/24]] = 0) do={ add list=$AddressList comment=AS35916 address=154.214.220.0/24 }
@@ -129,7 +128,6 @@
 :if ([:len [find where list=$AddressList and address=45.202.44.0/23]] = 0) do={ add list=$AddressList comment=AS35916 address=45.202.44.0/23 }
 :if ([:len [find where list=$AddressList and address=45.202.47.0/24]] = 0) do={ add list=$AddressList comment=AS35916 address=45.202.47.0/24 }
 :if ([:len [find where list=$AddressList and address=45.202.48.0/24]] = 0) do={ add list=$AddressList comment=AS35916 address=45.202.48.0/24 }
-:if ([:len [find where list=$AddressList and address=45.202.53.0/24]] = 0) do={ add list=$AddressList comment=AS35916 address=45.202.53.0/24 }
 :if ([:len [find where list=$AddressList and address=45.202.55.0/24]] = 0) do={ add list=$AddressList comment=AS35916 address=45.202.55.0/24 }
 :if ([:len [find where list=$AddressList and address=45.202.60.0/23]] = 0) do={ add list=$AddressList comment=AS35916 address=45.202.60.0/23 }
 :if ([:len [find where list=$AddressList and address=45.202.62.0/24]] = 0) do={ add list=$AddressList comment=AS35916 address=45.202.62.0/24 }

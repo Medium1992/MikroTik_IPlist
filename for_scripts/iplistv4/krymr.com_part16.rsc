@@ -1,5 +1,9 @@
 :global AddressList
 /ip firewall address-list
+:if ([:len [find where list=$AddressList and address=92.123.238.65]] = 0) do={ add list=$AddressList comment=krymr.com address=92.123.238.65 }
+:if ([:len [find where list=$AddressList and address=92.123.238.73]] = 0) do={ add list=$AddressList comment=krymr.com address=92.123.238.73 }
+:if ([:len [find where list=$AddressList and address=92.123.27.10]] = 0) do={ add list=$AddressList comment=krymr.com address=92.123.27.10 }
+:if ([:len [find where list=$AddressList and address=92.123.27.8]] = 0) do={ add list=$AddressList comment=krymr.com address=92.123.27.8 }
 :if ([:len [find where list=$AddressList and address=93.186.137.151]] = 0) do={ add list=$AddressList comment=krymr.com address=93.186.137.151 }
 :if ([:len [find where list=$AddressList and address=95.100.100.105]] = 0) do={ add list=$AddressList comment=krymr.com address=95.100.100.105 }
 :if ([:len [find where list=$AddressList and address=95.100.100.120]] = 0) do={ add list=$AddressList comment=krymr.com address=95.100.100.120 }
@@ -176,7 +180,3 @@
 :if ([:len [find where list=$AddressList and address=99.84.91.66]] = 0) do={ add list=$AddressList comment=krymr.com address=99.84.91.66 }
 :if ([:len [find where list=$AddressList and address=99.84.91.7]] = 0) do={ add list=$AddressList comment=krymr.com address=99.84.91.7 }
 :if ([:len [find where list=$AddressList and address=99.86.159.49]] = 0) do={ add list=$AddressList comment=krymr.com address=99.86.159.49 }
-:if ([:len [find where list=$AddressList and address=99.86.159.64]] = 0) do={ add list=$AddressList comment=krymr.com address=99.86.159.64 }
-:if ([:len [find where list=$AddressList and address=99.86.159.8]] = 0) do={ add list=$AddressList comment=krymr.com address=99.86.159.8 }
-:if ([:len [find where list=$AddressList and address=99.86.159.97]] = 0) do={ add list=$AddressList comment=krymr.com address=99.86.159.97 }
-:if ([:len [find where list=$AddressList and address=99.86.18.122]] = 0) do={ add list=$AddressList comment=krymr.com address=99.86.18.122 }

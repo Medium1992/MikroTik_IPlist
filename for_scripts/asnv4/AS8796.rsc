@@ -37,6 +37,7 @@
 :if ([:len [find where list=$AddressList and address=192.25.102.0/24]] = 0) do={ add list=$AddressList comment=AS8796 address=192.25.102.0/24 }
 :if ([:len [find where list=$AddressList and address=192.6.120.0/23]] = 0) do={ add list=$AddressList comment=AS8796 address=192.6.120.0/23 }
 :if ([:len [find where list=$AddressList and address=193.227.121.0/24]] = 0) do={ add list=$AddressList comment=AS8796 address=193.227.121.0/24 }
+:if ([:len [find where list=$AddressList and address=195.72.185.0/24]] = 0) do={ add list=$AddressList comment=AS8796 address=195.72.185.0/24 }
 :if ([:len [find where list=$AddressList and address=195.72.186.0/23]] = 0) do={ add list=$AddressList comment=AS8796 address=195.72.186.0/23 }
 :if ([:len [find where list=$AddressList and address=195.72.188.0/22]] = 0) do={ add list=$AddressList comment=AS8796 address=195.72.188.0/22 }
 :if ([:len [find where list=$AddressList and address=206.119.64.0/20]] = 0) do={ add list=$AddressList comment=AS8796 address=206.119.64.0/20 }
@@ -65,7 +66,6 @@
 :if ([:len [find where list=$AddressList and address=38.182.154.0/24]] = 0) do={ add list=$AddressList comment=AS8796 address=38.182.154.0/24 }
 :if ([:len [find where list=$AddressList and address=38.182.164.0/23]] = 0) do={ add list=$AddressList comment=AS8796 address=38.182.164.0/23 }
 :if ([:len [find where list=$AddressList and address=38.182.166.0/24]] = 0) do={ add list=$AddressList comment=AS8796 address=38.182.166.0/24 }
-:if ([:len [find where list=$AddressList and address=38.182.180.0/22]] = 0) do={ add list=$AddressList comment=AS8796 address=38.182.180.0/22 }
 :if ([:len [find where list=$AddressList and address=38.182.184.0/21]] = 0) do={ add list=$AddressList comment=AS8796 address=38.182.184.0/21 }
 :if ([:len [find where list=$AddressList and address=38.49.0.0/19]] = 0) do={ add list=$AddressList comment=AS8796 address=38.49.0.0/19 }
 :if ([:len [find where list=$AddressList and address=38.49.32.0/22]] = 0) do={ add list=$AddressList comment=AS8796 address=38.49.32.0/22 }

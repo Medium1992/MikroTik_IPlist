@@ -34,6 +34,7 @@
 :if ([:len [/ip/route/find dst-address=100.56.97.17 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=100.56.97.17 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=zello.com }
 :if ([:len [/ip/route/find dst-address=100.57.175.130 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=100.57.175.130 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=zello.com }
 :if ([:len [/ip/route/find dst-address=100.58.136.67 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=100.58.136.67 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=zello.com }
+:if ([:len [/ip/route/find dst-address=100.61.57.60 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=100.61.57.60 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=zello.com }
 :if ([:len [/ip/route/find dst-address=100.62.139.40 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=100.62.139.40 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=zello.com }
 :if ([:len [/ip/route/find dst-address=100.62.251.222 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=100.62.251.222 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=zello.com }
 :if ([:len [/ip/route/find dst-address=104.16.164.109 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=104.16.164.109 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=zello.com }
@@ -101,4 +102,3 @@
 :if ([:len [/ip/route/find dst-address=13.225.143.118 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=13.225.143.118 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=zello.com }
 :if ([:len [/ip/route/find dst-address=13.225.143.83 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=13.225.143.83 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=zello.com }
 :if ([:len [/ip/route/find dst-address=13.225.143.95 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=13.225.143.95 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=zello.com }
-:if ([:len [/ip/route/find dst-address=13.225.196.120 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=13.225.196.120 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=zello.com }

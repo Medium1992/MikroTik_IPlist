@@ -1,5 +1,8 @@
 :global AddressList
 /ip firewall address-list
+:if ([:len [find where list=$AddressList and address=38.4.225.0/24]] = 0) do={ add list=$AddressList comment=cl address=38.4.225.0/24 }
+:if ([:len [find where list=$AddressList and address=38.54.20.0/24]] = 0) do={ add list=$AddressList comment=cl address=38.54.20.0/24 }
+:if ([:len [find where list=$AddressList and address=38.54.46.0/23]] = 0) do={ add list=$AddressList comment=cl address=38.54.46.0/23 }
 :if ([:len [find where list=$AddressList and address=38.57.132.0/23]] = 0) do={ add list=$AddressList comment=cl address=38.57.132.0/23 }
 :if ([:len [find where list=$AddressList and address=38.7.192.0/19]] = 0) do={ add list=$AddressList comment=cl address=38.7.192.0/19 }
 :if ([:len [find where list=$AddressList and address=40.102.16.0/24]] = 0) do={ add list=$AddressList comment=cl address=40.102.16.0/24 }
@@ -177,6 +180,3 @@
 :if ([:len [find where list=$AddressList and address=52.101.204.0/22]] = 0) do={ add list=$AddressList comment=cl address=52.101.204.0/22 }
 :if ([:len [find where list=$AddressList and address=52.102.110.64/26]] = 0) do={ add list=$AddressList comment=cl address=52.102.110.64/26 }
 :if ([:len [find where list=$AddressList and address=52.102.150.0/24]] = 0) do={ add list=$AddressList comment=cl address=52.102.150.0/24 }
-:if ([:len [find where list=$AddressList and address=52.102.25.112/29]] = 0) do={ add list=$AddressList comment=cl address=52.102.25.112/29 }
-:if ([:len [find where list=$AddressList and address=52.102.25.136/29]] = 0) do={ add list=$AddressList comment=cl address=52.102.25.136/29 }
-:if ([:len [find where list=$AddressList and address=52.102.29.152/29]] = 0) do={ add list=$AddressList comment=cl address=52.102.29.152/29 }

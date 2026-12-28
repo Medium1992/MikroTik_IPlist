@@ -24,6 +24,7 @@
 :if ([:len [find where list=$AddressList and address=118.200.137.0/24]] = 0) do={ add list=$AddressList comment=AS9506 address=118.200.137.0/24 }
 :if ([:len [find where list=$AddressList and address=118.200.143.0/24]] = 0) do={ add list=$AddressList comment=AS9506 address=118.200.143.0/24 }
 :if ([:len [find where list=$AddressList and address=118.200.148.0/24]] = 0) do={ add list=$AddressList comment=AS9506 address=118.200.148.0/24 }
+:if ([:len [find where list=$AddressList and address=118.200.152.0/24]] = 0) do={ add list=$AddressList comment=AS9506 address=118.200.152.0/24 }
 :if ([:len [find where list=$AddressList and address=118.200.175.0/24]] = 0) do={ add list=$AddressList comment=AS9506 address=118.200.175.0/24 }
 :if ([:len [find where list=$AddressList and address=118.200.179.0/24]] = 0) do={ add list=$AddressList comment=AS9506 address=118.200.179.0/24 }
 :if ([:len [find where list=$AddressList and address=118.200.184.0/24]] = 0) do={ add list=$AddressList comment=AS9506 address=118.200.184.0/24 }
@@ -34,6 +35,7 @@
 :if ([:len [find where list=$AddressList and address=118.201.243.0/24]] = 0) do={ add list=$AddressList comment=AS9506 address=118.201.243.0/24 }
 :if ([:len [find where list=$AddressList and address=118.201.249.0/24]] = 0) do={ add list=$AddressList comment=AS9506 address=118.201.249.0/24 }
 :if ([:len [find where list=$AddressList and address=118.201.250.0/23]] = 0) do={ add list=$AddressList comment=AS9506 address=118.201.250.0/23 }
+:if ([:len [find where list=$AddressList and address=118.201.254.0/24]] = 0) do={ add list=$AddressList comment=AS9506 address=118.201.254.0/24 }
 :if ([:len [find where list=$AddressList and address=119.234.128.0/18]] = 0) do={ add list=$AddressList comment=AS9506 address=119.234.128.0/18 }
 :if ([:len [find where list=$AddressList and address=119.234.192.0/19]] = 0) do={ add list=$AddressList comment=AS9506 address=119.234.192.0/19 }
 :if ([:len [find where list=$AddressList and address=119.74.0.0/18]] = 0) do={ add list=$AddressList comment=AS9506 address=119.74.0.0/18 }

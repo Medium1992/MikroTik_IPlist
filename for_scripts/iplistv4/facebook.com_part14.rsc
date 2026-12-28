@@ -1,5 +1,6 @@
 :global AddressList
 /ip firewall address-list
+:if ([:len [find where list=$AddressList and address=57.144.222.1]] = 0) do={ add list=$AddressList comment=facebook.com address=57.144.222.1 }
 :if ([:len [find where list=$AddressList and address=57.144.222.128]] = 0) do={ add list=$AddressList comment=facebook.com address=57.144.222.128 }
 :if ([:len [find where list=$AddressList and address=57.144.222.129]] = 0) do={ add list=$AddressList comment=facebook.com address=57.144.222.129 }
 :if ([:len [find where list=$AddressList and address=57.144.222.136]] = 0) do={ add list=$AddressList comment=facebook.com address=57.144.222.136 }
@@ -114,6 +115,7 @@
 :if ([:len [find where list=$AddressList and address=57.144.52.5]] = 0) do={ add list=$AddressList comment=facebook.com address=57.144.52.5 }
 :if ([:len [find where list=$AddressList and address=57.144.54.5]] = 0) do={ add list=$AddressList comment=facebook.com address=57.144.54.5 }
 :if ([:len [find where list=$AddressList and address=57.144.56.5]] = 0) do={ add list=$AddressList comment=facebook.com address=57.144.56.5 }
+:if ([:len [find where list=$AddressList and address=57.144.6.5]] = 0) do={ add list=$AddressList comment=facebook.com address=57.144.6.5 }
 :if ([:len [find where list=$AddressList and address=57.144.60.5]] = 0) do={ add list=$AddressList comment=facebook.com address=57.144.60.5 }
 :if ([:len [find where list=$AddressList and address=57.144.62.1]] = 0) do={ add list=$AddressList comment=facebook.com address=57.144.62.1 }
 :if ([:len [find where list=$AddressList and address=57.144.62.128]] = 0) do={ add list=$AddressList comment=facebook.com address=57.144.62.128 }
@@ -178,5 +180,3 @@
 :if ([:len [find where list=$AddressList and address=57.145.4.128]] = 0) do={ add list=$AddressList comment=facebook.com address=57.145.4.128 }
 :if ([:len [find where list=$AddressList and address=57.145.4.129]] = 0) do={ add list=$AddressList comment=facebook.com address=57.145.4.129 }
 :if ([:len [find where list=$AddressList and address=57.145.4.136]] = 0) do={ add list=$AddressList comment=facebook.com address=57.145.4.136 }
-:if ([:len [find where list=$AddressList and address=57.145.4.139]] = 0) do={ add list=$AddressList comment=facebook.com address=57.145.4.139 }
-:if ([:len [find where list=$AddressList and address=57.145.4.141]] = 0) do={ add list=$AddressList comment=facebook.com address=57.145.4.141 }

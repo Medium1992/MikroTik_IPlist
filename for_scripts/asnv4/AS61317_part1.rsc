@@ -26,6 +26,7 @@
 :if ([:len [find where list=$AddressList and address=143.109.60.0/24]] = 0) do={ add list=$AddressList comment=AS61317 address=143.109.60.0/24 }
 :if ([:len [find where list=$AddressList and address=146.247.106.0/24]] = 0) do={ add list=$AddressList comment=AS61317 address=146.247.106.0/24 }
 :if ([:len [find where list=$AddressList and address=147.79.29.0/24]] = 0) do={ add list=$AddressList comment=AS61317 address=147.79.29.0/24 }
+:if ([:len [find where list=$AddressList and address=148.135.162.0/24]] = 0) do={ add list=$AddressList comment=AS61317 address=148.135.162.0/24 }
 :if ([:len [find where list=$AddressList and address=149.62.41.0/24]] = 0) do={ add list=$AddressList comment=AS61317 address=149.62.41.0/24 }
 :if ([:len [find where list=$AddressList and address=154.127.52.0/24]] = 0) do={ add list=$AddressList comment=AS61317 address=154.127.52.0/24 }
 :if ([:len [find where list=$AddressList and address=154.127.57.0/24]] = 0) do={ add list=$AddressList comment=AS61317 address=154.127.57.0/24 }
@@ -42,7 +43,6 @@
 :if ([:len [find where list=$AddressList and address=154.16.215.0/24]] = 0) do={ add list=$AddressList comment=AS61317 address=154.16.215.0/24 }
 :if ([:len [find where list=$AddressList and address=154.16.226.0/24]] = 0) do={ add list=$AddressList comment=AS61317 address=154.16.226.0/24 }
 :if ([:len [find where list=$AddressList and address=154.16.238.0/24]] = 0) do={ add list=$AddressList comment=AS61317 address=154.16.238.0/24 }
-:if ([:len [find where list=$AddressList and address=154.16.4.0/24]] = 0) do={ add list=$AddressList comment=AS61317 address=154.16.4.0/24 }
 :if ([:len [find where list=$AddressList and address=154.16.57.0/24]] = 0) do={ add list=$AddressList comment=AS61317 address=154.16.57.0/24 }
 :if ([:len [find where list=$AddressList and address=154.16.63.0/24]] = 0) do={ add list=$AddressList comment=AS61317 address=154.16.63.0/24 }
 :if ([:len [find where list=$AddressList and address=154.16.69.0/24]] = 0) do={ add list=$AddressList comment=AS61317 address=154.16.69.0/24 }

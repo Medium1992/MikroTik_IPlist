@@ -15,6 +15,7 @@
 :if ([:len [find where list=$AddressList and address=178.132.0.0/21]] = 0) do={ add list=$AddressList comment=AS49981 address=178.132.0.0/21 }
 :if ([:len [find where list=$AddressList and address=178.218.196.0/22]] = 0) do={ add list=$AddressList comment=AS49981 address=178.218.196.0/22 }
 :if ([:len [find where list=$AddressList and address=178.95.157.0/24]] = 0) do={ add list=$AddressList comment=AS49981 address=178.95.157.0/24 }
+:if ([:len [find where list=$AddressList and address=179.253.180.0/24]] = 0) do={ add list=$AddressList comment=AS49981 address=179.253.180.0/24 }
 :if ([:len [find where list=$AddressList and address=185.100.232.0/22]] = 0) do={ add list=$AddressList comment=AS49981 address=185.100.232.0/22 }
 :if ([:len [find where list=$AddressList and address=185.105.192.0/22]] = 0) do={ add list=$AddressList comment=AS49981 address=185.105.192.0/22 }
 :if ([:len [find where list=$AddressList and address=185.11.217.0/24]] = 0) do={ add list=$AddressList comment=AS49981 address=185.11.217.0/24 }
@@ -34,6 +35,7 @@
 :if ([:len [find where list=$AddressList and address=185.185.48.0/22]] = 0) do={ add list=$AddressList comment=AS49981 address=185.185.48.0/22 }
 :if ([:len [find where list=$AddressList and address=185.191.0.0/22]] = 0) do={ add list=$AddressList comment=AS49981 address=185.191.0.0/22 }
 :if ([:len [find where list=$AddressList and address=185.193.65.0/24]] = 0) do={ add list=$AddressList comment=AS49981 address=185.193.65.0/24 }
+:if ([:len [find where list=$AddressList and address=185.196.8.0/24]] = 0) do={ add list=$AddressList comment=AS49981 address=185.196.8.0/24 }
 :if ([:len [find where list=$AddressList and address=185.197.31.0/24]] = 0) do={ add list=$AddressList comment=AS49981 address=185.197.31.0/24 }
 :if ([:len [find where list=$AddressList and address=185.2.80.0/22]] = 0) do={ add list=$AddressList comment=AS49981 address=185.2.80.0/22 }
 :if ([:len [find where list=$AddressList and address=185.200.12.0/24]] = 0) do={ add list=$AddressList comment=AS49981 address=185.200.12.0/24 }

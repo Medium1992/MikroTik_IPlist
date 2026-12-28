@@ -1,5 +1,9 @@
 :global AddressList
 /ip firewall address-list
+:if ([:len [find where list=$AddressList and address=3.165.239.108]] = 0) do={ add list=$AddressList comment=make.com address=3.165.239.108 }
+:if ([:len [find where list=$AddressList and address=3.165.239.113]] = 0) do={ add list=$AddressList comment=make.com address=3.165.239.113 }
+:if ([:len [find where list=$AddressList and address=3.165.239.116]] = 0) do={ add list=$AddressList comment=make.com address=3.165.239.116 }
+:if ([:len [find where list=$AddressList and address=3.165.239.119]] = 0) do={ add list=$AddressList comment=make.com address=3.165.239.119 }
 :if ([:len [find where list=$AddressList and address=3.165.239.128]] = 0) do={ add list=$AddressList comment=make.com address=3.165.239.128 }
 :if ([:len [find where list=$AddressList and address=3.165.239.18]] = 0) do={ add list=$AddressList comment=make.com address=3.165.239.18 }
 :if ([:len [find where list=$AddressList and address=3.165.239.23]] = 0) do={ add list=$AddressList comment=make.com address=3.165.239.23 }
@@ -176,7 +180,3 @@
 :if ([:len [find where list=$AddressList and address=3.174.255.39]] = 0) do={ add list=$AddressList comment=make.com address=3.174.255.39 }
 :if ([:len [find where list=$AddressList and address=3.174.255.45]] = 0) do={ add list=$AddressList comment=make.com address=3.174.255.45 }
 :if ([:len [find where list=$AddressList and address=3.174.255.55]] = 0) do={ add list=$AddressList comment=make.com address=3.174.255.55 }
-:if ([:len [find where list=$AddressList and address=3.174.255.81]] = 0) do={ add list=$AddressList comment=make.com address=3.174.255.81 }
-:if ([:len [find where list=$AddressList and address=3.174.255.88]] = 0) do={ add list=$AddressList comment=make.com address=3.174.255.88 }
-:if ([:len [find where list=$AddressList and address=3.174.255.90]] = 0) do={ add list=$AddressList comment=make.com address=3.174.255.90 }
-:if ([:len [find where list=$AddressList and address=3.174.255.94]] = 0) do={ add list=$AddressList comment=make.com address=3.174.255.94 }

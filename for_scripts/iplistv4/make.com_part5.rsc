@@ -1,5 +1,9 @@
 :global AddressList
 /ip firewall address-list
+:if ([:len [find where list=$AddressList and address=18.161.6.116]] = 0) do={ add list=$AddressList comment=make.com address=18.161.6.116 }
+:if ([:len [find where list=$AddressList and address=18.161.6.117]] = 0) do={ add list=$AddressList comment=make.com address=18.161.6.117 }
+:if ([:len [find where list=$AddressList and address=18.161.6.122]] = 0) do={ add list=$AddressList comment=make.com address=18.161.6.122 }
+:if ([:len [find where list=$AddressList and address=18.161.6.13]] = 0) do={ add list=$AddressList comment=make.com address=18.161.6.13 }
 :if ([:len [find where list=$AddressList and address=18.161.6.25]] = 0) do={ add list=$AddressList comment=make.com address=18.161.6.25 }
 :if ([:len [find where list=$AddressList and address=18.161.6.26]] = 0) do={ add list=$AddressList comment=make.com address=18.161.6.26 }
 :if ([:len [find where list=$AddressList and address=18.161.6.34]] = 0) do={ add list=$AddressList comment=make.com address=18.161.6.34 }
@@ -176,7 +180,3 @@
 :if ([:len [find where list=$AddressList and address=18.172.226.97]] = 0) do={ add list=$AddressList comment=make.com address=18.172.226.97 }
 :if ([:len [find where list=$AddressList and address=18.172.226.98]] = 0) do={ add list=$AddressList comment=make.com address=18.172.226.98 }
 :if ([:len [find where list=$AddressList and address=18.172.242.10]] = 0) do={ add list=$AddressList comment=make.com address=18.172.242.10 }
-:if ([:len [find where list=$AddressList and address=18.172.242.109]] = 0) do={ add list=$AddressList comment=make.com address=18.172.242.109 }
-:if ([:len [find where list=$AddressList and address=18.172.242.112]] = 0) do={ add list=$AddressList comment=make.com address=18.172.242.112 }
-:if ([:len [find where list=$AddressList and address=18.172.242.117]] = 0) do={ add list=$AddressList comment=make.com address=18.172.242.117 }
-:if ([:len [find where list=$AddressList and address=18.172.242.120]] = 0) do={ add list=$AddressList comment=make.com address=18.172.242.120 }

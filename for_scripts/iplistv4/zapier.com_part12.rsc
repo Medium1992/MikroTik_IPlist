@@ -1,5 +1,8 @@
 :global AddressList
 /ip firewall address-list
+:if ([:len [find where list=$AddressList and address=54.240.174.10]] = 0) do={ add list=$AddressList comment=zapier.com address=54.240.174.10 }
+:if ([:len [find where list=$AddressList and address=54.240.174.100]] = 0) do={ add list=$AddressList comment=zapier.com address=54.240.174.100 }
+:if ([:len [find where list=$AddressList and address=54.240.174.11]] = 0) do={ add list=$AddressList comment=zapier.com address=54.240.174.11 }
 :if ([:len [find where list=$AddressList and address=54.240.174.118]] = 0) do={ add list=$AddressList comment=zapier.com address=54.240.174.118 }
 :if ([:len [find where list=$AddressList and address=54.240.174.122]] = 0) do={ add list=$AddressList comment=zapier.com address=54.240.174.122 }
 :if ([:len [find where list=$AddressList and address=54.240.174.13]] = 0) do={ add list=$AddressList comment=zapier.com address=54.240.174.13 }
@@ -177,6 +180,3 @@
 :if ([:len [find where list=$AddressList and address=99.84.9.118]] = 0) do={ add list=$AddressList comment=zapier.com address=99.84.9.118 }
 :if ([:len [find where list=$AddressList and address=99.84.9.28]] = 0) do={ add list=$AddressList comment=zapier.com address=99.84.9.28 }
 :if ([:len [find where list=$AddressList and address=99.84.9.29]] = 0) do={ add list=$AddressList comment=zapier.com address=99.84.9.29 }
-:if ([:len [find where list=$AddressList and address=99.84.9.55]] = 0) do={ add list=$AddressList comment=zapier.com address=99.84.9.55 }
-:if ([:len [find where list=$AddressList and address=99.84.9.7]] = 0) do={ add list=$AddressList comment=zapier.com address=99.84.9.7 }
-:if ([:len [find where list=$AddressList and address=99.84.9.73]] = 0) do={ add list=$AddressList comment=zapier.com address=99.84.9.73 }

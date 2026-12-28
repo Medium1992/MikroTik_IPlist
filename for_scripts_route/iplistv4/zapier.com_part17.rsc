@@ -2,6 +2,9 @@
 :global RouteTab
 :global GateWay
 /ip route
+:if ([:len [/ip/route/find dst-address=3.171.214.66 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=3.171.214.66 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=zapier.com }
+:if ([:len [/ip/route/find dst-address=3.173.0.4 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=3.173.0.4 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=zapier.com }
+:if ([:len [/ip/route/find dst-address=3.173.161.20 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=3.173.161.20 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=zapier.com }
 :if ([:len [/ip/route/find dst-address=3.173.161.24 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=3.173.161.24 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=zapier.com }
 :if ([:len [/ip/route/find dst-address=3.173.161.29 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=3.173.161.29 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=zapier.com }
 :if ([:len [/ip/route/find dst-address=3.173.161.35 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=3.173.161.35 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=zapier.com }
@@ -99,6 +102,3 @@
 :if ([:len [/ip/route/find dst-address=3.175.246.13 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=3.175.246.13 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=zapier.com }
 :if ([:len [/ip/route/find dst-address=3.175.246.17 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=3.175.246.17 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=zapier.com }
 :if ([:len [/ip/route/find dst-address=3.175.246.34 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=3.175.246.34 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=zapier.com }
-:if ([:len [/ip/route/find dst-address=3.175.246.45 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=3.175.246.45 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=zapier.com }
-:if ([:len [/ip/route/find dst-address=3.175.246.5 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=3.175.246.5 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=zapier.com }
-:if ([:len [/ip/route/find dst-address=3.175.246.59 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=3.175.246.59 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=zapier.com }

@@ -1,5 +1,7 @@
 :global AddressList
 /ip firewall address-list
+:if ([:len [find where list=$AddressList and address=3.232.106.46]] = 0) do={ add list=$AddressList comment=quora.com address=3.232.106.46 }
+:if ([:len [find where list=$AddressList and address=3.232.122.159]] = 0) do={ add list=$AddressList comment=quora.com address=3.232.122.159 }
 :if ([:len [find where list=$AddressList and address=3.232.122.53]] = 0) do={ add list=$AddressList comment=quora.com address=3.232.122.53 }
 :if ([:len [find where list=$AddressList and address=3.232.138.250]] = 0) do={ add list=$AddressList comment=quora.com address=3.232.138.250 }
 :if ([:len [find where list=$AddressList and address=3.232.22.241]] = 0) do={ add list=$AddressList comment=quora.com address=3.232.22.241 }
@@ -46,6 +48,7 @@
 :if ([:len [find where list=$AddressList and address=3.94.30.247]] = 0) do={ add list=$AddressList comment=quora.com address=3.94.30.247 }
 :if ([:len [find where list=$AddressList and address=3.95.101.150]] = 0) do={ add list=$AddressList comment=quora.com address=3.95.101.150 }
 :if ([:len [find where list=$AddressList and address=3.95.75.182]] = 0) do={ add list=$AddressList comment=quora.com address=3.95.75.182 }
+:if ([:len [find where list=$AddressList and address=3.95.79.131]] = 0) do={ add list=$AddressList comment=quora.com address=3.95.79.131 }
 :if ([:len [find where list=$AddressList and address=32.192.106.229]] = 0) do={ add list=$AddressList comment=quora.com address=32.192.106.229 }
 :if ([:len [find where list=$AddressList and address=32.192.111.115]] = 0) do={ add list=$AddressList comment=quora.com address=32.192.111.115 }
 :if ([:len [find where list=$AddressList and address=32.192.117.215]] = 0) do={ add list=$AddressList comment=quora.com address=32.192.117.215 }
@@ -57,6 +60,7 @@
 :if ([:len [find where list=$AddressList and address=32.193.169.160]] = 0) do={ add list=$AddressList comment=quora.com address=32.193.169.160 }
 :if ([:len [find where list=$AddressList and address=32.193.18.2]] = 0) do={ add list=$AddressList comment=quora.com address=32.193.18.2 }
 :if ([:len [find where list=$AddressList and address=32.193.213.205]] = 0) do={ add list=$AddressList comment=quora.com address=32.193.213.205 }
+:if ([:len [find where list=$AddressList and address=32.193.229.253]] = 0) do={ add list=$AddressList comment=quora.com address=32.193.229.253 }
 :if ([:len [find where list=$AddressList and address=32.193.49.169]] = 0) do={ add list=$AddressList comment=quora.com address=32.193.49.169 }
 :if ([:len [find where list=$AddressList and address=32.193.72.206]] = 0) do={ add list=$AddressList comment=quora.com address=32.193.72.206 }
 :if ([:len [find where list=$AddressList and address=32.194.149.150]] = 0) do={ add list=$AddressList comment=quora.com address=32.194.149.150 }
@@ -74,6 +78,7 @@
 :if ([:len [find where list=$AddressList and address=32.196.62.169]] = 0) do={ add list=$AddressList comment=quora.com address=32.196.62.169 }
 :if ([:len [find where list=$AddressList and address=32.196.90.156]] = 0) do={ add list=$AddressList comment=quora.com address=32.196.90.156 }
 :if ([:len [find where list=$AddressList and address=32.197.106.132]] = 0) do={ add list=$AddressList comment=quora.com address=32.197.106.132 }
+:if ([:len [find where list=$AddressList and address=32.197.153.114]] = 0) do={ add list=$AddressList comment=quora.com address=32.197.153.114 }
 :if ([:len [find where list=$AddressList and address=32.197.82.63]] = 0) do={ add list=$AddressList comment=quora.com address=32.197.82.63 }
 :if ([:len [find where list=$AddressList and address=32.197.98.224]] = 0) do={ add list=$AddressList comment=quora.com address=32.197.98.224 }
 :if ([:len [find where list=$AddressList and address=32.198.138.160]] = 0) do={ add list=$AddressList comment=quora.com address=32.198.138.160 }
@@ -85,6 +90,7 @@
 :if ([:len [find where list=$AddressList and address=32.199.34.203]] = 0) do={ add list=$AddressList comment=quora.com address=32.199.34.203 }
 :if ([:len [find where list=$AddressList and address=32.199.71.238]] = 0) do={ add list=$AddressList comment=quora.com address=32.199.71.238 }
 :if ([:len [find where list=$AddressList and address=32.199.93.55]] = 0) do={ add list=$AddressList comment=quora.com address=32.199.93.55 }
+:if ([:len [find where list=$AddressList and address=32.201.92.183]] = 0) do={ add list=$AddressList comment=quora.com address=32.201.92.183 }
 :if ([:len [find where list=$AddressList and address=34.192.103.58]] = 0) do={ add list=$AddressList comment=quora.com address=34.192.103.58 }
 :if ([:len [find where list=$AddressList and address=34.192.106.39]] = 0) do={ add list=$AddressList comment=quora.com address=34.192.106.39 }
 :if ([:len [find where list=$AddressList and address=34.192.107.251]] = 0) do={ add list=$AddressList comment=quora.com address=34.192.107.251 }
@@ -160,6 +166,7 @@
 :if ([:len [find where list=$AddressList and address=34.199.45.215]] = 0) do={ add list=$AddressList comment=quora.com address=34.199.45.215 }
 :if ([:len [find where list=$AddressList and address=34.199.95.128]] = 0) do={ add list=$AddressList comment=quora.com address=34.199.95.128 }
 :if ([:len [find where list=$AddressList and address=34.199.99.72]] = 0) do={ add list=$AddressList comment=quora.com address=34.199.99.72 }
+:if ([:len [find where list=$AddressList and address=34.200.118.39]] = 0) do={ add list=$AddressList comment=quora.com address=34.200.118.39 }
 :if ([:len [find where list=$AddressList and address=34.200.130.173]] = 0) do={ add list=$AddressList comment=quora.com address=34.200.130.173 }
 :if ([:len [find where list=$AddressList and address=34.200.194.241]] = 0) do={ add list=$AddressList comment=quora.com address=34.200.194.241 }
 :if ([:len [find where list=$AddressList and address=34.201.180.202]] = 0) do={ add list=$AddressList comment=quora.com address=34.201.180.202 }
@@ -173,10 +180,3 @@
 :if ([:len [find where list=$AddressList and address=34.202.232.85]] = 0) do={ add list=$AddressList comment=quora.com address=34.202.232.85 }
 :if ([:len [find where list=$AddressList and address=34.202.36.55]] = 0) do={ add list=$AddressList comment=quora.com address=34.202.36.55 }
 :if ([:len [find where list=$AddressList and address=34.202.69.97]] = 0) do={ add list=$AddressList comment=quora.com address=34.202.69.97 }
-:if ([:len [find where list=$AddressList and address=34.202.72.181]] = 0) do={ add list=$AddressList comment=quora.com address=34.202.72.181 }
-:if ([:len [find where list=$AddressList and address=34.202.94.87]] = 0) do={ add list=$AddressList comment=quora.com address=34.202.94.87 }
-:if ([:len [find where list=$AddressList and address=34.203.181.240]] = 0) do={ add list=$AddressList comment=quora.com address=34.203.181.240 }
-:if ([:len [find where list=$AddressList and address=34.203.79.184]] = 0) do={ add list=$AddressList comment=quora.com address=34.203.79.184 }
-:if ([:len [find where list=$AddressList and address=34.204.113.74]] = 0) do={ add list=$AddressList comment=quora.com address=34.204.113.74 }
-:if ([:len [find where list=$AddressList and address=34.204.133.166]] = 0) do={ add list=$AddressList comment=quora.com address=34.204.133.166 }
-:if ([:len [find where list=$AddressList and address=34.204.218.156]] = 0) do={ add list=$AddressList comment=quora.com address=34.204.218.156 }

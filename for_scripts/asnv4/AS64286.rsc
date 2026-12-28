@@ -44,6 +44,7 @@
 :if ([:len [find where list=$AddressList and address=149.57.207.0/24]] = 0) do={ add list=$AddressList comment=AS64286 address=149.57.207.0/24 }
 :if ([:len [find where list=$AddressList and address=149.57.224.0/22]] = 0) do={ add list=$AddressList comment=AS64286 address=149.57.224.0/22 }
 :if ([:len [find where list=$AddressList and address=149.57.230.0/23]] = 0) do={ add list=$AddressList comment=AS64286 address=149.57.230.0/23 }
+:if ([:len [find where list=$AddressList and address=149.57.232.0/21]] = 0) do={ add list=$AddressList comment=AS64286 address=149.57.232.0/21 }
 :if ([:len [find where list=$AddressList and address=149.57.240.0/22]] = 0) do={ add list=$AddressList comment=AS64286 address=149.57.240.0/22 }
 :if ([:len [find where list=$AddressList and address=149.57.30.0/23]] = 0) do={ add list=$AddressList comment=AS64286 address=149.57.30.0/23 }
 :if ([:len [find where list=$AddressList and address=149.57.42.0/23]] = 0) do={ add list=$AddressList comment=AS64286 address=149.57.42.0/23 }
@@ -51,6 +52,7 @@
 :if ([:len [find where list=$AddressList and address=149.57.54.0/23]] = 0) do={ add list=$AddressList comment=AS64286 address=149.57.54.0/23 }
 :if ([:len [find where list=$AddressList and address=149.57.6.0/24]] = 0) do={ add list=$AddressList comment=AS64286 address=149.57.6.0/24 }
 :if ([:len [find where list=$AddressList and address=149.57.64.0/21]] = 0) do={ add list=$AddressList comment=AS64286 address=149.57.64.0/21 }
+:if ([:len [find where list=$AddressList and address=149.57.72.0/22]] = 0) do={ add list=$AddressList comment=AS64286 address=149.57.72.0/22 }
 :if ([:len [find where list=$AddressList and address=149.57.77.0/24]] = 0) do={ add list=$AddressList comment=AS64286 address=149.57.77.0/24 }
 :if ([:len [find where list=$AddressList and address=149.57.8.0/24]] = 0) do={ add list=$AddressList comment=AS64286 address=149.57.8.0/24 }
 :if ([:len [find where list=$AddressList and address=149.57.81.0/24]] = 0) do={ add list=$AddressList comment=AS64286 address=149.57.81.0/24 }
@@ -71,6 +73,7 @@
 :if ([:len [find where list=$AddressList and address=154.6.134.0/23]] = 0) do={ add list=$AddressList comment=AS64286 address=154.6.134.0/23 }
 :if ([:len [find where list=$AddressList and address=154.6.136.0/22]] = 0) do={ add list=$AddressList comment=AS64286 address=154.6.136.0/22 }
 :if ([:len [find where list=$AddressList and address=154.6.146.0/24]] = 0) do={ add list=$AddressList comment=AS64286 address=154.6.146.0/24 }
+:if ([:len [find where list=$AddressList and address=154.6.152.0/22]] = 0) do={ add list=$AddressList comment=AS64286 address=154.6.152.0/22 }
 :if ([:len [find where list=$AddressList and address=154.6.172.0/23]] = 0) do={ add list=$AddressList comment=AS64286 address=154.6.172.0/23 }
 :if ([:len [find where list=$AddressList and address=154.6.175.0/24]] = 0) do={ add list=$AddressList comment=AS64286 address=154.6.175.0/24 }
 :if ([:len [find where list=$AddressList and address=154.6.19.0/24]] = 0) do={ add list=$AddressList comment=AS64286 address=154.6.19.0/24 }
@@ -78,6 +81,7 @@
 :if ([:len [find where list=$AddressList and address=154.6.198.0/24]] = 0) do={ add list=$AddressList comment=AS64286 address=154.6.198.0/24 }
 :if ([:len [find where list=$AddressList and address=154.6.20.0/22]] = 0) do={ add list=$AddressList comment=AS64286 address=154.6.20.0/22 }
 :if ([:len [find where list=$AddressList and address=154.6.200.0/21]] = 0) do={ add list=$AddressList comment=AS64286 address=154.6.200.0/21 }
+:if ([:len [find where list=$AddressList and address=154.6.208.0/21]] = 0) do={ add list=$AddressList comment=AS64286 address=154.6.208.0/21 }
 :if ([:len [find where list=$AddressList and address=154.6.224.0/22]] = 0) do={ add list=$AddressList comment=AS64286 address=154.6.224.0/22 }
 :if ([:len [find where list=$AddressList and address=154.6.233.0/24]] = 0) do={ add list=$AddressList comment=AS64286 address=154.6.233.0/24 }
 :if ([:len [find where list=$AddressList and address=154.6.237.0/24]] = 0) do={ add list=$AddressList comment=AS64286 address=154.6.237.0/24 }

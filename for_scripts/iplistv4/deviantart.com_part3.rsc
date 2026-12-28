@@ -1,5 +1,16 @@
 :global AddressList
 /ip firewall address-list
+:if ([:len [find where list=$AddressList and address=18.239.208.106]] = 0) do={ add list=$AddressList comment=deviantart.com address=18.239.208.106 }
+:if ([:len [find where list=$AddressList and address=18.239.208.14]] = 0) do={ add list=$AddressList comment=deviantart.com address=18.239.208.14 }
+:if ([:len [find where list=$AddressList and address=18.239.208.28]] = 0) do={ add list=$AddressList comment=deviantart.com address=18.239.208.28 }
+:if ([:len [find where list=$AddressList and address=18.239.208.68]] = 0) do={ add list=$AddressList comment=deviantart.com address=18.239.208.68 }
+:if ([:len [find where list=$AddressList and address=18.239.255.126]] = 0) do={ add list=$AddressList comment=deviantart.com address=18.239.255.126 }
+:if ([:len [find where list=$AddressList and address=18.239.255.128]] = 0) do={ add list=$AddressList comment=deviantart.com address=18.239.255.128 }
+:if ([:len [find where list=$AddressList and address=18.239.255.14]] = 0) do={ add list=$AddressList comment=deviantart.com address=18.239.255.14 }
+:if ([:len [find where list=$AddressList and address=18.239.255.15]] = 0) do={ add list=$AddressList comment=deviantart.com address=18.239.255.15 }
+:if ([:len [find where list=$AddressList and address=18.239.255.38]] = 0) do={ add list=$AddressList comment=deviantart.com address=18.239.255.38 }
+:if ([:len [find where list=$AddressList and address=18.239.255.55]] = 0) do={ add list=$AddressList comment=deviantart.com address=18.239.255.55 }
+:if ([:len [find where list=$AddressList and address=18.239.255.67]] = 0) do={ add list=$AddressList comment=deviantart.com address=18.239.255.67 }
 :if ([:len [find where list=$AddressList and address=18.239.255.88]] = 0) do={ add list=$AddressList comment=deviantart.com address=18.239.255.88 }
 :if ([:len [find where list=$AddressList and address=18.239.50.102]] = 0) do={ add list=$AddressList comment=deviantart.com address=18.239.50.102 }
 :if ([:len [find where list=$AddressList and address=18.239.50.128]] = 0) do={ add list=$AddressList comment=deviantart.com address=18.239.50.128 }
@@ -51,9 +62,13 @@
 :if ([:len [find where list=$AddressList and address=18.245.46.4]] = 0) do={ add list=$AddressList comment=deviantart.com address=18.245.46.4 }
 :if ([:len [find where list=$AddressList and address=18.245.46.64]] = 0) do={ add list=$AddressList comment=deviantart.com address=18.245.46.64 }
 :if ([:len [find where list=$AddressList and address=18.245.46.71]] = 0) do={ add list=$AddressList comment=deviantart.com address=18.245.46.71 }
+:if ([:len [find where list=$AddressList and address=18.245.60.103]] = 0) do={ add list=$AddressList comment=deviantart.com address=18.245.60.103 }
 :if ([:len [find where list=$AddressList and address=18.245.60.117]] = 0) do={ add list=$AddressList comment=deviantart.com address=18.245.60.117 }
+:if ([:len [find where list=$AddressList and address=18.245.60.129]] = 0) do={ add list=$AddressList comment=deviantart.com address=18.245.60.129 }
+:if ([:len [find where list=$AddressList and address=18.245.60.20]] = 0) do={ add list=$AddressList comment=deviantart.com address=18.245.60.20 }
 :if ([:len [find where list=$AddressList and address=18.245.60.22]] = 0) do={ add list=$AddressList comment=deviantart.com address=18.245.60.22 }
 :if ([:len [find where list=$AddressList and address=18.245.60.62]] = 0) do={ add list=$AddressList comment=deviantart.com address=18.245.60.62 }
+:if ([:len [find where list=$AddressList and address=18.245.60.85]] = 0) do={ add list=$AddressList comment=deviantart.com address=18.245.60.85 }
 :if ([:len [find where list=$AddressList and address=18.245.60.9]] = 0) do={ add list=$AddressList comment=deviantart.com address=18.245.60.9 }
 :if ([:len [find where list=$AddressList and address=18.245.86.30]] = 0) do={ add list=$AddressList comment=deviantart.com address=18.245.86.30 }
 :if ([:len [find where list=$AddressList and address=18.245.86.9]] = 0) do={ add list=$AddressList comment=deviantart.com address=18.245.86.9 }
@@ -165,18 +180,3 @@
 :if ([:len [find where list=$AddressList and address=3.161.119.33]] = 0) do={ add list=$AddressList comment=deviantart.com address=3.161.119.33 }
 :if ([:len [find where list=$AddressList and address=3.161.119.57]] = 0) do={ add list=$AddressList comment=deviantart.com address=3.161.119.57 }
 :if ([:len [find where list=$AddressList and address=3.161.119.74]] = 0) do={ add list=$AddressList comment=deviantart.com address=3.161.119.74 }
-:if ([:len [find where list=$AddressList and address=3.161.119.80]] = 0) do={ add list=$AddressList comment=deviantart.com address=3.161.119.80 }
-:if ([:len [find where list=$AddressList and address=3.161.82.125]] = 0) do={ add list=$AddressList comment=deviantart.com address=3.161.82.125 }
-:if ([:len [find where list=$AddressList and address=3.161.82.22]] = 0) do={ add list=$AddressList comment=deviantart.com address=3.161.82.22 }
-:if ([:len [find where list=$AddressList and address=3.161.82.52]] = 0) do={ add list=$AddressList comment=deviantart.com address=3.161.82.52 }
-:if ([:len [find where list=$AddressList and address=3.161.82.81]] = 0) do={ add list=$AddressList comment=deviantart.com address=3.161.82.81 }
-:if ([:len [find where list=$AddressList and address=3.162.103.114]] = 0) do={ add list=$AddressList comment=deviantart.com address=3.162.103.114 }
-:if ([:len [find where list=$AddressList and address=3.162.103.32]] = 0) do={ add list=$AddressList comment=deviantart.com address=3.162.103.32 }
-:if ([:len [find where list=$AddressList and address=3.162.103.48]] = 0) do={ add list=$AddressList comment=deviantart.com address=3.162.103.48 }
-:if ([:len [find where list=$AddressList and address=3.162.103.54]] = 0) do={ add list=$AddressList comment=deviantart.com address=3.162.103.54 }
-:if ([:len [find where list=$AddressList and address=3.163.189.101]] = 0) do={ add list=$AddressList comment=deviantart.com address=3.163.189.101 }
-:if ([:len [find where list=$AddressList and address=3.163.189.118]] = 0) do={ add list=$AddressList comment=deviantart.com address=3.163.189.118 }
-:if ([:len [find where list=$AddressList and address=3.163.189.6]] = 0) do={ add list=$AddressList comment=deviantart.com address=3.163.189.6 }
-:if ([:len [find where list=$AddressList and address=3.163.189.67]] = 0) do={ add list=$AddressList comment=deviantart.com address=3.163.189.67 }
-:if ([:len [find where list=$AddressList and address=3.164.206.101]] = 0) do={ add list=$AddressList comment=deviantart.com address=3.164.206.101 }
-:if ([:len [find where list=$AddressList and address=3.164.206.15]] = 0) do={ add list=$AddressList comment=deviantart.com address=3.164.206.15 }

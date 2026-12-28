@@ -174,9 +174,9 @@
 :if ([:len [find where list=$AddressList and address=23.10.249.57]] = 0) do={ add list=$AddressList comment=golosameriki.com address=23.10.249.57 }
 :if ([:len [find where list=$AddressList and address=23.10.249.96]] = 0) do={ add list=$AddressList comment=golosameriki.com address=23.10.249.96 }
 :if ([:len [find where list=$AddressList and address=23.10.64.245]] = 0) do={ add list=$AddressList comment=golosameriki.com address=23.10.64.245 }
+:if ([:len [find where list=$AddressList and address=23.11.206.106]] = 0) do={ add list=$AddressList comment=golosameriki.com address=23.11.206.106 }
 :if ([:len [find where list=$AddressList and address=23.11.206.112]] = 0) do={ add list=$AddressList comment=golosameriki.com address=23.11.206.112 }
 :if ([:len [find where list=$AddressList and address=23.11.206.19]] = 0) do={ add list=$AddressList comment=golosameriki.com address=23.11.206.19 }
 :if ([:len [find where list=$AddressList and address=23.11.206.57]] = 0) do={ add list=$AddressList comment=golosameriki.com address=23.11.206.57 }
 :if ([:len [find where list=$AddressList and address=23.11.206.65]] = 0) do={ add list=$AddressList comment=golosameriki.com address=23.11.206.65 }
 :if ([:len [find where list=$AddressList and address=23.11.206.88]] = 0) do={ add list=$AddressList comment=golosameriki.com address=23.11.206.88 }
-:if ([:len [find where list=$AddressList and address=23.11.206.96]] = 0) do={ add list=$AddressList comment=golosameriki.com address=23.11.206.96 }

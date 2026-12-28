@@ -1,5 +1,6 @@
 :global AddressList
 /ip firewall address-list
+:if ([:len [find where list=$AddressList and address=44.231.101.131]] = 0) do={ add list=$AddressList comment=strava.com address=44.231.101.131 }
 :if ([:len [find where list=$AddressList and address=44.231.120.222]] = 0) do={ add list=$AddressList comment=strava.com address=44.231.120.222 }
 :if ([:len [find where list=$AddressList and address=44.231.139.229]] = 0) do={ add list=$AddressList comment=strava.com address=44.231.139.229 }
 :if ([:len [find where list=$AddressList and address=44.231.147.104]] = 0) do={ add list=$AddressList comment=strava.com address=44.231.147.104 }
@@ -179,4 +180,3 @@
 :if ([:len [find where list=$AddressList and address=52.222.132.82]] = 0) do={ add list=$AddressList comment=strava.com address=52.222.132.82 }
 :if ([:len [find where list=$AddressList and address=52.222.132.85]] = 0) do={ add list=$AddressList comment=strava.com address=52.222.132.85 }
 :if ([:len [find where list=$AddressList and address=52.222.132.94]] = 0) do={ add list=$AddressList comment=strava.com address=52.222.132.94 }
-:if ([:len [find where list=$AddressList and address=52.222.132.99]] = 0) do={ add list=$AddressList comment=strava.com address=52.222.132.99 }

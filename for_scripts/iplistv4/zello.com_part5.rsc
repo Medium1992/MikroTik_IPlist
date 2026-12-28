@@ -1,5 +1,16 @@
 :global AddressList
 /ip firewall address-list
+:if ([:len [find where list=$AddressList and address=54.235.9.165]] = 0) do={ add list=$AddressList comment=zello.com address=54.235.9.165 }
+:if ([:len [find where list=$AddressList and address=54.236.184.231]] = 0) do={ add list=$AddressList comment=zello.com address=54.236.184.231 }
+:if ([:len [find where list=$AddressList and address=54.236.80.63]] = 0) do={ add list=$AddressList comment=zello.com address=54.236.80.63 }
+:if ([:len [find where list=$AddressList and address=54.240.174.11]] = 0) do={ add list=$AddressList comment=zello.com address=54.240.174.11 }
+:if ([:len [find where list=$AddressList and address=54.240.174.14]] = 0) do={ add list=$AddressList comment=zello.com address=54.240.174.14 }
+:if ([:len [find where list=$AddressList and address=54.240.174.60]] = 0) do={ add list=$AddressList comment=zello.com address=54.240.174.60 }
+:if ([:len [find where list=$AddressList and address=54.240.174.69]] = 0) do={ add list=$AddressList comment=zello.com address=54.240.174.69 }
+:if ([:len [find where list=$AddressList and address=54.243.211.175]] = 0) do={ add list=$AddressList comment=zello.com address=54.243.211.175 }
+:if ([:len [find where list=$AddressList and address=54.83.197.214]] = 0) do={ add list=$AddressList comment=zello.com address=54.83.197.214 }
+:if ([:len [find where list=$AddressList and address=54.85.129.120]] = 0) do={ add list=$AddressList comment=zello.com address=54.85.129.120 }
+:if ([:len [find where list=$AddressList and address=54.85.49.117]] = 0) do={ add list=$AddressList comment=zello.com address=54.85.49.117 }
 :if ([:len [find where list=$AddressList and address=65.8.202.102]] = 0) do={ add list=$AddressList comment=zello.com address=65.8.202.102 }
 :if ([:len [find where list=$AddressList and address=65.8.202.120]] = 0) do={ add list=$AddressList comment=zello.com address=65.8.202.120 }
 :if ([:len [find where list=$AddressList and address=65.8.202.49]] = 0) do={ add list=$AddressList comment=zello.com address=65.8.202.49 }

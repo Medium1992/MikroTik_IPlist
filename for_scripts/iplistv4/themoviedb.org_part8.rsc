@@ -1,5 +1,9 @@
 :global AddressList
 /ip firewall address-list
+:if ([:len [find where list=$AddressList and address=18.172.213.28]] = 0) do={ add list=$AddressList comment=themoviedb.org address=18.172.213.28 }
+:if ([:len [find where list=$AddressList and address=18.172.213.30]] = 0) do={ add list=$AddressList comment=themoviedb.org address=18.172.213.30 }
+:if ([:len [find where list=$AddressList and address=18.172.213.43]] = 0) do={ add list=$AddressList comment=themoviedb.org address=18.172.213.43 }
+:if ([:len [find where list=$AddressList and address=18.172.213.50]] = 0) do={ add list=$AddressList comment=themoviedb.org address=18.172.213.50 }
 :if ([:len [find where list=$AddressList and address=18.172.213.73]] = 0) do={ add list=$AddressList comment=themoviedb.org address=18.172.213.73 }
 :if ([:len [find where list=$AddressList and address=18.172.213.76]] = 0) do={ add list=$AddressList comment=themoviedb.org address=18.172.213.76 }
 :if ([:len [find where list=$AddressList and address=18.172.213.79]] = 0) do={ add list=$AddressList comment=themoviedb.org address=18.172.213.79 }
@@ -176,7 +180,3 @@
 :if ([:len [find where list=$AddressList and address=18.239.255.57]] = 0) do={ add list=$AddressList comment=themoviedb.org address=18.239.255.57 }
 :if ([:len [find where list=$AddressList and address=18.239.255.66]] = 0) do={ add list=$AddressList comment=themoviedb.org address=18.239.255.66 }
 :if ([:len [find where list=$AddressList and address=18.239.255.73]] = 0) do={ add list=$AddressList comment=themoviedb.org address=18.239.255.73 }
-:if ([:len [find where list=$AddressList and address=18.239.255.76]] = 0) do={ add list=$AddressList comment=themoviedb.org address=18.239.255.76 }
-:if ([:len [find where list=$AddressList and address=18.239.255.79]] = 0) do={ add list=$AddressList comment=themoviedb.org address=18.239.255.79 }
-:if ([:len [find where list=$AddressList and address=18.239.255.82]] = 0) do={ add list=$AddressList comment=themoviedb.org address=18.239.255.82 }
-:if ([:len [find where list=$AddressList and address=18.239.255.85]] = 0) do={ add list=$AddressList comment=themoviedb.org address=18.239.255.85 }

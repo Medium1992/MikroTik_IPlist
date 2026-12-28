@@ -1,9 +1,5 @@
 :global AddressList
 /ip firewall address-list
-:if ([:len [find where list=$AddressList and address=59.37.26.0/23]] = 0) do={ add list=$AddressList comment=AS4134 address=59.37.26.0/23 }
-:if ([:len [find where list=$AddressList and address=59.37.28.0/22]] = 0) do={ add list=$AddressList comment=AS4134 address=59.37.28.0/22 }
-:if ([:len [find where list=$AddressList and address=59.37.32.0/21]] = 0) do={ add list=$AddressList comment=AS4134 address=59.37.32.0/21 }
-:if ([:len [find where list=$AddressList and address=59.37.4.0/22]] = 0) do={ add list=$AddressList comment=AS4134 address=59.37.4.0/22 }
 :if ([:len [find where list=$AddressList and address=59.37.40.0/23]] = 0) do={ add list=$AddressList comment=AS4134 address=59.37.40.0/23 }
 :if ([:len [find where list=$AddressList and address=59.37.44.0/22]] = 0) do={ add list=$AddressList comment=AS4134 address=59.37.44.0/22 }
 :if ([:len [find where list=$AddressList and address=59.37.48.0/20]] = 0) do={ add list=$AddressList comment=AS4134 address=59.37.48.0/20 }
@@ -180,3 +176,7 @@
 :if ([:len [find where list=$AddressList and address=60.163.96.0/19]] = 0) do={ add list=$AddressList comment=AS4134 address=60.163.96.0/19 }
 :if ([:len [find where list=$AddressList and address=60.164.1.0/24]] = 0) do={ add list=$AddressList comment=AS4134 address=60.164.1.0/24 }
 :if ([:len [find where list=$AddressList and address=60.164.128.0/18]] = 0) do={ add list=$AddressList comment=AS4134 address=60.164.128.0/18 }
+:if ([:len [find where list=$AddressList and address=60.164.16.0/20]] = 0) do={ add list=$AddressList comment=AS4134 address=60.164.16.0/20 }
+:if ([:len [find where list=$AddressList and address=60.164.192.0/19]] = 0) do={ add list=$AddressList comment=AS4134 address=60.164.192.0/19 }
+:if ([:len [find where list=$AddressList and address=60.164.224.0/20]] = 0) do={ add list=$AddressList comment=AS4134 address=60.164.224.0/20 }
+:if ([:len [find where list=$AddressList and address=60.164.248.0/21]] = 0) do={ add list=$AddressList comment=AS4134 address=60.164.248.0/21 }

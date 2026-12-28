@@ -10,6 +10,7 @@
 :if ([:len [find where list=$AddressList and address=188.191.50.0/23]] = 0) do={ add list=$AddressList comment=AS39521 address=188.191.50.0/23 }
 :if ([:len [find where list=$AddressList and address=193.57.95.0/24]] = 0) do={ add list=$AddressList comment=AS39521 address=193.57.95.0/24 }
 :if ([:len [find where list=$AddressList and address=204.52.104.0/24]] = 0) do={ add list=$AddressList comment=AS39521 address=204.52.104.0/24 }
+:if ([:len [find where list=$AddressList and address=212.107.4.0/23]] = 0) do={ add list=$AddressList comment=AS39521 address=212.107.4.0/23 }
 :if ([:len [find where list=$AddressList and address=216.173.88.0/23]] = 0) do={ add list=$AddressList comment=AS39521 address=216.173.88.0/23 }
 :if ([:len [find where list=$AddressList and address=216.173.92.0/23]] = 0) do={ add list=$AddressList comment=AS39521 address=216.173.92.0/23 }
 :if ([:len [find where list=$AddressList and address=216.75.92.0/23]] = 0) do={ add list=$AddressList comment=AS39521 address=216.75.92.0/23 }
@@ -48,7 +49,6 @@
 :if ([:len [find where list=$AddressList and address=82.153.188.0/24]] = 0) do={ add list=$AddressList comment=AS39521 address=82.153.188.0/24 }
 :if ([:len [find where list=$AddressList and address=82.153.59.0/24]] = 0) do={ add list=$AddressList comment=AS39521 address=82.153.59.0/24 }
 :if ([:len [find where list=$AddressList and address=82.153.87.0/24]] = 0) do={ add list=$AddressList comment=AS39521 address=82.153.87.0/24 }
-:if ([:len [find where list=$AddressList and address=82.21.165.0/24]] = 0) do={ add list=$AddressList comment=AS39521 address=82.21.165.0/24 }
 :if ([:len [find where list=$AddressList and address=82.22.143.0/24]] = 0) do={ add list=$AddressList comment=AS39521 address=82.22.143.0/24 }
 :if ([:len [find where list=$AddressList and address=82.22.157.0/24]] = 0) do={ add list=$AddressList comment=AS39521 address=82.22.157.0/24 }
 :if ([:len [find where list=$AddressList and address=82.22.186.0/24]] = 0) do={ add list=$AddressList comment=AS39521 address=82.22.186.0/24 }

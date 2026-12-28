@@ -2,6 +2,10 @@
 :global RouteTab
 :global GateWay
 /ip route
+:if ([:len [/ip/route/find dst-address=34.254.125.179 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=34.254.125.179 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=jetbrains%40grazie.ai }
+:if ([:len [/ip/route/find dst-address=34.254.126.244 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=34.254.126.244 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=jetbrains%40grazie.ai }
+:if ([:len [/ip/route/find dst-address=34.254.143.187 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=34.254.143.187 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=jetbrains%40grazie.ai }
+:if ([:len [/ip/route/find dst-address=34.254.144.171 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=34.254.144.171 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=jetbrains%40grazie.ai }
 :if ([:len [/ip/route/find dst-address=34.254.169.44 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=34.254.169.44 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=jetbrains%40grazie.ai }
 :if ([:len [/ip/route/find dst-address=34.255.131.123 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=34.255.131.123 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=jetbrains%40grazie.ai }
 :if ([:len [/ip/route/find dst-address=34.255.151.235 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=34.255.151.235 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=jetbrains%40grazie.ai }
@@ -17,6 +21,7 @@
 :if ([:len [/ip/route/find dst-address=35.158.59.249 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=35.158.59.249 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=jetbrains%40grazie.ai }
 :if ([:len [/ip/route/find dst-address=35.204.140.213 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=35.204.140.213 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=jetbrains%40grazie.ai }
 :if ([:len [/ip/route/find dst-address=35.204.92.225 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=35.204.92.225 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=jetbrains%40grazie.ai }
+:if ([:len [/ip/route/find dst-address=40.180.205.23 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=40.180.205.23 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=jetbrains%40grazie.ai }
 :if ([:len [/ip/route/find dst-address=46.137.102.242 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=46.137.102.242 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=jetbrains%40grazie.ai }
 :if ([:len [/ip/route/find dst-address=46.137.133.183 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=46.137.133.183 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=jetbrains%40grazie.ai }
 :if ([:len [/ip/route/find dst-address=46.137.167.64 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=46.137.167.64 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=jetbrains%40grazie.ai }
@@ -97,8 +102,3 @@
 :if ([:len [/ip/route/find dst-address=52.211.8.210 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=52.211.8.210 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=jetbrains%40grazie.ai }
 :if ([:len [/ip/route/find dst-address=52.211.87.209 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=52.211.87.209 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=jetbrains%40grazie.ai }
 :if ([:len [/ip/route/find dst-address=52.212.10.106 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=52.212.10.106 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=jetbrains%40grazie.ai }
-:if ([:len [/ip/route/find dst-address=52.212.10.242 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=52.212.10.242 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=jetbrains%40grazie.ai }
-:if ([:len [/ip/route/find dst-address=52.212.16.129 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=52.212.16.129 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=jetbrains%40grazie.ai }
-:if ([:len [/ip/route/find dst-address=52.212.220.161 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=52.212.220.161 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=jetbrains%40grazie.ai }
-:if ([:len [/ip/route/find dst-address=52.212.231.200 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=52.212.231.200 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=jetbrains%40grazie.ai }
-:if ([:len [/ip/route/find dst-address=52.212.252.145 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=52.212.252.145 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=jetbrains%40grazie.ai }

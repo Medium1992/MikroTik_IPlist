@@ -18,7 +18,6 @@
 :if ([:len [find where list=$AddressList and address=179.254.209.0/24]] = 0) do={ add list=$AddressList comment=AS31715 address=179.254.209.0/24 }
 :if ([:len [find where list=$AddressList and address=185.21.254.0/24]] = 0) do={ add list=$AddressList comment=AS31715 address=185.21.254.0/24 }
 :if ([:len [find where list=$AddressList and address=186.241.162.0/24]] = 0) do={ add list=$AddressList comment=AS31715 address=186.241.162.0/24 }
-:if ([:len [find where list=$AddressList and address=194.55.225.0/24]] = 0) do={ add list=$AddressList comment=AS31715 address=194.55.225.0/24 }
 :if ([:len [find where list=$AddressList and address=195.58.129.0/24]] = 0) do={ add list=$AddressList comment=AS31715 address=195.58.129.0/24 }
 :if ([:len [find where list=$AddressList and address=2.26.220.0/24]] = 0) do={ add list=$AddressList comment=AS31715 address=2.26.220.0/24 }
 :if ([:len [find where list=$AddressList and address=200.138.16.0/24]] = 0) do={ add list=$AddressList comment=AS31715 address=200.138.16.0/24 }
@@ -33,7 +32,6 @@
 :if ([:len [find where list=$AddressList and address=62.72.188.0/24]] = 0) do={ add list=$AddressList comment=AS31715 address=62.72.188.0/24 }
 :if ([:len [find where list=$AddressList and address=77.111.109.0/24]] = 0) do={ add list=$AddressList comment=AS31715 address=77.111.109.0/24 }
 :if ([:len [find where list=$AddressList and address=79.183.120.0/24]] = 0) do={ add list=$AddressList comment=AS31715 address=79.183.120.0/24 }
-:if ([:len [find where list=$AddressList and address=89.207.178.0/24]] = 0) do={ add list=$AddressList comment=AS31715 address=89.207.178.0/24 }
 :if ([:len [find where list=$AddressList and address=91.124.175.0/24]] = 0) do={ add list=$AddressList comment=AS31715 address=91.124.175.0/24 }
 :if ([:len [find where list=$AddressList and address=94.229.220.0/24]] = 0) do={ add list=$AddressList comment=AS31715 address=94.229.220.0/24 }
 :if ([:len [find where list=$AddressList and address=95.134.87.0/24]] = 0) do={ add list=$AddressList comment=AS31715 address=95.134.87.0/24 }

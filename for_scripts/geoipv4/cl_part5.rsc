@@ -1,5 +1,7 @@
 :global AddressList
 /ip firewall address-list
+:if ([:len [find where list=$AddressList and address=170.79.100.0/22]] = 0) do={ add list=$AddressList comment=cl address=170.79.100.0/22 }
+:if ([:len [find where list=$AddressList and address=170.79.232.0/22]] = 0) do={ add list=$AddressList comment=cl address=170.79.232.0/22 }
 :if ([:len [find where list=$AddressList and address=170.79.40.0/22]] = 0) do={ add list=$AddressList comment=cl address=170.79.40.0/22 }
 :if ([:len [find where list=$AddressList and address=170.80.72.0/22]] = 0) do={ add list=$AddressList comment=cl address=170.80.72.0/22 }
 :if ([:len [find where list=$AddressList and address=170.81.28.0/22]] = 0) do={ add list=$AddressList comment=cl address=170.81.28.0/22 }
@@ -20,7 +22,7 @@
 :if ([:len [find where list=$AddressList and address=172.225.84.152/29]] = 0) do={ add list=$AddressList comment=cl address=172.225.84.152/29 }
 :if ([:len [find where list=$AddressList and address=172.225.84.48/28]] = 0) do={ add list=$AddressList comment=cl address=172.225.84.48/28 }
 :if ([:len [find where list=$AddressList and address=172.225.84.64/28]] = 0) do={ add list=$AddressList comment=cl address=172.225.84.64/28 }
-:if ([:len [find where list=$AddressList and address=172.226.126.0/26]] = 0) do={ add list=$AddressList comment=cl address=172.226.126.0/26 }
+:if ([:len [find where list=$AddressList and address=172.226.126.0/24]] = 0) do={ add list=$AddressList comment=cl address=172.226.126.0/24 }
 :if ([:len [find where list=$AddressList and address=172.235.114.0/24]] = 0) do={ add list=$AddressList comment=cl address=172.235.114.0/24 }
 :if ([:len [find where list=$AddressList and address=172.253.212.128/26]] = 0) do={ add list=$AddressList comment=cl address=172.253.212.128/26 }
 :if ([:len [find where list=$AddressList and address=172.253.219.0/25]] = 0) do={ add list=$AddressList comment=cl address=172.253.219.0/25 }
@@ -64,7 +66,8 @@
 :if ([:len [find where list=$AddressList and address=179.238.164.0/22]] = 0) do={ add list=$AddressList comment=cl address=179.238.164.0/22 }
 :if ([:len [find where list=$AddressList and address=179.238.168.0/22]] = 0) do={ add list=$AddressList comment=cl address=179.238.168.0/22 }
 :if ([:len [find where list=$AddressList and address=179.238.190.0/23]] = 0) do={ add list=$AddressList comment=cl address=179.238.190.0/23 }
-:if ([:len [find where list=$AddressList and address=179.238.192.0/18]] = 0) do={ add list=$AddressList comment=cl address=179.238.192.0/18 }
+:if ([:len [find where list=$AddressList and address=179.238.208.0/20]] = 0) do={ add list=$AddressList comment=cl address=179.238.208.0/20 }
+:if ([:len [find where list=$AddressList and address=179.238.224.0/19]] = 0) do={ add list=$AddressList comment=cl address=179.238.224.0/19 }
 :if ([:len [find where list=$AddressList and address=179.238.34.0/23]] = 0) do={ add list=$AddressList comment=cl address=179.238.34.0/23 }
 :if ([:len [find where list=$AddressList and address=179.238.36.0/22]] = 0) do={ add list=$AddressList comment=cl address=179.238.36.0/22 }
 :if ([:len [find where list=$AddressList and address=179.4.0.0/16]] = 0) do={ add list=$AddressList comment=cl address=179.4.0.0/16 }
@@ -177,6 +180,3 @@
 :if ([:len [find where list=$AddressList and address=190.103.108.144/29]] = 0) do={ add list=$AddressList comment=cl address=190.103.108.144/29 }
 :if ([:len [find where list=$AddressList and address=190.105.239.0/24]] = 0) do={ add list=$AddressList comment=cl address=190.105.239.0/24 }
 :if ([:len [find where list=$AddressList and address=190.107.176.0/22]] = 0) do={ add list=$AddressList comment=cl address=190.107.176.0/22 }
-:if ([:len [find where list=$AddressList and address=190.107.224.0/21]] = 0) do={ add list=$AddressList comment=cl address=190.107.224.0/21 }
-:if ([:len [find where list=$AddressList and address=190.108.128.0/18]] = 0) do={ add list=$AddressList comment=cl address=190.108.128.0/18 }
-:if ([:len [find where list=$AddressList and address=190.110.120.0/21]] = 0) do={ add list=$AddressList comment=cl address=190.110.120.0/21 }

@@ -1,5 +1,7 @@
 :global AddressList
 /ip firewall address-list
+:if ([:len [find where list=$AddressList and address=100.29.213.161]] = 0) do={ add list=$AddressList comment=grammarly.com address=100.29.213.161 }
+:if ([:len [find where list=$AddressList and address=100.29.213.39]] = 0) do={ add list=$AddressList comment=grammarly.com address=100.29.213.39 }
 :if ([:len [find where list=$AddressList and address=100.29.214.116]] = 0) do={ add list=$AddressList comment=grammarly.com address=100.29.214.116 }
 :if ([:len [find where list=$AddressList and address=100.29.215.86]] = 0) do={ add list=$AddressList comment=grammarly.com address=100.29.215.86 }
 :if ([:len [find where list=$AddressList and address=100.29.221.74]] = 0) do={ add list=$AddressList comment=grammarly.com address=100.29.221.74 }
@@ -9,6 +11,7 @@
 :if ([:len [find where list=$AddressList and address=100.29.230.39]] = 0) do={ add list=$AddressList comment=grammarly.com address=100.29.230.39 }
 :if ([:len [find where list=$AddressList and address=100.29.235.153]] = 0) do={ add list=$AddressList comment=grammarly.com address=100.29.235.153 }
 :if ([:len [find where list=$AddressList and address=100.29.240.45]] = 0) do={ add list=$AddressList comment=grammarly.com address=100.29.240.45 }
+:if ([:len [find where list=$AddressList and address=100.29.245.84]] = 0) do={ add list=$AddressList comment=grammarly.com address=100.29.245.84 }
 :if ([:len [find where list=$AddressList and address=100.29.25.49]] = 0) do={ add list=$AddressList comment=grammarly.com address=100.29.25.49 }
 :if ([:len [find where list=$AddressList and address=100.29.250.76]] = 0) do={ add list=$AddressList comment=grammarly.com address=100.29.250.76 }
 :if ([:len [find where list=$AddressList and address=100.29.251.199]] = 0) do={ add list=$AddressList comment=grammarly.com address=100.29.251.199 }
@@ -177,6 +180,3 @@
 :if ([:len [find where list=$AddressList and address=100.48.125.96]] = 0) do={ add list=$AddressList comment=grammarly.com address=100.48.125.96 }
 :if ([:len [find where list=$AddressList and address=100.48.127.137]] = 0) do={ add list=$AddressList comment=grammarly.com address=100.48.127.137 }
 :if ([:len [find where list=$AddressList and address=100.48.127.15]] = 0) do={ add list=$AddressList comment=grammarly.com address=100.48.127.15 }
-:if ([:len [find where list=$AddressList and address=100.48.127.244]] = 0) do={ add list=$AddressList comment=grammarly.com address=100.48.127.244 }
-:if ([:len [find where list=$AddressList and address=100.48.130.48]] = 0) do={ add list=$AddressList comment=grammarly.com address=100.48.130.48 }
-:if ([:len [find where list=$AddressList and address=100.48.139.144]] = 0) do={ add list=$AddressList comment=grammarly.com address=100.48.139.144 }

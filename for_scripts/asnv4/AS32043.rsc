@@ -96,13 +96,11 @@
 :if ([:len [find where list=$AddressList and address=162.141.18.0/24]] = 0) do={ add list=$AddressList comment=AS32043 address=162.141.18.0/24 }
 :if ([:len [find where list=$AddressList and address=162.141.53.0/24]] = 0) do={ add list=$AddressList comment=AS32043 address=162.141.53.0/24 }
 :if ([:len [find where list=$AddressList and address=165.49.228.0/24]] = 0) do={ add list=$AddressList comment=AS32043 address=165.49.228.0/24 }
+:if ([:len [find where list=$AddressList and address=165.49.237.0/24]] = 0) do={ add list=$AddressList comment=AS32043 address=165.49.237.0/24 }
 :if ([:len [find where list=$AddressList and address=170.130.56.0/24]] = 0) do={ add list=$AddressList comment=AS32043 address=170.130.56.0/24 }
 :if ([:len [find where list=$AddressList and address=173.213.123.0/24]] = 0) do={ add list=$AddressList comment=AS32043 address=173.213.123.0/24 }
 :if ([:len [find where list=$AddressList and address=173.232.148.0/24]] = 0) do={ add list=$AddressList comment=AS32043 address=173.232.148.0/24 }
 :if ([:len [find where list=$AddressList and address=173.232.22.0/24]] = 0) do={ add list=$AddressList comment=AS32043 address=173.232.22.0/24 }
-:if ([:len [find where list=$AddressList and address=177.84.228.0/22]] = 0) do={ add list=$AddressList comment=AS32043 address=177.84.228.0/22 }
-:if ([:len [find where list=$AddressList and address=186.233.232.0/22]] = 0) do={ add list=$AddressList comment=AS32043 address=186.233.232.0/22 }
-:if ([:len [find where list=$AddressList and address=186.250.148.0/22]] = 0) do={ add list=$AddressList comment=AS32043 address=186.250.148.0/22 }
 :if ([:len [find where list=$AddressList and address=195.216.165.0/24]] = 0) do={ add list=$AddressList comment=AS32043 address=195.216.165.0/24 }
 :if ([:len [find where list=$AddressList and address=195.216.166.0/23]] = 0) do={ add list=$AddressList comment=AS32043 address=195.216.166.0/23 }
 :if ([:len [find where list=$AddressList and address=199.235.147.0/24]] = 0) do={ add list=$AddressList comment=AS32043 address=199.235.147.0/24 }

@@ -1,5 +1,9 @@
 :global AddressList
 /ip firewall address-list
+:if ([:len [find where list=$AddressList and address=18.66.26.107]] = 0) do={ add list=$AddressList comment=make.com address=18.66.26.107 }
+:if ([:len [find where list=$AddressList and address=18.66.26.109]] = 0) do={ add list=$AddressList comment=make.com address=18.66.26.109 }
+:if ([:len [find where list=$AddressList and address=18.66.26.112]] = 0) do={ add list=$AddressList comment=make.com address=18.66.26.112 }
+:if ([:len [find where list=$AddressList and address=18.66.26.113]] = 0) do={ add list=$AddressList comment=make.com address=18.66.26.113 }
 :if ([:len [find where list=$AddressList and address=18.66.26.115]] = 0) do={ add list=$AddressList comment=make.com address=18.66.26.115 }
 :if ([:len [find where list=$AddressList and address=18.66.26.123]] = 0) do={ add list=$AddressList comment=make.com address=18.66.26.123 }
 :if ([:len [find where list=$AddressList and address=18.66.26.124]] = 0) do={ add list=$AddressList comment=make.com address=18.66.26.124 }
@@ -176,7 +180,3 @@
 :if ([:len [find where list=$AddressList and address=3.162.125.73]] = 0) do={ add list=$AddressList comment=make.com address=3.162.125.73 }
 :if ([:len [find where list=$AddressList and address=3.162.140.104]] = 0) do={ add list=$AddressList comment=make.com address=3.162.140.104 }
 :if ([:len [find where list=$AddressList and address=3.162.140.119]] = 0) do={ add list=$AddressList comment=make.com address=3.162.140.119 }
-:if ([:len [find where list=$AddressList and address=3.162.140.3]] = 0) do={ add list=$AddressList comment=make.com address=3.162.140.3 }
-:if ([:len [find where list=$AddressList and address=3.162.140.30]] = 0) do={ add list=$AddressList comment=make.com address=3.162.140.30 }
-:if ([:len [find where list=$AddressList and address=3.162.140.33]] = 0) do={ add list=$AddressList comment=make.com address=3.162.140.33 }
-:if ([:len [find where list=$AddressList and address=3.162.140.37]] = 0) do={ add list=$AddressList comment=make.com address=3.162.140.37 }

@@ -92,6 +92,7 @@
 :if ([:len [/ip/route/find dst-address=100.25.253.233 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=100.25.253.233 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=grammarly.com }
 :if ([:len [/ip/route/find dst-address=100.25.27.159 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=100.25.27.159 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=grammarly.com }
 :if ([:len [/ip/route/find dst-address=100.25.29.90 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=100.25.29.90 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=grammarly.com }
+:if ([:len [/ip/route/find dst-address=100.25.3.187 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=100.25.3.187 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=grammarly.com }
 :if ([:len [/ip/route/find dst-address=100.25.32.45 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=100.25.32.45 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=grammarly.com }
 :if ([:len [/ip/route/find dst-address=100.25.36.220 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=100.25.36.220 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=grammarly.com }
 :if ([:len [/ip/route/find dst-address=100.25.38.191 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=100.25.38.191 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=grammarly.com }
@@ -101,4 +102,3 @@
 :if ([:len [/ip/route/find dst-address=100.25.48.229 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=100.25.48.229 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=grammarly.com }
 :if ([:len [/ip/route/find dst-address=100.25.51.232 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=100.25.51.232 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=grammarly.com }
 :if ([:len [/ip/route/find dst-address=100.25.51.238 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=100.25.51.238 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=grammarly.com }
-:if ([:len [/ip/route/find dst-address=100.25.52.193 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=100.25.52.193 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=grammarly.com }

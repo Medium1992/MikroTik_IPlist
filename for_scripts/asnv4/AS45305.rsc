@@ -5,6 +5,7 @@
 :if ([:len [find where list=$AddressList and address=103.114.52.0/24]] = 0) do={ add list=$AddressList comment=AS45305 address=103.114.52.0/24 }
 :if ([:len [find where list=$AddressList and address=103.130.116.0/23]] = 0) do={ add list=$AddressList comment=AS45305 address=103.130.116.0/23 }
 :if ([:len [find where list=$AddressList and address=103.134.223.0/24]] = 0) do={ add list=$AddressList comment=AS45305 address=103.134.223.0/24 }
+:if ([:len [find where list=$AddressList and address=103.156.147.0/24]] = 0) do={ add list=$AddressList comment=AS45305 address=103.156.147.0/24 }
 :if ([:len [find where list=$AddressList and address=103.175.240.0/23]] = 0) do={ add list=$AddressList comment=AS45305 address=103.175.240.0/23 }
 :if ([:len [find where list=$AddressList and address=103.183.94.0/24]] = 0) do={ add list=$AddressList comment=AS45305 address=103.183.94.0/24 }
 :if ([:len [find where list=$AddressList and address=103.184.180.0/23]] = 0) do={ add list=$AddressList comment=AS45305 address=103.184.180.0/23 }
@@ -16,6 +17,7 @@
 :if ([:len [find where list=$AddressList and address=103.46.10.0/23]] = 0) do={ add list=$AddressList comment=AS45305 address=103.46.10.0/23 }
 :if ([:len [find where list=$AddressList and address=103.51.204.0/23]] = 0) do={ add list=$AddressList comment=AS45305 address=103.51.204.0/23 }
 :if ([:len [find where list=$AddressList and address=103.54.80.0/23]] = 0) do={ add list=$AddressList comment=AS45305 address=103.54.80.0/23 }
+:if ([:len [find where list=$AddressList and address=103.56.146.0/23]] = 0) do={ add list=$AddressList comment=AS45305 address=103.56.146.0/23 }
 :if ([:len [find where list=$AddressList and address=103.83.98.0/24]] = 0) do={ add list=$AddressList comment=AS45305 address=103.83.98.0/24 }
 :if ([:len [find where list=$AddressList and address=103.87.148.0/23]] = 0) do={ add list=$AddressList comment=AS45305 address=103.87.148.0/23 }
 :if ([:len [find where list=$AddressList and address=103.98.122.0/24]] = 0) do={ add list=$AddressList comment=AS45305 address=103.98.122.0/24 }

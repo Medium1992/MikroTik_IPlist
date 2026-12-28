@@ -1,5 +1,13 @@
 :global AddressList
 /ip firewall address-list
+:if ([:len [find where list=$AddressList and address=142.251.174.100]] = 0) do={ add list=$AddressList comment=youtube.com address=142.251.174.100 }
+:if ([:len [find where list=$AddressList and address=142.251.174.101]] = 0) do={ add list=$AddressList comment=youtube.com address=142.251.174.101 }
+:if ([:len [find where list=$AddressList and address=142.251.174.102]] = 0) do={ add list=$AddressList comment=youtube.com address=142.251.174.102 }
+:if ([:len [find where list=$AddressList and address=142.251.174.113]] = 0) do={ add list=$AddressList comment=youtube.com address=142.251.174.113 }
+:if ([:len [find where list=$AddressList and address=142.251.174.119]] = 0) do={ add list=$AddressList comment=youtube.com address=142.251.174.119 }
+:if ([:len [find where list=$AddressList and address=142.251.174.134]] = 0) do={ add list=$AddressList comment=youtube.com address=142.251.174.134 }
+:if ([:len [find where list=$AddressList and address=142.251.174.136]] = 0) do={ add list=$AddressList comment=youtube.com address=142.251.174.136 }
+:if ([:len [find where list=$AddressList and address=142.251.174.138]] = 0) do={ add list=$AddressList comment=youtube.com address=142.251.174.138 }
 :if ([:len [find where list=$AddressList and address=142.251.174.139]] = 0) do={ add list=$AddressList comment=youtube.com address=142.251.174.139 }
 :if ([:len [find where list=$AddressList and address=142.251.174.190]] = 0) do={ add list=$AddressList comment=youtube.com address=142.251.174.190 }
 :if ([:len [find where list=$AddressList and address=142.251.174.91]] = 0) do={ add list=$AddressList comment=youtube.com address=142.251.174.91 }
@@ -172,11 +180,3 @@
 :if ([:len [find where list=$AddressList and address=142.251.182.92]] = 0) do={ add list=$AddressList comment=youtube.com address=142.251.182.92 }
 :if ([:len [find where list=$AddressList and address=142.251.182.93]] = 0) do={ add list=$AddressList comment=youtube.com address=142.251.182.93 }
 :if ([:len [find where list=$AddressList and address=142.251.182.94]] = 0) do={ add list=$AddressList comment=youtube.com address=142.251.182.94 }
-:if ([:len [find where list=$AddressList and address=142.251.182.95]] = 0) do={ add list=$AddressList comment=youtube.com address=142.251.182.95 }
-:if ([:len [find where list=$AddressList and address=142.251.183.100]] = 0) do={ add list=$AddressList comment=youtube.com address=142.251.183.100 }
-:if ([:len [find where list=$AddressList and address=142.251.183.101]] = 0) do={ add list=$AddressList comment=youtube.com address=142.251.183.101 }
-:if ([:len [find where list=$AddressList and address=142.251.183.102]] = 0) do={ add list=$AddressList comment=youtube.com address=142.251.183.102 }
-:if ([:len [find where list=$AddressList and address=142.251.183.103]] = 0) do={ add list=$AddressList comment=youtube.com address=142.251.183.103 }
-:if ([:len [find where list=$AddressList and address=142.251.183.104]] = 0) do={ add list=$AddressList comment=youtube.com address=142.251.183.104 }
-:if ([:len [find where list=$AddressList and address=142.251.183.105]] = 0) do={ add list=$AddressList comment=youtube.com address=142.251.183.105 }
-:if ([:len [find where list=$AddressList and address=142.251.183.106]] = 0) do={ add list=$AddressList comment=youtube.com address=142.251.183.106 }

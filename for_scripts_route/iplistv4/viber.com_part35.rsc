@@ -2,6 +2,18 @@
 :global RouteTab
 :global GateWay
 /ip route
+:if ([:len [/ip/route/find dst-address=13.35.107.31 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=13.35.107.31 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=viber.com }
+:if ([:len [/ip/route/find dst-address=13.35.107.36 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=13.35.107.36 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=viber.com }
+:if ([:len [/ip/route/find dst-address=13.35.107.39 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=13.35.107.39 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=viber.com }
+:if ([:len [/ip/route/find dst-address=13.35.107.46 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=13.35.107.46 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=viber.com }
+:if ([:len [/ip/route/find dst-address=13.35.107.58 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=13.35.107.58 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=viber.com }
+:if ([:len [/ip/route/find dst-address=13.35.163.13 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=13.35.163.13 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=viber.com }
+:if ([:len [/ip/route/find dst-address=13.35.163.78 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=13.35.163.78 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=viber.com }
+:if ([:len [/ip/route/find dst-address=13.35.163.81 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=13.35.163.81 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=viber.com }
+:if ([:len [/ip/route/find dst-address=13.35.163.85 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=13.35.163.85 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=viber.com }
+:if ([:len [/ip/route/find dst-address=13.35.182.126 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=13.35.182.126 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=viber.com }
+:if ([:len [/ip/route/find dst-address=13.35.182.40 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=13.35.182.40 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=viber.com }
+:if ([:len [/ip/route/find dst-address=13.35.182.48 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=13.35.182.48 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=viber.com }
 :if ([:len [/ip/route/find dst-address=13.35.182.9 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=13.35.182.9 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=viber.com }
 :if ([:len [/ip/route/find dst-address=13.35.196.117 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=13.35.196.117 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=viber.com }
 :if ([:len [/ip/route/find dst-address=13.35.196.35 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=13.35.196.35 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=viber.com }
@@ -90,15 +102,3 @@
 :if ([:len [/ip/route/find dst-address=13.41.86.119 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=13.41.86.119 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=viber.com }
 :if ([:len [/ip/route/find dst-address=13.41.86.40 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=13.41.86.40 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=viber.com }
 :if ([:len [/ip/route/find dst-address=13.41.92.118 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=13.41.92.118 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=viber.com }
-:if ([:len [/ip/route/find dst-address=13.42.115.193 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=13.42.115.193 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=viber.com }
-:if ([:len [/ip/route/find dst-address=13.42.155.66 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=13.42.155.66 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=viber.com }
-:if ([:len [/ip/route/find dst-address=13.42.205.190 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=13.42.205.190 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=viber.com }
-:if ([:len [/ip/route/find dst-address=13.42.253.95 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=13.42.253.95 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=viber.com }
-:if ([:len [/ip/route/find dst-address=13.43.106.176 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=13.43.106.176 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=viber.com }
-:if ([:len [/ip/route/find dst-address=13.43.127.45 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=13.43.127.45 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=viber.com }
-:if ([:len [/ip/route/find dst-address=13.43.132.173 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=13.43.132.173 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=viber.com }
-:if ([:len [/ip/route/find dst-address=13.43.175.128 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=13.43.175.128 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=viber.com }
-:if ([:len [/ip/route/find dst-address=13.43.206.49 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=13.43.206.49 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=viber.com }
-:if ([:len [/ip/route/find dst-address=13.43.24.223 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=13.43.24.223 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=viber.com }
-:if ([:len [/ip/route/find dst-address=13.43.242.79 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=13.43.242.79 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=viber.com }
-:if ([:len [/ip/route/find dst-address=13.43.244.165 and gateway=$GateWay and routing-table=$RouteTab]] = 0) do={ add dst-address=13.43.244.165 gateway=$GateWay routing-table=$RouteTab distance=$Distance comment=viber.com }

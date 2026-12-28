@@ -1,5 +1,9 @@
 :global AddressList
 /ip firewall address-list
+:if ([:len [find where list=$AddressList and address=18.202.112.227]] = 0) do={ add list=$AddressList comment=bbc.com address=18.202.112.227 }
+:if ([:len [find where list=$AddressList and address=18.202.119.100]] = 0) do={ add list=$AddressList comment=bbc.com address=18.202.119.100 }
+:if ([:len [find where list=$AddressList and address=18.202.127.153]] = 0) do={ add list=$AddressList comment=bbc.com address=18.202.127.153 }
+:if ([:len [find where list=$AddressList and address=18.202.131.230]] = 0) do={ add list=$AddressList comment=bbc.com address=18.202.131.230 }
 :if ([:len [find where list=$AddressList and address=18.202.142.84]] = 0) do={ add list=$AddressList comment=bbc.com address=18.202.142.84 }
 :if ([:len [find where list=$AddressList and address=18.202.145.173]] = 0) do={ add list=$AddressList comment=bbc.com address=18.202.145.173 }
 :if ([:len [find where list=$AddressList and address=18.202.146.245]] = 0) do={ add list=$AddressList comment=bbc.com address=18.202.146.245 }
@@ -176,7 +180,3 @@
 :if ([:len [find where list=$AddressList and address=18.244.99.193]] = 0) do={ add list=$AddressList comment=bbc.com address=18.244.99.193 }
 :if ([:len [find where list=$AddressList and address=18.245.139.91]] = 0) do={ add list=$AddressList comment=bbc.com address=18.245.139.91 }
 :if ([:len [find where list=$AddressList and address=18.245.161.42]] = 0) do={ add list=$AddressList comment=bbc.com address=18.245.161.42 }
-:if ([:len [find where list=$AddressList and address=18.245.162.109]] = 0) do={ add list=$AddressList comment=bbc.com address=18.245.162.109 }
-:if ([:len [find where list=$AddressList and address=18.245.162.114]] = 0) do={ add list=$AddressList comment=bbc.com address=18.245.162.114 }
-:if ([:len [find where list=$AddressList and address=18.245.162.123]] = 0) do={ add list=$AddressList comment=bbc.com address=18.245.162.123 }
-:if ([:len [find where list=$AddressList and address=18.245.162.34]] = 0) do={ add list=$AddressList comment=bbc.com address=18.245.162.34 }

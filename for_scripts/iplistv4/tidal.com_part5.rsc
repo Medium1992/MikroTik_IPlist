@@ -1,5 +1,9 @@
 :global AddressList
 /ip firewall address-list
+:if ([:len [find where list=$AddressList and address=13.33.183.124]] = 0) do={ add list=$AddressList comment=tidal.com address=13.33.183.124 }
+:if ([:len [find where list=$AddressList and address=13.33.183.29]] = 0) do={ add list=$AddressList comment=tidal.com address=13.33.183.29 }
+:if ([:len [find where list=$AddressList and address=13.33.183.66]] = 0) do={ add list=$AddressList comment=tidal.com address=13.33.183.66 }
+:if ([:len [find where list=$AddressList and address=13.33.183.85]] = 0) do={ add list=$AddressList comment=tidal.com address=13.33.183.85 }
 :if ([:len [find where list=$AddressList and address=13.33.187.116]] = 0) do={ add list=$AddressList comment=tidal.com address=13.33.187.116 }
 :if ([:len [find where list=$AddressList and address=13.33.187.17]] = 0) do={ add list=$AddressList comment=tidal.com address=13.33.187.17 }
 :if ([:len [find where list=$AddressList and address=13.33.187.18]] = 0) do={ add list=$AddressList comment=tidal.com address=13.33.187.18 }
@@ -176,7 +180,3 @@
 :if ([:len [find where list=$AddressList and address=151.101.2.133]] = 0) do={ add list=$AddressList comment=tidal.com address=151.101.2.133 }
 :if ([:len [find where list=$AddressList and address=151.101.2.142]] = 0) do={ add list=$AddressList comment=tidal.com address=151.101.2.142 }
 :if ([:len [find where list=$AddressList and address=151.101.205.51]] = 0) do={ add list=$AddressList comment=tidal.com address=151.101.205.51 }
-:if ([:len [find where list=$AddressList and address=151.101.206.142]] = 0) do={ add list=$AddressList comment=tidal.com address=151.101.206.142 }
-:if ([:len [find where list=$AddressList and address=151.101.209.51]] = 0) do={ add list=$AddressList comment=tidal.com address=151.101.209.51 }
-:if ([:len [find where list=$AddressList and address=151.101.210.142]] = 0) do={ add list=$AddressList comment=tidal.com address=151.101.210.142 }
-:if ([:len [find where list=$AddressList and address=151.101.245.51]] = 0) do={ add list=$AddressList comment=tidal.com address=151.101.245.51 }
